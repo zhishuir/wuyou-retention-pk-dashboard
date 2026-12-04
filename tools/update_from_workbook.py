@@ -356,6 +356,11 @@ def update_data(
         payload = {"updatedAt": "", "roster": [], "days": []}
 
     day_data = read_day(workbook_path, payload, report_date_override)
+    # 同日期重复导入会整日覆盖，这里记录旧值以便提示，避免历史数据被静默替换。
+    existing_day = next(
+        (item for item in payload.get("days", []) if item.get("date") == day_data["date"]),
+        None,
+    )
     days = apply_membership_overrides(
         [item for item in payload.get("days", []) if item.get("date") != day_data["date"]]
     )
@@ -371,14 +376,24 @@ def update_data(
     data_file.parent.mkdir(parents=True, exist_ok=True)
     data_file.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     people = day_data["personal"]
-    return {
+    result = {
         "date": day_data["date"],
         "people": len(people),
         "plus": sum(person["plus"] for person in people),
         "failure": sum(person["failure"] for person in people),
         "qc": sum(person["qc"] for person in people),
         "unmatched": [person["name"] for person in people if not person["matched"]],
+        "overwrite": None,
     }
+    if existing_day is not None:
+        before = {
+            key: sum(int(person.get(key, 0)) for person in existing_day.get("personal", []))
+            for key in ("plus", "failure", "qc")
+        }
+        after = {key: result[key] for key in ("plus", "failure", "qc")}
+        if before != after:
+            result["overwrite"] = {"before": before, "after": after}
+    return result
 
 
 def main() -> int:
@@ -432,6 +447,16 @@ def main() -> int:
             )
             if summary["unmatched"]:
                 print("待确认名单：" + "、".join(summary["unmatched"]))
+            if summary.get("overwrite"):
+                before = summary["overwrite"]["before"]
+                after = summary["overwrite"]["after"]
+                print(
+                    f"[警告] {summary['date']} 已存在旧日报，本次导入覆盖了历史数据："
+                    f"加分 {before['plus']}→{after['plus']}、"
+                    f"失败 {before['failure']}→{after['failure']}、"
+                    f"质检 {before['qc']}→{after['qc']}。"
+                    "如非更正数据，请从“已发布”找回原文件重新导入。"
+                )
 
         if not summaries:
             raise ValueError("没有成功导入任何日报文件，请检查上方错误提示。")
