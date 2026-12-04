@@ -38,6 +38,38 @@ GROUP_RENAMES: dict[tuple[str, str], str] = {
     ("左娜组", "扬帆组"): "凌云组",
 }
 
+# 按期生效的分组调整：在线/远柜挽留PK赛 2026年11月起启用新小组名单。
+# 值为 None 表示该人按组长处理，不再计入小组、大组人均（个人积分仍保留）。
+PERIOD_MEMBERSHIP_CHANGES: tuple[str, dict[str, dict[str, str] | None]] = (
+    "2026-11-01",
+    {
+        "张晓丽": {"bigGroup": "左娜组", "smallGroup": "启航组"},
+        "左娜": None,
+        "韩晶晶": None,
+    },
+)
+
+
+def apply_period_membership(days: list[dict]) -> list[dict]:
+    start, changes = PERIOD_MEMBERSHIP_CHANGES
+    for day_data in days:
+        if day_data.get("date", "") < start:
+            continue
+        for person in day_data.get("personal", []):
+            name = canonical_name(person.get("name"))
+            if name not in changes:
+                continue
+            change = changes[name]
+            if change is None:
+                person["bigGroup"] = "待确认班组"
+                person["smallGroup"] = "待确认小组"
+                person["matched"] = False
+            else:
+                person["bigGroup"] = change["bigGroup"]
+                person["smallGroup"] = change["smallGroup"]
+                person["matched"] = True
+    return days
+
 
 def normalize_group_names(big_group: str, small_group: str) -> tuple[str, str]:
     return big_group, GROUP_RENAMES.get((big_group, small_group), small_group)
@@ -164,12 +196,21 @@ def apply_membership_overrides(days: list[dict]) -> list[dict]:
         for person in day_data.get("personal", []):
             name = canonical_name(person.get("name"))
             override = MEMBERSHIP_OVERRIDES.get(name)
-            if not override:
-                continue
-            person["name"] = name
-            person["bigGroup"] = override["bigGroup"]
-            person["smallGroup"] = override["smallGroup"]
-            person["matched"] = True
+            if override:
+                person["name"] = name
+                big_group, small_group = normalize_group_names(
+                    override["bigGroup"], override["smallGroup"]
+                )
+                person["bigGroup"] = big_group
+                person["smallGroup"] = small_group
+                person["matched"] = True
+            elif person.get("matched"):
+                # 历史数据中的旧组名统一按正式名单规范化（如左娜组“扬帆组”→“凌云组”）。
+                big_group, small_group = normalize_group_names(
+                    text(person.get("bigGroup")), text(person.get("smallGroup"))
+                )
+                person["bigGroup"] = big_group
+                person["smallGroup"] = small_group
     return days
 
 
@@ -366,6 +407,7 @@ def update_data(
     )
     days.append(day_data)
     days.sort(key=lambda item: item["date"])
+    apply_period_membership(days)
     roster = update_roster(payload, day_data)
     result = {
         "updatedAt": datetime.now().strftime("%Y-%m-%d %H:%M"),
