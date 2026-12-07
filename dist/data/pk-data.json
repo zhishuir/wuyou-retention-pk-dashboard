@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04 09:04",
-  "date": "2026-12-02",
+  "updatedAt": "2026-12-07 11:26",
+  "date": "2026-12-04",
   "excluded": [
     "乌兰",
     "关艾",
@@ -64840,6 +64840,2193 @@
         }
       ],
       "totalCount": 519
+    },
+    {
+      "date": "2026-12-03",
+      "personal": [
+        {
+          "name": "郭璇",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组1组",
+          "matched": true,
+          "score": 45,
+          "count": 44,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 15,
+            "积分兑换6G流量包（有效期1月）": 28
+          },
+          "rank": 1
+        },
+        {
+          "name": "敖登格日勒",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组3组",
+          "matched": true,
+          "score": 32,
+          "count": 31,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换6G流量包（有效期1月）": 30
+          },
+          "rank": 2
+        },
+        {
+          "name": "要文燕",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组1组",
+          "matched": true,
+          "score": 28,
+          "count": 25,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 20
+          },
+          "rank": 3
+        },
+        {
+          "name": "巴彦格格",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组3组",
+          "matched": true,
+          "score": 23,
+          "count": 20,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 5,
+            "积分兑换6G流量包（有效期1月）": 12
+          },
+          "rank": 4
+        },
+        {
+          "name": "孟宪彬",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组1组",
+          "matched": true,
+          "score": 19,
+          "count": 17,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "积分兑换100分钟（有效期1月）": 4,
+            "积分兑换6G流量包（有效期1月）": 11
+          },
+          "rank": 5
+        },
+        {
+          "name": "刘慧",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组3组",
+          "matched": true,
+          "score": 18,
+          "count": 17,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9.9元权益包": 3,
+            "积分兑换100分钟（有效期1月）": 4,
+            "积分兑换6G流量包（有效期1月）": 9
+          },
+          "rank": 6
+        },
+        {
+          "name": "李婧",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组1组",
+          "matched": true,
+          "score": 17,
+          "count": 13,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 3,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 4,
+            "积分兑换15G流量包（有效期1月）": 2,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 7
+        },
+        {
+          "name": "孙佳敏",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组1组",
+          "matched": true,
+          "score": 14,
+          "count": 12,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "积分兑换100分钟（有效期1月）": 3,
+            "积分兑换15G流量包（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 8
+        },
+        {
+          "name": "郑倩倩",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组2组",
+          "matched": true,
+          "score": 14,
+          "count": 12,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 3,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 9
+        },
+        {
+          "name": "赵慧",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组3组",
+          "matched": true,
+          "score": 13,
+          "count": 13,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 5,
+            "积分兑换6G流量包（有效期1月）": 8
+          },
+          "rank": 10
+        },
+        {
+          "name": "零英霞",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组2组",
+          "matched": true,
+          "score": 13,
+          "count": 13,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 6,
+            "积分兑换200分钟（有效期1月）": 2,
+            "积分兑换300分钟（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 11
+        },
+        {
+          "name": "包萨如拉",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组2组",
+          "matched": true,
+          "score": 11,
+          "count": 10,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 7,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 12
+        },
+        {
+          "name": "张燕飞",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组2组",
+          "matched": true,
+          "score": 11,
+          "count": 10,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换6G流量包（有效期1月）": 9
+          },
+          "rank": 13
+        },
+        {
+          "name": "敖珊珊",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组2组",
+          "matched": true,
+          "score": 11,
+          "count": 10,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 6
+          },
+          "rank": 14
+        },
+        {
+          "name": "李慧敏",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组3组",
+          "matched": true,
+          "score": 11,
+          "count": 10,
+          "detail": {
+            "30元40G流量包提速月包（3个月）": 1,
+            "积分兑换6G流量包（有效期1月）": 9
+          },
+          "rank": 15
+        },
+        {
+          "name": "李曾辉",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组3组",
+          "matched": true,
+          "score": 11,
+          "count": 9,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换15G流量包（有效期1月）": 4,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 16
+        },
+        {
+          "name": "马骄",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组3组",
+          "matched": true,
+          "score": 11,
+          "count": 11,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 9
+          },
+          "rank": 17
+        },
+        {
+          "name": "姚佳慧",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组2组",
+          "matched": true,
+          "score": 10,
+          "count": 9,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换15G流量包（有效期1月）": 2,
+            "积分兑换30G流量包（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 18
+        },
+        {
+          "name": "张兰",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组1组",
+          "matched": true,
+          "score": 10,
+          "count": 10,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 10
+          },
+          "rank": 19
+        },
+        {
+          "name": "董鹏",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组1组",
+          "matched": true,
+          "score": 10,
+          "count": 7,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "30元40G流量包提速月包（3个月）": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换300分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 20
+        },
+        {
+          "name": "赵靖蓉",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组2组",
+          "matched": true,
+          "score": 10,
+          "count": 8,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换15G流量包（有效期1月）": 2,
+            "积分兑换30G流量包（有效期1月）": 3,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 21
+        },
+        {
+          "name": "赵龙",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组3组",
+          "matched": true,
+          "score": 10,
+          "count": 9,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换15G流量包（有效期1月）": 4,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 22
+        },
+        {
+          "name": "银芳芳",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组2组",
+          "matched": true,
+          "score": 10,
+          "count": 10,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 7
+          },
+          "rank": 23
+        },
+        {
+          "name": "高莉娜",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组1组",
+          "matched": true,
+          "score": 10,
+          "count": 9,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换6G流量包（有效期1月）": 8
+          },
+          "rank": 24
+        },
+        {
+          "name": "岱钦",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组1组",
+          "matched": true,
+          "score": 9,
+          "count": 8,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 25
+        },
+        {
+          "name": "温姝然",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组1组",
+          "matched": true,
+          "score": 9,
+          "count": 7,
+          "detail": {
+            "30元40G流量包提速月包（3个月）": 2,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 3,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 26
+        },
+        {
+          "name": "高庆羽",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组3组",
+          "matched": true,
+          "score": 9,
+          "count": 6,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 2,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 27
+        },
+        {
+          "name": "刘磊",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组2组",
+          "matched": true,
+          "score": 8,
+          "count": 8,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 7
+          },
+          "rank": 28
+        },
+        {
+          "name": "张洁45",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组2组",
+          "matched": true,
+          "score": 8,
+          "count": 8,
+          "detail": {
+            "天翼智铃基础版": 1,
+            "积分兑换100分钟（有效期1月）": 3,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 29
+        },
+        {
+          "name": "李晨",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组2组",
+          "matched": true,
+          "score": 8,
+          "count": 7,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "5元600M宽带提速月包202504版": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 30
+        },
+        {
+          "name": "王娟",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组1组",
+          "matched": true,
+          "score": 8,
+          "count": 7,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 31
+        },
+        {
+          "name": "王艳清",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组1组",
+          "matched": true,
+          "score": 8,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "30元40G流量包提速月包（3个月）": 2,
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 32
+        },
+        {
+          "name": "索梦娜",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组2组",
+          "matched": true,
+          "score": 8,
+          "count": 8,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 8
+          },
+          "rank": 33
+        },
+        {
+          "name": "魏颖",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组3组",
+          "matched": true,
+          "score": 8,
+          "count": 5,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 3,
+            "积分兑换100分钟（有效期1月）": 2
+          },
+          "rank": 34
+        },
+        {
+          "name": "冀芳均",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组1组",
+          "matched": true,
+          "score": 7,
+          "count": 6,
+          "detail": {
+            "30元40G流量包提速月包（3个月）": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 35
+        },
+        {
+          "name": "刘耀川",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组3组",
+          "matched": true,
+          "score": 7,
+          "count": 6,
+          "detail": {
+            "30元40G流量包提速月包（3个月）": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 36
+        },
+        {
+          "name": "张云飞",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组3组",
+          "matched": true,
+          "score": 7,
+          "count": 7,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 37
+        },
+        {
+          "name": "白希婷",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组2组",
+          "matched": true,
+          "score": 7,
+          "count": 7,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 7
+          },
+          "rank": 38
+        },
+        {
+          "name": "白明宇",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组2组",
+          "matched": true,
+          "score": 7,
+          "count": 5,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 39
+        },
+        {
+          "name": "红岩",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组2组",
+          "matched": true,
+          "score": 7,
+          "count": 7,
+          "detail": {
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 6
+          },
+          "rank": 40
+        },
+        {
+          "name": "张丽云",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组1组",
+          "matched": true,
+          "score": 6,
+          "count": 5,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 41
+        },
+        {
+          "name": "李丹",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 6,
+          "count": 6,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 42
+        },
+        {
+          "name": "李波",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组2组",
+          "matched": true,
+          "score": 6,
+          "count": 6,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换300分钟（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 43
+        },
+        {
+          "name": "王乐",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组1组",
+          "matched": true,
+          "score": 6,
+          "count": 6,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 44
+        },
+        {
+          "name": "秦帅",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组1组",
+          "matched": true,
+          "score": 6,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "套餐高迁": 1
+          },
+          "rank": 45
+        },
+        {
+          "name": "苏丽娅",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组1组",
+          "matched": true,
+          "score": 6,
+          "count": 6,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 4,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 46
+        },
+        {
+          "name": "郝英",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组1组",
+          "matched": true,
+          "score": 6,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "5元600M宽带提速月包202504版": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 47
+        },
+        {
+          "name": "宋荣华",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组2组",
+          "matched": true,
+          "score": 5,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 48
+        },
+        {
+          "name": "尚晓霞",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组1组",
+          "matched": true,
+          "score": 5,
+          "count": 5,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 49
+        },
+        {
+          "name": "张海燕",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组1组",
+          "matched": true,
+          "score": 5,
+          "count": 4,
+          "detail": {
+            "9.9元权益包": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 50
+        },
+        {
+          "name": "张璇",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组1组",
+          "matched": true,
+          "score": 5,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9.9元权益包": 1,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 51
+        },
+        {
+          "name": "王鑫",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组2组",
+          "matched": true,
+          "score": 5,
+          "count": 3,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 52
+        },
+        {
+          "name": "白书羽",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组3组",
+          "matched": true,
+          "score": 5,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 53
+        },
+        {
+          "name": "赵文霞",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组1组",
+          "matched": true,
+          "score": 5,
+          "count": 5,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 54
+        },
+        {
+          "name": "冯鹰",
+          "bigGroup": "左娜组",
+          "smallGroup": "乘风组",
+          "matched": true,
+          "score": 4,
+          "count": 3,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 55
+        },
+        {
+          "name": "张乐",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组2组",
+          "matched": true,
+          "score": 4,
+          "count": 3,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 56
+        },
+        {
+          "name": "杨洁",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组2组",
+          "matched": true,
+          "score": 4,
+          "count": 3,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 57
+        },
+        {
+          "name": "郭夏苗",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 4,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 58
+        },
+        {
+          "name": "刘永乐",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组2组",
+          "matched": true,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 59
+        },
+        {
+          "name": "岑高霞",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组2组",
+          "matched": true,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 60
+        },
+        {
+          "name": "李海越",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组3组",
+          "matched": true,
+          "score": 3,
+          "count": 3,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 61
+        },
+        {
+          "name": "田媛媛",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组1组",
+          "matched": true,
+          "score": 3,
+          "count": 3,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换300分钟（有效期1月）": 2
+          },
+          "rank": 62
+        },
+        {
+          "name": "盛洁",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组2组",
+          "matched": true,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换30G流量包（有效期1月）": 1
+          },
+          "rank": 63
+        },
+        {
+          "name": "贾晓庆",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组1组",
+          "matched": true,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换200分钟（有效期1月）": 1
+          },
+          "rank": 64
+        },
+        {
+          "name": "贾鹏",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 65
+        },
+        {
+          "name": "赵阳",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组3组",
+          "matched": true,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换30G流量包（有效期1月）": 1
+          },
+          "rank": 66
+        },
+        {
+          "name": "邢建美",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组2组",
+          "matched": true,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 1
+          },
+          "rank": 67
+        },
+        {
+          "name": "孙婷",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 68
+        },
+        {
+          "name": "张文冰",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组2组",
+          "matched": true,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1
+          },
+          "rank": 69
+        },
+        {
+          "name": "张晓丽",
+          "bigGroup": "左娜组",
+          "smallGroup": "凌云组",
+          "matched": true,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 70
+        },
+        {
+          "name": "赵晶",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组1组",
+          "matched": true,
+          "score": 2,
+          "count": 2,
+          "detail": {
+            "9.9元权益包": 1,
+            "积分兑换100分钟（有效期1月）": 1
+          },
+          "rank": 71
+        },
+        {
+          "name": "逯蓉蓉",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "30元40G流量包提速月包（3个月）": 1
+          },
+          "rank": 72
+        },
+        {
+          "name": "郑明丽",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 73
+        },
+        {
+          "name": "郑爱花",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 2,
+          "count": 2,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 74
+        },
+        {
+          "name": "郭治宏",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组1组",
+          "matched": true,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1
+          },
+          "rank": 75
+        },
+        {
+          "name": "刘海燕",
+          "bigGroup": "晶晶组",
+          "smallGroup": "聚力组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 76
+        },
+        {
+          "name": "李晓宇",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组2组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 77
+        },
+        {
+          "name": "李玥怡",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组1组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "9.9元权益包": 1
+          },
+          "rank": 78
+        },
+        {
+          "name": "杨廷",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组2组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1
+          },
+          "rank": 79
+        },
+        {
+          "name": "池聪慧",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 1
+          },
+          "rank": 80
+        },
+        {
+          "name": "王丹丹",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组1组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 1
+          },
+          "rank": 81
+        },
+        {
+          "name": "邱之轩",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 82
+        },
+        {
+          "name": "韩俊楠",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组1组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 83
+        }
+      ],
+      "totalCount": 558
+    },
+    {
+      "date": "2026-12-04",
+      "personal": [
+        {
+          "name": "高秀丽",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组1组",
+          "matched": true,
+          "score": 44,
+          "count": 38,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 3,
+            "30元40G流量包提速月包（3个月）": 2,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 12,
+            "积分兑换6G流量包（有效期1月）": 20
+          },
+          "rank": 1
+        },
+        {
+          "name": "红岩",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组2组",
+          "matched": true,
+          "score": 33,
+          "count": 31,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "积分兑换100分钟（有效期1月）": 9,
+            "积分兑换6G流量包（有效期1月）": 20
+          },
+          "rank": 2
+        },
+        {
+          "name": "高莉娜",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组1组",
+          "matched": true,
+          "score": 29,
+          "count": 28,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 22,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 3
+        },
+        {
+          "name": "刘慧",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组3组",
+          "matched": true,
+          "score": 27,
+          "count": 25,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "积分兑换100分钟（有效期1月）": 6,
+            "积分兑换15G流量包（有效期1月）": 3,
+            "积分兑换6G流量包（有效期1月）": 14
+          },
+          "rank": 4
+        },
+        {
+          "name": "姚佳慧",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组2组",
+          "matched": true,
+          "score": 26,
+          "count": 21,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "套餐高迁": 1,
+            "积分兑换100分钟（有效期1月）": 6,
+            "积分兑换15G流量包（有效期1月）": 5,
+            "积分兑换300分钟（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 5
+        },
+        {
+          "name": "张丽云",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组1组",
+          "matched": true,
+          "score": 24,
+          "count": 24,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 10,
+            "积分兑换15G流量包（有效期1月）": 3,
+            "积分兑换6G流量包（有效期1月）": 11
+          },
+          "rank": 6
+        },
+        {
+          "name": "银芳芳",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组2组",
+          "matched": true,
+          "score": 22,
+          "count": 21,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 14
+          },
+          "rank": 7
+        },
+        {
+          "name": "岱钦",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组1组",
+          "matched": true,
+          "score": 19,
+          "count": 19,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 18
+          },
+          "rank": 8
+        },
+        {
+          "name": "董鹏",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组1组",
+          "matched": true,
+          "score": 19,
+          "count": 15,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "20元20G-7天提速流量包": 1,
+            "30元40G流量包提速月包（3个月）": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换300分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 9
+          },
+          "rank": 9
+        },
+        {
+          "name": "包萨如拉",
+          "bigGroup": "青春组",
+          "smallGroup": "青春组2组",
+          "matched": true,
+          "score": 18,
+          "count": 13,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "套餐高迁": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 7
+          },
+          "rank": 10
+        },
+        {
+          "name": "张璇",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组1组",
+          "matched": true,
+          "score": 17,
+          "count": 16,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 2,
+            "积分兑换15G流量包（有效期1月）": 2,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 10
+          },
+          "rank": 11
+        },
+        {
+          "name": "李曾辉",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组3组",
+          "matched": true,
+          "score": 15,
+          "count": 12,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 3,
+            "积分兑换100分钟（有效期1月）": 3,
+            "积分兑换15G流量包（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 12
+        },
+        {
+          "name": "李晨",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组2组",
+          "matched": true,
+          "score": 14,
+          "count": 14,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 5,
+            "积分兑换6G流量包（有效期1月）": 9
+          },
+          "rank": 13
+        },
+        {
+          "name": "赵丽鸿",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组2组",
+          "matched": true,
+          "score": 14,
+          "count": 14,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 4,
+            "积分兑换6G流量包（有效期1月）": 10
+          },
+          "rank": 14
+        },
+        {
+          "name": "巴彦格格",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组3组",
+          "matched": true,
+          "score": 13,
+          "count": 13,
+          "detail": {
+            "9.9元权益包": 1,
+            "积分兑换100分钟（有效期1月）": 6,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 15
+        },
+        {
+          "name": "赵文霞",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组1组",
+          "matched": true,
+          "score": 13,
+          "count": 13,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 12
+          },
+          "rank": 16
+        },
+        {
+          "name": "邢建美",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组2组",
+          "matched": true,
+          "score": 12,
+          "count": 8,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9.9元权益包": 1,
+            "套餐高迁": 1,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 17
+        },
+        {
+          "name": "郭治宏",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组1组",
+          "matched": true,
+          "score": 12,
+          "count": 7,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "套餐高迁": 1,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 18
+        },
+        {
+          "name": "冀芳均",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组1组",
+          "matched": true,
+          "score": 11,
+          "count": 11,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 5,
+            "积分兑换6G流量包（有效期1月）": 6
+          },
+          "rank": 19
+        },
+        {
+          "name": "王丹丹",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组1组",
+          "matched": true,
+          "score": 11,
+          "count": 10,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9.9元权益包": 1,
+            "积分兑换15G流量包（有效期1月）": 4,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 20
+        },
+        {
+          "name": "王娟",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组1组",
+          "matched": true,
+          "score": 11,
+          "count": 10,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 8
+          },
+          "rank": 21
+        },
+        {
+          "name": "刘宇",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组2组",
+          "matched": true,
+          "score": 10,
+          "count": 10,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 3,
+            "积分兑换6G流量包（有效期1月）": 7
+          },
+          "rank": 22
+        },
+        {
+          "name": "刘晓琼",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组3组",
+          "matched": true,
+          "score": 10,
+          "count": 10,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 9
+          },
+          "rank": 23
+        },
+        {
+          "name": "尚晓霞",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组1组",
+          "matched": true,
+          "score": 10,
+          "count": 9,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换15G流量包（有效期1月）": 2,
+            "积分兑换300分钟（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 24
+        },
+        {
+          "name": "李慧敏",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组3组",
+          "matched": true,
+          "score": 10,
+          "count": 8,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 25
+        },
+        {
+          "name": "李瑞琴",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组1组",
+          "matched": true,
+          "score": 10,
+          "count": 5,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 5
+          },
+          "rank": 26
+        },
+        {
+          "name": "索志娟",
+          "bigGroup": "虎翼组",
+          "smallGroup": "虎翼组3组",
+          "matched": true,
+          "score": 10,
+          "count": 10,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 6,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 27
+        },
+        {
+          "name": "敖珊珊",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组2组",
+          "matched": true,
+          "score": 9,
+          "count": 9,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 7
+          },
+          "rank": 28
+        },
+        {
+          "name": "武晓静",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组3组",
+          "matched": true,
+          "score": 9,
+          "count": 9,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 9
+          },
+          "rank": 29
+        },
+        {
+          "name": "赵靖蓉",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组2组",
+          "matched": true,
+          "score": 9,
+          "count": 8,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "20元20G-7天提速流量包": 1,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 30
+        },
+        {
+          "name": "张妍",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 8,
+          "count": 8,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 3,
+            "积分兑换200分钟（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 31
+        },
+        {
+          "name": "张馨方",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组3组",
+          "matched": true,
+          "score": 8,
+          "count": 6,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 32
+        },
+        {
+          "name": "王艳清",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组1组",
+          "matched": true,
+          "score": 8,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 4
+          },
+          "rank": 33
+        },
+        {
+          "name": "盛洁",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组2组",
+          "matched": true,
+          "score": 8,
+          "count": 8,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 6
+          },
+          "rank": 34
+        },
+        {
+          "name": "韩俊楠",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组1组",
+          "matched": true,
+          "score": 8,
+          "count": 6,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "9.9元权益包": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换200分钟（有效期1月）": 1
+          },
+          "rank": 35
+        },
+        {
+          "name": "李海越",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组3组",
+          "matched": true,
+          "score": 7,
+          "count": 7,
+          "detail": {
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 5
+          },
+          "rank": 36
+        },
+        {
+          "name": "赵晶",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组1组",
+          "matched": true,
+          "score": 7,
+          "count": 6,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9.9元权益包": 2,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 37
+        },
+        {
+          "name": "宋荣华",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组2组",
+          "matched": true,
+          "score": 6,
+          "count": 6,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 38
+        },
+        {
+          "name": "岑高霞",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组2组",
+          "matched": true,
+          "score": 6,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "积分兑换200分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 39
+        },
+        {
+          "name": "张海燕",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组1组",
+          "matched": true,
+          "score": 6,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 2,
+            "积分兑换15G流量包（有效期1月）": 2
+          },
+          "rank": 40
+        },
+        {
+          "name": "白书羽",
+          "bigGroup": "雄鹰组",
+          "smallGroup": "雄鹰组3组",
+          "matched": true,
+          "score": 6,
+          "count": 5,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 41
+        },
+        {
+          "name": "苏志婷",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组3组",
+          "matched": true,
+          "score": 6,
+          "count": 6,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 4,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 42
+        },
+        {
+          "name": "赵慧",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组3组",
+          "matched": true,
+          "score": 6,
+          "count": 6,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 6
+          },
+          "rank": 43
+        },
+        {
+          "name": "苏丽娅",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组1组",
+          "matched": true,
+          "score": 5,
+          "count": 5,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 44
+        },
+        {
+          "name": "赵阳",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组3组",
+          "matched": true,
+          "score": 5,
+          "count": 4,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9.9元权益包": 2,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 45
+        },
+        {
+          "name": "刘海艳",
+          "bigGroup": "晶晶组",
+          "smallGroup": "暖心组",
+          "matched": true,
+          "score": 4,
+          "count": 3,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 46
+        },
+        {
+          "name": "孔霞",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 4,
+          "count": 2,
+          "detail": {
+            "9元10G通用流量权益-202206版": 2
+          },
+          "rank": 47
+        },
+        {
+          "name": "张乐",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组2组",
+          "matched": true,
+          "score": 4,
+          "count": 3,
+          "detail": {
+            "30元40G流量包提速月包（3个月）": 1,
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1
+          },
+          "rank": 48
+        },
+        {
+          "name": "李丹妮",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组2组",
+          "matched": true,
+          "score": 4,
+          "count": 4,
+          "detail": {
+            "9.9元权益包": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 49
+        },
+        {
+          "name": "李波",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组2组",
+          "matched": true,
+          "score": 4,
+          "count": 4,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换200分钟（有效期1月）": 2,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 50
+        },
+        {
+          "name": "王乐",
+          "bigGroup": "专席组",
+          "smallGroup": "专席组1组",
+          "matched": true,
+          "score": 4,
+          "count": 4,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 51
+        },
+        {
+          "name": "白希婷",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组2组",
+          "matched": true,
+          "score": 4,
+          "count": 4,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 52
+        },
+        {
+          "name": "袁杰",
+          "bigGroup": "卓越组",
+          "smallGroup": "卓越组2组",
+          "matched": true,
+          "score": 4,
+          "count": 4,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 4
+          },
+          "rank": 53
+        },
+        {
+          "name": "贾晓庆",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组1组",
+          "matched": true,
+          "score": 4,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 54
+        },
+        {
+          "name": "张云飞",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组3组",
+          "matched": true,
+          "score": 3,
+          "count": 3,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 3
+          },
+          "rank": 55
+        },
+        {
+          "name": "池聪慧",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 56
+        },
+        {
+          "name": "石彩",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 3,
+          "count": 3,
+          "detail": {
+            "9.9元权益包": 1,
+            "天翼智铃基础版": 2
+          },
+          "rank": 57
+        },
+        {
+          "name": "苏莉",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 3,
+          "count": 3,
+          "detail": {
+            "9.9元权益包": 1,
+            "天翼智铃基础版": 1,
+            "积分兑换100分钟（有效期1月）": 1
+          },
+          "rank": 58
+        },
+        {
+          "name": "许可",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1,
+            "积分兑换15G流量包（有效期1月）": 1
+          },
+          "rank": 59
+        },
+        {
+          "name": "赵琰",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 3,
+          "count": 3,
+          "detail": {
+            "9.9元权益包": 1,
+            "积分兑换6G流量包（有效期1月）": 2
+          },
+          "rank": 60
+        },
+        {
+          "name": "郑明丽",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "9.9元权益包": 1,
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 61
+        },
+        {
+          "name": "闫裕",
+          "bigGroup": "扬帆组",
+          "smallGroup": "扬帆组3组",
+          "matched": true,
+          "score": 3,
+          "count": 2,
+          "detail": {
+            "30元40G流量包提速月包（3个月）": 1,
+            "积分兑换30G流量包（有效期1月）": 1
+          },
+          "rank": 62
+        },
+        {
+          "name": "零英霞",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组2组",
+          "matched": true,
+          "score": 3,
+          "count": 3,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 2,
+            "积分兑换30G流量包（有效期1月）": 1
+          },
+          "rank": 63
+        },
+        {
+          "name": "云燕茹",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 64
+        },
+        {
+          "name": "张文冰",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组2组",
+          "matched": true,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "9元10G通用流量权益-202206版": 1
+          },
+          "rank": 65
+        },
+        {
+          "name": "张莹",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 2,
+          "count": 2,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 66
+        },
+        {
+          "name": "李玥怡",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组1组",
+          "matched": true,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1
+          },
+          "rank": 67
+        },
+        {
+          "name": "杨洁",
+          "bigGroup": "领航组",
+          "smallGroup": "领航组2组",
+          "matched": true,
+          "score": 2,
+          "count": 1,
+          "detail": {
+            "19元30GB国内提速流量包-24个月": 1
+          },
+          "rank": 68
+        },
+        {
+          "name": "郝英",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组1组",
+          "matched": true,
+          "score": 2,
+          "count": 2,
+          "detail": {
+            "5元600M宽带提速月包202504版": 1,
+            "积分兑换15G流量包（有效期1月）": 1
+          },
+          "rank": 69
+        },
+        {
+          "name": "高建萍",
+          "bigGroup": "晶晶组",
+          "smallGroup": "暖心组",
+          "matched": true,
+          "score": 2,
+          "count": 2,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 1,
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 70
+        },
+        {
+          "name": "张振楠",
+          "bigGroup": "星耀组",
+          "smallGroup": "星耀组2组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 71
+        },
+        {
+          "name": "张羽靖",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组1组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换200分钟（有效期1月）": 1
+          },
+          "rank": 72
+        },
+        {
+          "name": "温姝然",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组1组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换15G流量包（有效期1月）": 1
+          },
+          "rank": 73
+        },
+        {
+          "name": "王琪",
+          "bigGroup": "左娜组",
+          "smallGroup": "乘风组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 74
+        },
+        {
+          "name": "田媛媛",
+          "bigGroup": "天籁组",
+          "smallGroup": "天籁组1组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "5元600M宽带提速月包202504版": 1
+          },
+          "rank": 75
+        },
+        {
+          "name": "贾鹏",
+          "bigGroup": "待确认班组",
+          "smallGroup": "待确认小组",
+          "matched": false,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换6G流量包（有效期1月）": 1
+          },
+          "rank": 76
+        },
+        {
+          "name": "高庆羽",
+          "bigGroup": "先锋组",
+          "smallGroup": "先锋组3组",
+          "matched": true,
+          "score": 1,
+          "count": 1,
+          "detail": {
+            "积分兑换100分钟（有效期1月）": 1
+          },
+          "rank": 77
+        }
+      ],
+      "totalCount": 596
     }
   ],
   "personal": [
@@ -64848,22 +67035,22 @@
       "bigGroup": "虎翼组",
       "smallGroup": "虎翼组1组",
       "matched": true,
-      "score": 837,
-      "count": 462,
+      "score": 865,
+      "count": 487,
       "detail": {
         "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 194,
+        "19元30GB国内提速流量包-24个月": 196,
         "20元20G-7天提速流量包": 21,
         "20元20G流量包提速月包（3个月）": 10,
         "30元30G-7天提速流量包": 4,
         "30元40G流量包提速月包（3个月）": 9,
         "35元20G连续包月流量包（首月19.9元）": 7,
-        "9元10G通用流量权益-202206版": 137,
+        "9元10G通用流量权益-202206版": 138,
         "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 8,
+        "积分兑换100分钟（有效期1月）": 10,
         "积分兑换15G流量包（有效期1月）": 1,
         "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 60
+        "积分兑换6G流量包（有效期1月）": 80
       },
       "rank": 1
     },
@@ -64872,11 +67059,11 @@
       "bigGroup": "青春组",
       "smallGroup": "青春组2组",
       "matched": true,
-      "score": 734,
-      "count": 533,
+      "score": 774,
+      "count": 571,
       "detail": {
         "15元10G包月流量包": 10,
-        "19元30GB国内提速流量包-24个月": 114,
+        "19元30GB国内提速流量包-24个月": 116,
         "20元20G-7天提速流量包": 33,
         "20元20G流量包提速月包（3个月）": 3,
         "30元30G-7天提速流量包": 7,
@@ -64887,11 +67074,11 @@
         "9元10G通用流量权益-202206版": 40,
         "天翼智铃基础版": 1,
         "套餐高迁": 6,
-        "积分兑换100分钟（有效期1月）": 47,
+        "积分兑换100分钟（有效期1月）": 56,
         "积分兑换15G流量包（有效期1月）": 28,
         "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 7,
-        "积分兑换6G流量包（有效期1月）": 216
+        "积分兑换30G流量包（有效期1月）": 8,
+        "积分兑换6G流量包（有效期1月）": 242
       },
       "rank": 2
     },
@@ -64900,11 +67087,11 @@
       "bigGroup": "青春组",
       "smallGroup": "青春组2组",
       "matched": true,
-      "score": 671,
-      "count": 479,
+      "score": 700,
+      "count": 502,
       "detail": {
         "15元10G包月流量包": 3,
-        "19元30GB国内提速流量包-24个月": 121,
+        "19元30GB国内提速流量包-24个月": 124,
         "20元20G-7天提速流量包": 31,
         "20元20G流量包提速月包（3个月）": 3,
         "30元30G-7天提速流量包": 3,
@@ -64913,53 +67100,26 @@
         "5元600M宽带提速月包202504版": 2,
         "9.9元权益包": 2,
         "9元10G通用流量权益-202206版": 48,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 48,
-        "积分兑换15G流量包（有效期1月）": 16,
+        "套餐高迁": 5,
+        "积分兑换100分钟（有效期1月）": 57,
+        "积分兑换15G流量包（有效期1月）": 17,
         "积分兑换200分钟（有效期1月）": 2,
         "积分兑换300分钟（有效期1月）": 4,
         "积分兑换30G流量包（有效期1月）": 7,
-        "积分兑换6G流量包（有效期1月）": 180
+        "积分兑换6G流量包（有效期1月）": 189
       },
       "rank": 3
-    },
-    {
-      "name": "郝英",
-      "bigGroup": "先锋组",
-      "smallGroup": "先锋组1组",
-      "matched": true,
-      "score": 562,
-      "count": 360,
-      "detail": {
-        "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 134,
-        "20元20G-7天提速流量包": 17,
-        "20元20G流量包提速月包（3个月）": 8,
-        "30元30G-7天提速流量包": 2,
-        "30元40G流量包提速月包（3个月）": 12,
-        "5元600M宽带提速月包202504版": 1,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 41,
-        "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 6,
-        "积分兑换15G流量包（有效期1月）": 46,
-        "积分兑换200分钟（有效期1月）": 2,
-        "积分兑换300分钟（有效期1月）": 7,
-        "积分兑换30G流量包（有效期1月）": 23,
-        "积分兑换6G流量包（有效期1月）": 54
-      },
-      "rank": 4
     },
     {
       "name": "敖登格日勒",
       "bigGroup": "领航组",
       "smallGroup": "领航组3组",
       "matched": true,
-      "score": 554,
-      "count": 344,
+      "score": 586,
+      "count": 375,
       "detail": {
         "15元10G包月流量包": 9,
-        "19元30GB国内提速流量包-24个月": 137,
+        "19元30GB国内提速流量包-24个月": 138,
         "20元20G-7天提速流量包": 42,
         "20元20G流量包提速月包（3个月）": 1,
         "30元30G-7天提速流量包": 2,
@@ -64974,48 +67134,101 @@
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换300分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 5,
-        "积分兑换6G流量包（有效期1月）": 48
+        "积分兑换6G流量包（有效期1月）": 78
       },
-      "rank": 5
+      "rank": 4
     },
     {
       "name": "姚佳慧",
       "bigGroup": "扬帆组",
       "smallGroup": "扬帆组2组",
       "matched": true,
-      "score": 548,
-      "count": 383,
+      "score": 584,
+      "count": 413,
       "detail": {
         "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 73,
+        "19元30GB国内提速流量包-24个月": 74,
         "20元20G-7天提速流量包": 38,
         "20元20G流量包提速月包（3个月）": 7,
         "30元30G-7天提速流量包": 7,
         "30元40G流量包提速月包（3个月）": 8,
         "35元20G连续包月流量包（首月19.9元）": 4,
         "9.9元权益包": 3,
-        "9元10G通用流量权益-202206版": 39,
+        "9元10G通用流量权益-202206版": 41,
         "天翼智铃基础版": 2,
-        "套餐高迁": 10,
-        "积分兑换100分钟（有效期1月）": 12,
-        "积分兑换15G流量包（有效期1月）": 69,
+        "套餐高迁": 11,
+        "积分兑换100分钟（有效期1月）": 19,
+        "积分兑换15G流量包（有效期1月）": 76,
         "积分兑换200分钟（有效期1月）": 11,
-        "积分兑换300分钟（有效期1月）": 3,
-        "积分兑换30G流量包（有效期1月）": 21,
-        "积分兑换6G流量包（有效期1月）": 72
+        "积分兑换300分钟（有效期1月）": 4,
+        "积分兑换30G流量包（有效期1月）": 24,
+        "积分兑换6G流量包（有效期1月）": 80
+      },
+      "rank": 5
+    },
+    {
+      "name": "郝英",
+      "bigGroup": "先锋组",
+      "smallGroup": "先锋组1组",
+      "matched": true,
+      "score": 570,
+      "count": 366,
+      "detail": {
+        "15元10G包月流量包": 4,
+        "19元30GB国内提速流量包-24个月": 136,
+        "20元20G-7天提速流量包": 17,
+        "20元20G流量包提速月包（3个月）": 8,
+        "30元30G-7天提速流量包": 2,
+        "30元40G流量包提速月包（3个月）": 12,
+        "5元600M宽带提速月包202504版": 3,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 41,
+        "套餐高迁": 1,
+        "积分兑换100分钟（有效期1月）": 6,
+        "积分兑换15G流量包（有效期1月）": 47,
+        "积分兑换200分钟（有效期1月）": 2,
+        "积分兑换300分钟（有效期1月）": 7,
+        "积分兑换30G流量包（有效期1月）": 23,
+        "积分兑换6G流量包（有效期1月）": 55
       },
       "rank": 6
+    },
+    {
+      "name": "高秀丽",
+      "bigGroup": "卓越组",
+      "smallGroup": "卓越组1组",
+      "matched": true,
+      "score": 570,
+      "count": 462,
+      "detail": {
+        "15元10G包月流量包": 8,
+        "19元30GB国内提速流量包-24个月": 45,
+        "20元20G-7天提速流量包": 35,
+        "20元20G流量包提速月包（3个月）": 16,
+        "30元30G-7天提速流量包": 2,
+        "30元40G流量包提速月包（3个月）": 17,
+        "5元600M宽带提速月包202504版": 1,
+        "9元10G通用流量权益-202206版": 13,
+        "套餐高迁": 3,
+        "积分兑换100分钟（有效期1月）": 47,
+        "积分兑换15G流量包（有效期1月）": 13,
+        "积分兑换200分钟（有效期1月）": 2,
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 3,
+        "积分兑换6G流量包（有效期1月）": 255
+      },
+      "rank": 7
     },
     {
       "name": "张丽云",
       "bigGroup": "青春组",
       "smallGroup": "青春组1组",
       "matched": true,
-      "score": 532,
-      "count": 351,
+      "score": 562,
+      "count": 380,
       "detail": {
         "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 67,
+        "19元30GB国内提速流量包-24个月": 68,
         "20元20G-7天提速流量包": 16,
         "20元20G流量包提速月包（3个月）": 12,
         "30元30G-7天提速流量包": 4,
@@ -65024,78 +67237,25 @@
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 78,
         "套餐高迁": 2,
-        "积分兑换100分钟（有效期1月）": 15,
-        "积分兑换15G流量包（有效期1月）": 56,
+        "积分兑换100分钟（有效期1月）": 25,
+        "积分兑换15G流量包（有效期1月）": 59,
         "积分兑换200分钟（有效期1月）": 10,
         "积分兑换300分钟（有效期1月）": 6,
         "积分兑换30G流量包（有效期1月）": 8,
-        "积分兑换6G流量包（有效期1月）": 58
-      },
-      "rank": 7
-    },
-    {
-      "name": "高秀丽",
-      "bigGroup": "卓越组",
-      "smallGroup": "卓越组1组",
-      "matched": true,
-      "score": 526,
-      "count": 424,
-      "detail": {
-        "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 42,
-        "20元20G-7天提速流量包": 35,
-        "20元20G流量包提速月包（3个月）": 16,
-        "30元30G-7天提速流量包": 2,
-        "30元40G流量包提速月包（3个月）": 15,
-        "5元600M宽带提速月包202504版": 1,
-        "9元10G通用流量权益-202206版": 12,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 35,
-        "积分兑换15G流量包（有效期1月）": 13,
-        "积分兑换200分钟（有效期1月）": 2,
-        "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 3,
-        "积分兑换6G流量包（有效期1月）": 235
+        "积分兑换6G流量包（有效期1月）": 73
       },
       "rank": 8
-    },
-    {
-      "name": "白明宇",
-      "bigGroup": "卓越组",
-      "smallGroup": "卓越组2组",
-      "matched": true,
-      "score": 516,
-      "count": 348,
-      "detail": {
-        "15元10G包月流量包": 7,
-        "19元30GB国内提速流量包-24个月": 98,
-        "20元20G-7天提速流量包": 30,
-        "20元20G流量包提速月包（3个月）": 5,
-        "30元30G-7天提速流量包": 4,
-        "30元40G流量包提速月包（3个月）": 2,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 43,
-        "天翼智铃基础版": 1,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 5,
-        "积分兑换15G流量包（有效期1月）": 9,
-        "积分兑换200分钟（有效期1月）": 5,
-        "积分兑换30G流量包（有效期1月）": 3,
-        "积分兑换6G流量包（有效期1月）": 129
-      },
-      "rank": 9
     },
     {
       "name": "李曾辉",
       "bigGroup": "星耀组",
       "smallGroup": "星耀组3组",
       "matched": true,
-      "score": 510,
-      "count": 324,
+      "score": 536,
+      "count": 345,
       "detail": {
         "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 116,
+        "19元30GB国内提速流量包-24个月": 121,
         "20元20G-7天提速流量包": 35,
         "20元20G流量包提速月包（3个月）": 1,
         "30元30G-7天提速流量包": 4,
@@ -65104,20 +67264,74 @@
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 27,
         "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 12,
-        "积分兑换15G流量包（有效期1月）": 25,
+        "积分兑换100分钟（有效期1月）": 17,
+        "积分兑换15G流量包（有效期1月）": 31,
         "积分兑换200分钟（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 63
+        "积分兑换6G流量包（有效期1月）": 68
+      },
+      "rank": 9
+    },
+    {
+      "name": "白明宇",
+      "bigGroup": "卓越组",
+      "smallGroup": "卓越组2组",
+      "matched": true,
+      "score": 523,
+      "count": 353,
+      "detail": {
+        "15元10G包月流量包": 7,
+        "19元30GB国内提速流量包-24个月": 99,
+        "20元20G-7天提速流量包": 30,
+        "20元20G流量包提速月包（3个月）": 5,
+        "30元30G-7天提速流量包": 4,
+        "30元40G流量包提速月包（3个月）": 2,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 44,
+        "天翼智铃基础版": 1,
+        "套餐高迁": 4,
+        "积分兑换100分钟（有效期1月）": 5,
+        "积分兑换15G流量包（有效期1月）": 9,
+        "积分兑换200分钟（有效期1月）": 5,
+        "积分兑换30G流量包（有效期1月）": 3,
+        "积分兑换6G流量包（有效期1月）": 132
       },
       "rank": 10
+    },
+    {
+      "name": "银芳芳",
+      "bigGroup": "雄鹰组",
+      "smallGroup": "雄鹰组2组",
+      "matched": true,
+      "score": 515,
+      "count": 370,
+      "detail": {
+        "15元10G包月流量包": 6,
+        "19元30GB国内提速流量包-24个月": 56,
+        "20元20G-7天提速流量包": 26,
+        "20元20G流量包提速月包（3个月）": 8,
+        "30元30G-7天提速流量包": 11,
+        "30元40G流量包提速月包（3个月）": 19,
+        "35元20G连续包月流量包（首月19.9元）": 4,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 40,
+        "套餐高迁": 4,
+        "积分兑换100分钟（有效期1月）": 22,
+        "积分兑换15G流量包（有效期1月）": 31,
+        "积分兑换200分钟（有效期1月）": 5,
+        "积分兑换300分钟（有效期1月）": 9,
+        "积分兑换30G流量包（有效期1月）": 10,
+        "积分兑换6G流量包（有效期1月）": 117
+      },
+      "rank": 11
     },
     {
       "name": "苏志婷",
       "bigGroup": "星耀组",
       "smallGroup": "星耀组3组",
       "matched": true,
-      "score": 506,
-      "count": 304,
+      "score": 512,
+      "count": 310,
       "detail": {
         "15元10G包月流量包": 12,
         "19元30GB国内提速流量包-24个月": 115,
@@ -65131,78 +67345,23 @@
         "天翼智铃基础版": 1,
         "套餐高迁": 4,
         "积分兑换100分钟（有效期1月）": 4,
-        "积分兑换15G流量包（有效期1月）": 23,
+        "积分兑换15G流量包（有效期1月）": 27,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 50
-      },
-      "rank": 11
-    },
-    {
-      "name": "李婧",
-      "bigGroup": "领航组",
-      "smallGroup": "领航组1组",
-      "matched": true,
-      "score": 488,
-      "count": 311,
-      "detail": {
-        "15元10G包月流量包": 5,
-        "19元30GB国内提速流量包-24个月": 112,
-        "20元20G-7天提速流量包": 15,
-        "20元20G流量包提速月包（3个月）": 4,
-        "30元30G-7天提速流量包": 2,
-        "30元40G流量包提速月包（3个月）": 14,
-        "35元20G连续包月流量包（首月19.9元）": 6,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 21,
-        "天翼智铃基础版": 4,
-        "套餐高迁": 5,
-        "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 37,
-        "积分兑换200分钟（有效期1月）": 8,
-        "积分兑换300分钟（有效期1月）": 3,
-        "积分兑换30G流量包（有效期1月）": 9,
-        "积分兑换6G流量包（有效期1月）": 63
+        "积分兑换6G流量包（有效期1月）": 52
       },
       "rank": 12
-    },
-    {
-      "name": "银芳芳",
-      "bigGroup": "雄鹰组",
-      "smallGroup": "雄鹰组2组",
-      "matched": true,
-      "score": 483,
-      "count": 339,
-      "detail": {
-        "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 55,
-        "20元20G-7天提速流量包": 26,
-        "20元20G流量包提速月包（3个月）": 8,
-        "30元30G-7天提速流量包": 11,
-        "30元40G流量包提速月包（3个月）": 19,
-        "35元20G连续包月流量包（首月19.9元）": 4,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 40,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 18,
-        "积分兑换15G流量包（有效期1月）": 30,
-        "积分兑换200分钟（有效期1月）": 3,
-        "积分兑换300分钟（有效期1月）": 9,
-        "积分兑换30G流量包（有效期1月）": 8,
-        "积分兑换6G流量包（有效期1月）": 96
-      },
-      "rank": 13
     },
     {
       "name": "高莉娜",
       "bigGroup": "青春组",
       "smallGroup": "青春组1组",
       "matched": true,
-      "score": 469,
-      "count": 313,
+      "score": 508,
+      "count": 350,
       "detail": {
         "15元10G包月流量包": 5,
-        "19元30GB国内提速流量包-24个月": 86,
+        "19元30GB国内提速流量包-24个月": 88,
         "20元20G-7天提速流量包": 29,
         "20元20G流量包提速月包（3个月）": 5,
         "30元30G-7天提速流量包": 9,
@@ -65212,47 +67371,127 @@
         "9.9元权益包": 4,
         "9元10G通用流量权益-202206版": 38,
         "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 6,
+        "积分兑换100分钟（有效期1月）": 28,
         "积分兑换15G流量包（有效期1月）": 9,
         "积分兑换200分钟（有效期1月）": 2,
         "积分兑换300分钟（有效期1月）": 3,
         "积分兑换30G流量包（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 96
+        "积分兑换6G流量包（有效期1月）": 109
+      },
+      "rank": 13
+    },
+    {
+      "name": "李婧",
+      "bigGroup": "领航组",
+      "smallGroup": "领航组1组",
+      "matched": true,
+      "score": 505,
+      "count": 324,
+      "detail": {
+        "15元10G包月流量包": 5,
+        "19元30GB国内提速流量包-24个月": 115,
+        "20元20G-7天提速流量包": 15,
+        "20元20G流量包提速月包（3个月）": 4,
+        "30元30G-7天提速流量包": 2,
+        "30元40G流量包提速月包（3个月）": 14,
+        "35元20G连续包月流量包（首月19.9元）": 6,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 22,
+        "天翼智铃基础版": 4,
+        "套餐高迁": 5,
+        "积分兑换100分钟（有效期1月）": 6,
+        "积分兑换15G流量包（有效期1月）": 39,
+        "积分兑换200分钟（有效期1月）": 9,
+        "积分兑换300分钟（有效期1月）": 3,
+        "积分兑换30G流量包（有效期1月）": 9,
+        "积分兑换6G流量包（有效期1月）": 65
       },
       "rank": 14
+    },
+    {
+      "name": "巴彦格格",
+      "bigGroup": "领航组",
+      "smallGroup": "领航组3组",
+      "matched": true,
+      "score": 495,
+      "count": 341,
+      "detail": {
+        "15元10G包月流量包": 9,
+        "19元30GB国内提速流量包-24个月": 90,
+        "20元20G-7天提速流量包": 37,
+        "30元30G-7天提速流量包": 4,
+        "30元40G流量包提速月包（3个月）": 2,
+        "35元20G连续包月流量包（首月19.9元）": 6,
+        "5元600M宽带提速月包202504版": 1,
+        "9.9元权益包": 4,
+        "9元10G通用流量权益-202206版": 35,
+        "天翼智铃基础版": 2,
+        "套餐高迁": 4,
+        "积分兑换100分钟（有效期1月）": 27,
+        "积分兑换15G流量包（有效期1月）": 18,
+        "积分兑换200分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 3,
+        "积分兑换6G流量包（有效期1月）": 97
+      },
+      "rank": 15
+    },
+    {
+      "name": "刘慧",
+      "bigGroup": "雄鹰组",
+      "smallGroup": "雄鹰组3组",
+      "matched": true,
+      "score": 493,
+      "count": 338,
+      "detail": {
+        "15元10G包月流量包": 8,
+        "19元30GB国内提速流量包-24个月": 111,
+        "20元20G-7天提速流量包": 20,
+        "20元20G流量包提速月包（3个月）": 3,
+        "30元30G-7天提速流量包": 2,
+        "30元40G流量包提速月包（3个月）": 8,
+        "9.9元权益包": 8,
+        "9元10G通用流量权益-202206版": 16,
+        "套餐高迁": 3,
+        "积分兑换100分钟（有效期1月）": 18,
+        "积分兑换15G流量包（有效期1月）": 7,
+        "积分兑换200分钟（有效期1月）": 7,
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换6G流量包（有效期1月）": 125
+      },
+      "rank": 16
     },
     {
       "name": "赵晶",
       "bigGroup": "领航组",
       "smallGroup": "领航组1组",
       "matched": true,
-      "score": 468,
-      "count": 282,
+      "score": 477,
+      "count": 290,
       "detail": {
         "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 76,
+        "19元30GB国内提速流量包-24个月": 77,
         "20元20G-7天提速流量包": 15,
         "20元20G流量包提速月包（3个月）": 21,
         "30元30G-7天提速流量包": 1,
         "30元40G流量包提速月包（3个月）": 15,
         "35元20G连续包月流量包（首月19.9元）": 4,
-        "9.9元权益包": 6,
+        "9.9元权益包": 9,
         "9元10G通用流量权益-202206版": 53,
         "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 13,
+        "积分兑换100分钟（有效期1月）": 14,
         "积分兑换300分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 65
+        "积分兑换6G流量包（有效期1月）": 68
       },
-      "rank": 15
+      "rank": 17
     },
     {
       "name": "白希婷",
       "bigGroup": "卓越组",
       "smallGroup": "卓越组2组",
       "matched": true,
-      "score": 462,
-      "count": 297,
+      "score": 473,
+      "count": 308,
       "detail": {
         "15元10G包月流量包": 5,
         "19元30GB国内提速流量包-24个月": 74,
@@ -65264,12 +67503,64 @@
         "9.9元权益包": 4,
         "9元10G通用流量权益-202206版": 48,
         "套餐高迁": 6,
-        "积分兑换100分钟（有效期1月）": 8,
+        "积分兑换100分钟（有效期1月）": 9,
         "积分兑换15G流量包（有效期1月）": 5,
         "积分兑换30G流量包（有效期1月）": 6,
-        "积分兑换6G流量包（有效期1月）": 83
+        "积分兑换6G流量包（有效期1月）": 93
       },
-      "rank": 16
+      "rank": 18
+    },
+    {
+      "name": "李晨",
+      "bigGroup": "虎翼组",
+      "smallGroup": "虎翼组2组",
+      "matched": true,
+      "score": 466,
+      "count": 294,
+      "detail": {
+        "15元10G包月流量包": 13,
+        "19元30GB国内提速流量包-24个月": 98,
+        "20元20G-7天提速流量包": 23,
+        "30元30G-7天提速流量包": 7,
+        "30元40G流量包提速月包（3个月）": 9,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "5元600M宽带提速月包202504版": 2,
+        "9.9元权益包": 7,
+        "9元10G通用流量权益-202206版": 45,
+        "天翼智铃基础版": 1,
+        "套餐高迁": 2,
+        "积分兑换100分钟（有效期1月）": 12,
+        "积分兑换15G流量包（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 8,
+        "积分兑换6G流量包（有效期1月）": 64
+      },
+      "rank": 19
+    },
+    {
+      "name": "零英霞",
+      "bigGroup": "先锋组",
+      "smallGroup": "先锋组2组",
+      "matched": true,
+      "score": 465,
+      "count": 304,
+      "detail": {
+        "15元10G包月流量包": 5,
+        "19元30GB国内提速流量包-24个月": 80,
+        "20元20G-7天提速流量包": 37,
+        "30元30G-7天提速流量包": 5,
+        "30元40G流量包提速月包（3个月）": 7,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 59,
+        "套餐高迁": 3,
+        "积分兑换100分钟（有效期1月）": 1,
+        "积分兑换15G流量包（有效期1月）": 26,
+        "积分兑换200分钟（有效期1月）": 3,
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 9,
+        "积分兑换6G流量包（有效期1月）": 64
+      },
+      "rank": 20
     },
     {
       "name": "温婧",
@@ -65296,145 +67587,91 @@
         "积分兑换30G流量包（有效期1月）": 8,
         "积分兑换6G流量包（有效期1月）": 43
       },
-      "rank": 17
-    },
-    {
-      "name": "巴彦格格",
-      "bigGroup": "领航组",
-      "smallGroup": "领航组3组",
-      "matched": true,
-      "score": 459,
-      "count": 308,
-      "detail": {
-        "15元10G包月流量包": 9,
-        "19元30GB国内提速流量包-24个月": 88,
-        "20元20G-7天提速流量包": 37,
-        "30元30G-7天提速流量包": 4,
-        "30元40G流量包提速月包（3个月）": 2,
-        "35元20G连续包月流量包（首月19.9元）": 6,
-        "5元600M宽带提速月包202504版": 1,
-        "9.9元权益包": 3,
-        "9元10G通用流量权益-202206版": 34,
-        "天翼智铃基础版": 2,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 16,
-        "积分兑换15G流量包（有效期1月）": 18,
-        "积分兑换200分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 80
-      },
-      "rank": 18
-    },
-    {
-      "name": "零英霞",
-      "bigGroup": "先锋组",
-      "smallGroup": "先锋组2组",
-      "matched": true,
-      "score": 449,
-      "count": 288,
-      "detail": {
-        "15元10G包月流量包": 5,
-        "19元30GB国内提速流量包-24个月": 80,
-        "20元20G-7天提速流量包": 37,
-        "30元30G-7天提速流量包": 5,
-        "30元40G流量包提速月包（3个月）": 7,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 59,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 1,
-        "积分兑换15G流量包（有效期1月）": 18,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 7,
-        "积分兑换6G流量包（有效期1月）": 61
-      },
-      "rank": 19
-    },
-    {
-      "name": "刘慧",
-      "bigGroup": "雄鹰组",
-      "smallGroup": "雄鹰组3组",
-      "matched": true,
-      "score": 448,
-      "count": 296,
-      "detail": {
-        "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 108,
-        "20元20G-7天提速流量包": 20,
-        "20元20G流量包提速月包（3个月）": 3,
-        "30元30G-7天提速流量包": 2,
-        "30元40G流量包提速月包（3个月）": 8,
-        "9.9元权益包": 5,
-        "9元10G通用流量权益-202206版": 16,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 8,
-        "积分兑换15G流量包（有效期1月）": 4,
-        "积分兑换200分钟（有效期1月）": 7,
-        "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 102
-      },
-      "rank": 20
-    },
-    {
-      "name": "李晨",
-      "bigGroup": "虎翼组",
-      "smallGroup": "虎翼组2组",
-      "matched": true,
-      "score": 444,
-      "count": 273,
-      "detail": {
-        "15元10G包月流量包": 13,
-        "19元30GB国内提速流量包-24个月": 97,
-        "20元20G-7天提速流量包": 23,
-        "30元30G-7天提速流量包": 7,
-        "30元40G流量包提速月包（3个月）": 9,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "5元600M宽带提速月包202504版": 1,
-        "9.9元权益包": 7,
-        "9元10G通用流量权益-202206版": 45,
-        "天翼智铃基础版": 1,
-        "套餐高迁": 2,
-        "积分兑换100分钟（有效期1月）": 6,
-        "积分兑换15G流量包（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 8,
-        "积分兑换6G流量包（有效期1月）": 51
-      },
       "rank": 21
     },
     {
-      "name": "杨洁",
-      "bigGroup": "领航组",
-      "smallGroup": "领航组2组",
+      "name": "张璇",
+      "bigGroup": "扬帆组",
+      "smallGroup": "扬帆组1组",
       "matched": true,
-      "score": 441,
-      "count": 279,
+      "score": 460,
+      "count": 293,
       "detail": {
-        "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 72,
-        "20元20G-7天提速流量包": 29,
-        "30元30G-7天提速流量包": 5,
-        "30元40G流量包提速月包（3个月）": 7,
-        "35元20G连续包月流量包（首月19.9元）": 3,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 42,
-        "套餐高迁": 10,
-        "积分兑换100分钟（有效期1月）": 8,
-        "积分兑换15G流量包（有效期1月）": 9,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 80
+        "15元10G包月流量包": 6,
+        "19元30GB国内提速流量包-24个月": 94,
+        "20元20G-7天提速流量包": 30,
+        "20元20G流量包提速月包（3个月）": 8,
+        "30元30G-7天提速流量包": 7,
+        "30元40G流量包提速月包（3个月）": 11,
+        "35元20G连续包月流量包（首月19.9元）": 2,
+        "9.9元权益包": 3,
+        "9元10G通用流量权益-202206版": 43,
+        "套餐高迁": 1,
+        "积分兑换100分钟（有效期1月）": 4,
+        "积分兑换15G流量包（有效期1月）": 20,
+        "积分兑换200分钟（有效期1月）": 4,
+        "积分兑换30G流量包（有效期1月）": 9,
+        "积分兑换6G流量包（有效期1月）": 51
       },
       "rank": 22
+    },
+    {
+      "name": "李慧敏",
+      "bigGroup": "卓越组",
+      "smallGroup": "卓越组3组",
+      "matched": true,
+      "score": 451,
+      "count": 302,
+      "detail": {
+        "15元10G包月流量包": 8,
+        "19元30GB国内提速流量包-24个月": 81,
+        "20元20G-7天提速流量包": 34,
+        "30元30G-7天提速流量包": 10,
+        "30元40G流量包提速月包（3个月）": 15,
+        "5元600M宽带提速月包202504版": 1,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 39,
+        "套餐高迁": 2,
+        "积分兑换100分钟（有效期1月）": 4,
+        "积分兑换15G流量包（有效期1月）": 3,
+        "积分兑换200分钟（有效期1月）": 2,
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 99
+      },
+      "rank": 23
+    },
+    {
+      "name": "孙佳敏",
+      "bigGroup": "星耀组",
+      "smallGroup": "星耀组1组",
+      "matched": true,
+      "score": 450,
+      "count": 288,
+      "detail": {
+        "15元10G包月流量包": 8,
+        "19元30GB国内提速流量包-24个月": 88,
+        "20元20G-7天提速流量包": 21,
+        "30元30G-7天提速流量包": 6,
+        "30元40G流量包提速月包（3个月）": 7,
+        "35元20G连续包月流量包（首月19.9元）": 2,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 57,
+        "积分兑换100分钟（有效期1月）": 10,
+        "积分兑换15G流量包（有效期1月）": 43,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 5,
+        "积分兑换6G流量包（有效期1月）": 39
+      },
+      "rank": 24
     },
     {
       "name": "张燕飞",
       "bigGroup": "青春组",
       "smallGroup": "青春组2组",
       "matched": true,
-      "score": 439,
-      "count": 326,
+      "score": 450,
+      "count": 336,
       "detail": {
         "15元10G包月流量包": 4,
         "19元30GB国内提速流量包-24个月": 69,
@@ -65443,140 +67680,90 @@
         "30元40G流量包提速月包（3个月）": 4,
         "35元20G连续包月流量包（首月19.9元）": 1,
         "9.9元权益包": 4,
-        "9元10G通用流量权益-202206版": 23,
+        "9元10G通用流量权益-202206版": 24,
         "套餐高迁": 4,
         "积分兑换100分钟（有效期1月）": 37,
         "积分兑换15G流量包（有效期1月）": 15,
         "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 128
-      },
-      "rank": 23
-    },
-    {
-      "name": "张璇",
-      "bigGroup": "扬帆组",
-      "smallGroup": "扬帆组1组",
-      "matched": true,
-      "score": 438,
-      "count": 273,
-      "detail": {
-        "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 92,
-        "20元20G-7天提速流量包": 30,
-        "20元20G流量包提速月包（3个月）": 8,
-        "30元30G-7天提速流量包": 7,
-        "30元40G流量包提速月包（3个月）": 11,
-        "35元20G连续包月流量包（首月19.9元）": 2,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 43,
-        "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 18,
-        "积分兑换200分钟（有效期1月）": 3,
-        "积分兑换30G流量包（有效期1月）": 8,
-        "积分兑换6G流量包（有效期1月）": 40
-      },
-      "rank": 24
-    },
-    {
-      "name": "孙佳敏",
-      "bigGroup": "星耀组",
-      "smallGroup": "星耀组1组",
-      "matched": true,
-      "score": 436,
-      "count": 276,
-      "detail": {
-        "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 86,
-        "20元20G-7天提速流量包": 21,
-        "30元30G-7天提速流量包": 6,
-        "30元40G流量包提速月包（3个月）": 7,
-        "35元20G连续包月流量包（首月19.9元）": 2,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 57,
-        "积分兑换100分钟（有效期1月）": 7,
-        "积分兑换15G流量包（有效期1月）": 41,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 5,
-        "积分兑换6G流量包（有效期1月）": 34
+        "积分兑换6G流量包（有效期1月）": 137
       },
       "rank": 25
     },
     {
-      "name": "李玥怡",
+      "name": "杨洁",
       "bigGroup": "领航组",
-      "smallGroup": "领航组1组",
+      "smallGroup": "领航组2组",
       "matched": true,
-      "score": 431,
-      "count": 275,
-      "detail": {
-        "15元10G包月流量包": 11,
-        "19元30GB国内提速流量包-24个月": 76,
-        "20元20G-7天提速流量包": 40,
-        "20元20G流量包提速月包（3个月）": 2,
-        "30元30G-7天提速流量包": 5,
-        "30元40G流量包提速月包（3个月）": 8,
-        "35元20G连续包月流量包（首月19.9元）": 7,
-        "5元600M宽带提速月包202504版": 2,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 40,
-        "天翼智铃基础版": 4,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 4,
-        "积分兑换15G流量包（有效期1月）": 1,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 68
-      },
-      "rank": 26
-    },
-    {
-      "name": "李慧敏",
-      "bigGroup": "卓越组",
-      "smallGroup": "卓越组3组",
-      "matched": true,
-      "score": 430,
-      "count": 284,
+      "score": 447,
+      "count": 283,
       "detail": {
         "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 80,
-        "20元20G-7天提速流量包": 34,
-        "30元30G-7天提速流量包": 10,
-        "30元40G流量包提速月包（3个月）": 14,
-        "5元600M宽带提速月包202504版": 1,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 38,
-        "套餐高迁": 2,
-        "积分兑换100分钟（有效期1月）": 3,
-        "积分兑换15G流量包（有效期1月）": 3,
-        "积分兑换200分钟（有效期1月）": 2,
-        "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 85
+        "19元30GB国内提速流量包-24个月": 74,
+        "20元20G-7天提速流量包": 29,
+        "30元30G-7天提速流量包": 5,
+        "30元40G流量包提速月包（3个月）": 7,
+        "35元20G连续包月流量包（首月19.9元）": 3,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 42,
+        "套餐高迁": 10,
+        "积分兑换100分钟（有效期1月）": 8,
+        "积分兑换15G流量包（有效期1月）": 10,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换300分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 2,
+        "积分兑换6G流量包（有效期1月）": 81
       },
-      "rank": 27
+      "rank": 26
     },
     {
       "name": "王娟",
       "bigGroup": "卓越组",
       "smallGroup": "卓越组1组",
       "matched": true,
-      "score": 426,
-      "count": 267,
+      "score": 445,
+      "count": 284,
       "detail": {
         "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 111,
+        "19元30GB国内提速流量包-24个月": 112,
         "20元20G-7天提速流量包": 9,
         "30元40G流量包提速月包（3个月）": 6,
         "35元20G连续包月流量包（首月19.9元）": 6,
         "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 25,
+        "9元10G通用流量权益-202206版": 26,
         "天翼智铃基础版": 1,
         "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 10,
+        "积分兑换100分钟（有效期1月）": 12,
         "积分兑换15G流量包（有效期1月）": 8,
         "积分兑换300分钟（有效期1月）": 2,
         "积分兑换30G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 78
+        "积分兑换6G流量包（有效期1月）": 91
+      },
+      "rank": 27
+    },
+    {
+      "name": "郭璇",
+      "bigGroup": "青春组",
+      "smallGroup": "青春组1组",
+      "matched": true,
+      "score": 436,
+      "count": 319,
+      "detail": {
+        "15元10G包月流量包": 3,
+        "19元30GB国内提速流量包-24个月": 69,
+        "20元20G-7天提速流量包": 35,
+        "20元20G流量包提速月包（3个月）": 1,
+        "30元30G-7天提速流量包": 5,
+        "30元40G流量包提速月包（3个月）": 7,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "5元600M宽带提速月包202504版": 1,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 27,
+        "套餐高迁": 3,
+        "积分兑换100分钟（有效期1月）": 26,
+        "积分兑换15G流量包（有效期1月）": 24,
+        "积分兑换300分钟（有效期1月）": 6,
+        "积分兑换30G流量包（有效期1月）": 12,
+        "积分兑换6G流量包（有效期1月）": 97
       },
       "rank": 28
     },
@@ -65585,11 +67772,11 @@
       "bigGroup": "领航组",
       "smallGroup": "领航组2组",
       "matched": true,
-      "score": 425,
-      "count": 269,
+      "score": 434,
+      "count": 275,
       "detail": {
         "15元10G包月流量包": 5,
-        "19元30GB国内提速流量包-24个月": 105,
+        "19元30GB国内提速流量包-24个月": 108,
         "20元20G-7天提速流量包": 30,
         "20元20G流量包提速月包（3个月）": 4,
         "30元30G-7天提速流量包": 5,
@@ -65599,20 +67786,47 @@
         "套餐高迁": 5,
         "积分兑换100分钟（有效期1月）": 6,
         "积分兑换15G流量包（有效期1月）": 25,
-        "积分兑换200分钟（有效期1月）": 4,
+        "积分兑换200分钟（有效期1月）": 5,
         "积分兑换300分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 3,
-        "积分兑换6G流量包（有效期1月）": 49
+        "积分兑换6G流量包（有效期1月）": 51
       },
       "rank": 29
+    },
+    {
+      "name": "李玥怡",
+      "bigGroup": "领航组",
+      "smallGroup": "领航组1组",
+      "matched": true,
+      "score": 434,
+      "count": 277,
+      "detail": {
+        "15元10G包月流量包": 11,
+        "19元30GB国内提速流量包-24个月": 77,
+        "20元20G-7天提速流量包": 40,
+        "20元20G流量包提速月包（3个月）": 2,
+        "30元30G-7天提速流量包": 5,
+        "30元40G流量包提速月包（3个月）": 8,
+        "35元20G连续包月流量包（首月19.9元）": 7,
+        "5元600M宽带提速月包202504版": 2,
+        "9.9元权益包": 3,
+        "9元10G通用流量权益-202206版": 40,
+        "天翼智铃基础版": 4,
+        "套餐高迁": 4,
+        "积分兑换100分钟（有效期1月）": 4,
+        "积分兑换15G流量包（有效期1月）": 1,
+        "积分兑换300分钟（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 68
+      },
+      "rank": 30
     },
     {
       "name": "索志娟",
       "bigGroup": "虎翼组",
       "smallGroup": "虎翼组3组",
       "matched": true,
-      "score": 424,
-      "count": 271,
+      "score": 434,
+      "count": 281,
       "detail": {
         "15元10G包月流量包": 5,
         "19元30GB国内提速流量包-24个月": 105,
@@ -65625,23 +67839,23 @@
         "9.9元权益包": 3,
         "9元10G通用流量权益-202206版": 22,
         "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 7,
+        "积分兑换100分钟（有效期1月）": 13,
         "积分兑换15G流量包（有效期1月）": 4,
         "积分兑换30G流量包（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 69
+        "积分兑换6G流量包（有效期1月）": 73
       },
-      "rank": 30
+      "rank": 31
     },
     {
       "name": "敖珊珊",
       "bigGroup": "天籁组",
       "smallGroup": "天籁组2组",
       "matched": true,
-      "score": 412,
-      "count": 258,
+      "score": 432,
+      "count": 277,
       "detail": {
         "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 77,
+        "19元30GB国内提速流量包-24个月": 78,
         "20元20G-7天提速流量包": 40,
         "20元20G流量包提速月包（3个月）": 1,
         "30元30G-7天提速流量包": 6,
@@ -65650,49 +67864,126 @@
         "9.9元权益包": 3,
         "9元10G通用流量权益-202206版": 33,
         "套餐高迁": 9,
-        "积分兑换100分钟（有效期1月）": 7,
-        "积分兑换15G流量包（有效期1月）": 21,
+        "积分兑换100分钟（有效期1月）": 10,
+        "积分兑换15G流量包（有效期1月）": 23,
         "积分兑换200分钟（有效期1月）": 3,
         "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 7,
-        "积分兑换6G流量包（有效期1月）": 33
-      },
-      "rank": 31
-    },
-    {
-      "name": "王鑫",
-      "bigGroup": "扬帆组",
-      "smallGroup": "扬帆组2组",
-      "matched": true,
-      "score": 407,
-      "count": 260,
-      "detail": {
-        "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 71,
-        "20元20G-7天提速流量包": 25,
-        "20元20G流量包提速月包（3个月）": 3,
-        "30元30G-7天提速流量包": 9,
-        "30元40G流量包提速月包（3个月）": 8,
-        "5元600M宽带提速月包202504版": 1,
-        "9.9元权益包": 7,
-        "9元10G通用流量权益-202206版": 50,
-        "天翼智铃基础版": 1,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 5,
-        "积分兑换15G流量包（有效期1月）": 17,
-        "积分兑换300分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 7,
         "积分兑换6G流量包（有效期1月）": 46
       },
       "rank": 32
     },
     {
+      "name": "郑倩倩",
+      "bigGroup": "青春组",
+      "smallGroup": "青春组2组",
+      "matched": true,
+      "score": 416,
+      "count": 268,
+      "detail": {
+        "15元10G包月流量包": 4,
+        "19元30GB国内提速流量包-24个月": 77,
+        "20元20G-7天提速流量包": 26,
+        "20元20G流量包提速月包（3个月）": 5,
+        "30元30G-7天提速流量包": 2,
+        "30元40G流量包提速月包（3个月）": 7,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "9.9元权益包": 3,
+        "9元10G通用流量权益-202206版": 42,
+        "套餐高迁": 4,
+        "积分兑换100分钟（有效期1月）": 6,
+        "积分兑换15G流量包（有效期1月）": 17,
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 6,
+        "积分兑换6G流量包（有效期1月）": 66
+      },
+      "rank": 33
+    },
+    {
+      "name": "王鑫",
+      "bigGroup": "扬帆组",
+      "smallGroup": "扬帆组2组",
+      "matched": true,
+      "score": 412,
+      "count": 263,
+      "detail": {
+        "15元10G包月流量包": 6,
+        "19元30GB国内提速流量包-24个月": 72,
+        "20元20G-7天提速流量包": 25,
+        "20元20G流量包提速月包（3个月）": 3,
+        "30元30G-7天提速流量包": 9,
+        "30元40G流量包提速月包（3个月）": 8,
+        "5元600M宽带提速月包202504版": 1,
+        "9.9元权益包": 7,
+        "9元10G通用流量权益-202206版": 51,
+        "天翼智铃基础版": 1,
+        "套餐高迁": 3,
+        "积分兑换100分钟（有效期1月）": 5,
+        "积分兑换15G流量包（有效期1月）": 17,
+        "积分兑换300分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 7,
+        "积分兑换6G流量包（有效期1月）": 47
+      },
+      "rank": 34
+    },
+    {
+      "name": "赵慧",
+      "bigGroup": "先锋组",
+      "smallGroup": "先锋组3组",
+      "matched": true,
+      "score": 412,
+      "count": 264,
+      "detail": {
+        "15元10G包月流量包": 7,
+        "19元30GB国内提速流量包-24个月": 105,
+        "20元20G-7天提速流量包": 34,
+        "30元30G-7天提速流量包": 8,
+        "30元40G流量包提速月包（3个月）": 2,
+        "35元20G连续包月流量包（首月19.9元）": 4,
+        "9.9元权益包": 5,
+        "9元10G通用流量权益-202206版": 12,
+        "套餐高迁": 6,
+        "积分兑换100分钟（有效期1月）": 15,
+        "积分兑换15G流量包（有效期1月）": 14,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换300分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 4,
+        "积分兑换6G流量包（有效期1月）": 46
+      },
+      "rank": 35
+    },
+    {
+      "name": "董鹏",
+      "bigGroup": "卓越组",
+      "smallGroup": "卓越组1组",
+      "matched": true,
+      "score": 407,
+      "count": 286,
+      "detail": {
+        "15元10G包月流量包": 5,
+        "19元30GB国内提速流量包-24个月": 74,
+        "20元20G-7天提速流量包": 37,
+        "20元20G流量包提速月包（3个月）": 4,
+        "30元30G-7天提速流量包": 5,
+        "30元40G流量包提速月包（3个月）": 7,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 28,
+        "套餐高迁": 1,
+        "积分兑换100分钟（有效期1月）": 9,
+        "积分兑换15G流量包（有效期1月）": 20,
+        "积分兑换300分钟（有效期1月）": 3,
+        "积分兑换30G流量包（有效期1月）": 6,
+        "积分兑换6G流量包（有效期1月）": 86
+      },
+      "rank": 36
+    },
+    {
       "name": "田媛媛",
       "bigGroup": "天籁组",
       "smallGroup": "天籁组1组",
       "matched": true,
-      "score": 402,
-      "count": 263,
+      "score": 406,
+      "count": 267,
       "detail": {
         "15元10G包月流量包": 8,
         "19元30GB国内提速流量包-24个月": 81,
@@ -65701,50 +67992,25 @@
         "30元30G-7天提速流量包": 8,
         "30元40G流量包提速月包（3个月）": 8,
         "35元20G连续包月流量包（首月19.9元）": 1,
+        "5元600M宽带提速月包202504版": 1,
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 27,
         "套餐高迁": 4,
         "积分兑换100分钟（有效期1月）": 4,
-        "积分兑换15G流量包（有效期1月）": 30,
-        "积分兑换300分钟（有效期1月）": 3,
+        "积分兑换15G流量包（有效期1月）": 31,
+        "积分兑换300分钟（有效期1月）": 5,
         "积分兑换30G流量包（有效期1月）": 10,
         "积分兑换6G流量包（有效期1月）": 30
       },
-      "rank": 33
-    },
-    {
-      "name": "郑倩倩",
-      "bigGroup": "青春组",
-      "smallGroup": "青春组2组",
-      "matched": true,
-      "score": 402,
-      "count": 256,
-      "detail": {
-        "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 76,
-        "20元20G-7天提速流量包": 26,
-        "20元20G流量包提速月包（3个月）": 5,
-        "30元30G-7天提速流量包": 2,
-        "30元40G流量包提速月包（3个月）": 7,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "9.9元权益包": 3,
-        "9元10G通用流量权益-202206版": 41,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 3,
-        "积分兑换15G流量包（有效期1月）": 16,
-        "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 5,
-        "积分兑换6G流量包（有效期1月）": 61
-      },
-      "rank": 34
+      "rank": 37
     },
     {
       "name": "刘晓琼",
       "bigGroup": "虎翼组",
       "smallGroup": "虎翼组3组",
       "matched": true,
-      "score": 393,
-      "count": 261,
+      "score": 403,
+      "count": 271,
       "detail": {
         "15元10G包月流量包": 7,
         "19元30GB国内提速流量包-24个月": 71,
@@ -65756,76 +68022,50 @@
         "9.9元权益包": 2,
         "9元10G通用流量权益-202206版": 29,
         "套餐高迁": 5,
-        "积分兑换100分钟（有效期1月）": 24,
+        "积分兑换100分钟（有效期1月）": 25,
         "积分兑换15G流量包（有效期1月）": 14,
         "积分兑换200分钟（有效期1月）": 2,
         "积分兑换30G流量包（有效期1月）": 3,
-        "积分兑换6G流量包（有效期1月）": 62
+        "积分兑换6G流量包（有效期1月）": 71
       },
-      "rank": 35
-    },
-    {
-      "name": "赵慧",
-      "bigGroup": "先锋组",
-      "smallGroup": "先锋组3组",
-      "matched": true,
-      "score": 393,
-      "count": 245,
-      "detail": {
-        "15元10G包月流量包": 7,
-        "19元30GB国内提速流量包-24个月": 105,
-        "20元20G-7天提速流量包": 34,
-        "30元30G-7天提速流量包": 8,
-        "30元40G流量包提速月包（3个月）": 2,
-        "35元20G连续包月流量包（首月19.9元）": 4,
-        "9.9元权益包": 5,
-        "9元10G通用流量权益-202206版": 12,
-        "套餐高迁": 6,
-        "积分兑换100分钟（有效期1月）": 4,
-        "积分兑换15G流量包（有效期1月）": 14,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 38
-      },
-      "rank": 36
+      "rank": 38
     },
     {
       "name": "高庆羽",
       "bigGroup": "先锋组",
       "smallGroup": "先锋组3组",
       "matched": true,
-      "score": 393,
-      "count": 255,
+      "score": 403,
+      "count": 262,
       "detail": {
         "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 59,
+        "19元30GB国内提速流量包-24个月": 60,
         "20元20G-7天提速流量包": 46,
         "20元20G流量包提速月包（3个月）": 1,
         "30元30G-7天提速流量包": 4,
         "30元40G流量包提速月包（3个月）": 7,
         "35元20G连续包月流量包（首月19.9元）": 4,
         "9.9元权益包": 5,
-        "9元10G通用流量权益-202206版": 38,
+        "9元10G通用流量权益-202206版": 40,
         "套餐高迁": 7,
-        "积分兑换100分钟（有效期1月）": 2,
+        "积分兑换100分钟（有效期1月）": 3,
         "积分兑换15G流量包（有效期1月）": 25,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 15,
-        "积分兑换6G流量包（有效期1月）": 33
+        "积分兑换6G流量包（有效期1月）": 36
       },
-      "rank": 37
+      "rank": 39
     },
     {
       "name": "秦帅",
       "bigGroup": "雄鹰组",
       "smallGroup": "雄鹰组1组",
       "matched": true,
-      "score": 392,
-      "count": 235,
+      "score": 398,
+      "count": 237,
       "detail": {
         "15元10G包月流量包": 2,
-        "19元30GB国内提速流量包-24个月": 89,
+        "19元30GB国内提速流量包-24个月": 90,
         "20元20G-7天提速流量包": 43,
         "20元20G流量包提速月包（3个月）": 2,
         "30元30G-7天提速流量包": 5,
@@ -65833,49 +68073,98 @@
         "35元20G连续包月流量包（首月19.9元）": 2,
         "9.9元权益包": 4,
         "9元10G通用流量权益-202206版": 15,
-        "套餐高迁": 11,
+        "套餐高迁": 12,
         "积分兑换100分钟（有效期1月）": 3,
         "积分兑换15G流量包（有效期1月）": 6,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换300分钟（有效期1月）": 1,
         "积分兑换6G流量包（有效期1月）": 37
       },
-      "rank": 38
+      "rank": 40
     },
     {
-      "name": "郭璇",
-      "bigGroup": "青春组",
-      "smallGroup": "青春组1组",
+      "name": "赵靖蓉",
+      "bigGroup": "雄鹰组",
+      "smallGroup": "雄鹰组2组",
       "matched": true,
       "score": 391,
-      "count": 275,
+      "count": 243,
       "detail": {
-        "15元10G包月流量包": 3,
-        "19元30GB国内提速流量包-24个月": 68,
-        "20元20G-7天提速流量包": 35,
-        "20元20G流量包提速月包（3个月）": 1,
-        "30元30G-7天提速流量包": 5,
+        "15元10G包月流量包": 14,
+        "19元30GB国内提速流量包-24个月": 73,
+        "20元20G-7天提速流量包": 29,
+        "30元30G-7天提速流量包": 7,
         "30元40G流量包提速月包（3个月）": 7,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "5元600M宽带提速月包202504版": 1,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 27,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 11,
-        "积分兑换15G流量包（有效期1月）": 24,
-        "积分兑换300分钟（有效期1月）": 6,
-        "积分兑换30G流量包（有效期1月）": 12,
-        "积分兑换6G流量包（有效期1月）": 69
+        "35元20G连续包月流量包（首月19.9元）": 4,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 32,
+        "天翼智铃基础版": 3,
+        "套餐高迁": 6,
+        "积分兑换100分钟（有效期1月）": 3,
+        "积分兑换15G流量包（有效期1月）": 20,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 16,
+        "积分兑换6G流量包（有效期1月）": 27
       },
-      "rank": 39
+      "rank": 41
+    },
+    {
+      "name": "贾晓庆",
+      "bigGroup": "先锋组",
+      "smallGroup": "先锋组1组",
+      "matched": true,
+      "score": 390,
+      "count": 230,
+      "detail": {
+        "15元10G包月流量包": 11,
+        "19元30GB国内提速流量包-24个月": 88,
+        "20元20G-7天提速流量包": 27,
+        "20元20G流量包提速月包（3个月）": 3,
+        "30元30G-7天提速流量包": 5,
+        "30元40G流量包提速月包（3个月）": 8,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "9元10G通用流量权益-202206版": 49,
+        "天翼智铃基础版": 2,
+        "积分兑换15G流量包（有效期1月）": 10,
+        "积分兑换200分钟（有效期1月）": 3,
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 9,
+        "积分兑换6G流量包（有效期1月）": 12
+      },
+      "rank": 42
+    },
+    {
+      "name": "张海燕",
+      "bigGroup": "天籁组",
+      "smallGroup": "天籁组1组",
+      "matched": true,
+      "score": 387,
+      "count": 222,
+      "detail": {
+        "15元10G包月流量包": 6,
+        "19元30GB国内提速流量包-24个月": 97,
+        "20元20G-7天提速流量包": 22,
+        "30元30G-7天提速流量包": 3,
+        "30元40G流量包提速月包（3个月）": 7,
+        "35元20G连续包月流量包（首月19.9元）": 4,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 33,
+        "套餐高迁": 6,
+        "积分兑换100分钟（有效期1月）": 2,
+        "积分兑换15G流量包（有效期1月）": 15,
+        "积分兑换200分钟（有效期1月）": 3,
+        "积分兑换30G流量包（有效期1月）": 2,
+        "积分兑换6G流量包（有效期1月）": 20
+      },
+      "rank": 43
     },
     {
       "name": "袁杰",
       "bigGroup": "卓越组",
       "smallGroup": "卓越组2组",
       "matched": true,
-      "score": 383,
-      "count": 266,
+      "score": 387,
+      "count": 270,
       "detail": {
         "15元10G包月流量包": 6,
         "19元30GB国内提速流量包-24个月": 47,
@@ -65889,67 +68178,17 @@
         "积分兑换100分钟（有效期1月）": 12,
         "积分兑换15G流量包（有效期1月）": 4,
         "积分兑换30G流量包（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 98
+        "积分兑换6G流量包（有效期1月）": 102
       },
-      "rank": 40
-    },
-    {
-      "name": "贾晓庆",
-      "bigGroup": "先锋组",
-      "smallGroup": "先锋组1组",
-      "matched": true,
-      "score": 383,
-      "count": 226,
-      "detail": {
-        "15元10G包月流量包": 11,
-        "19元30GB国内提速流量包-24个月": 86,
-        "20元20G-7天提速流量包": 27,
-        "20元20G流量包提速月包（3个月）": 3,
-        "30元30G-7天提速流量包": 5,
-        "30元40G流量包提速月包（3个月）": 8,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "9元10G通用流量权益-202206版": 48,
-        "天翼智铃基础版": 2,
-        "积分兑换15G流量包（有效期1月）": 10,
-        "积分兑换200分钟（有效期1月）": 2,
-        "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 9,
-        "积分兑换6G流量包（有效期1月）": 12
-      },
-      "rank": 41
-    },
-    {
-      "name": "董鹏",
-      "bigGroup": "卓越组",
-      "smallGroup": "卓越组1组",
-      "matched": true,
-      "score": 378,
-      "count": 264,
-      "detail": {
-        "15元10G包月流量包": 5,
-        "19元30GB国内提速流量包-24个月": 70,
-        "20元20G-7天提速流量包": 36,
-        "20元20G流量包提速月包（3个月）": 4,
-        "30元30G-7天提速流量包": 5,
-        "30元40G流量包提速月包（3个月）": 5,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 27,
-        "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 7,
-        "积分兑换15G流量包（有效期1月）": 20,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 6,
-        "积分兑换6G流量包（有效期1月）": 76
-      },
-      "rank": 42
+      "rank": 44
     },
     {
       "name": "张云飞",
       "bigGroup": "先锋组",
       "smallGroup": "先锋组3组",
       "matched": true,
-      "score": 376,
-      "count": 242,
+      "score": 386,
+      "count": 252,
       "detail": {
         "15元10G包月流量包": 9,
         "19元30GB国内提速流量包-24个月": 76,
@@ -65960,46 +68199,47 @@
         "35元20G连续包月流量包（首月19.9元）": 2,
         "9元10G通用流量权益-202206版": 33,
         "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 6,
+        "积分兑换100分钟（有效期1月）": 7,
         "积分兑换15G流量包（有效期1月）": 23,
         "积分兑换200分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 6,
-        "积分兑换6G流量包（有效期1月）": 48
+        "积分兑换30G流量包（有效期1月）": 7,
+        "积分兑换6G流量包（有效期1月）": 56
       },
-      "rank": 43
+      "rank": 45
     },
     {
-      "name": "张海燕",
-      "bigGroup": "天籁组",
-      "smallGroup": "天籁组1组",
+      "name": "孟宪彬",
+      "bigGroup": "青春组",
+      "smallGroup": "青春组1组",
       "matched": true,
-      "score": 376,
-      "count": 214,
+      "score": 385,
+      "count": 262,
       "detail": {
         "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 95,
-        "20元20G-7天提速流量包": 22,
-        "30元30G-7天提速流量包": 3,
-        "30元40G流量包提速月包（3个月）": 7,
-        "35元20G连续包月流量包（首月19.9元）": 4,
+        "19元30GB国内提速流量包-24个月": 70,
+        "20元20G-7天提速流量包": 27,
+        "30元30G-7天提速流量包": 4,
+        "30元40G流量包提速月包（3个月）": 2,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "5元600M宽带提速月包202504版": 1,
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 32,
-        "套餐高迁": 6,
-        "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 13,
-        "积分兑换200分钟（有效期1月）": 3,
+        "天翼智铃基础版": 1,
+        "套餐高迁": 4,
+        "积分兑换100分钟（有效期1月）": 19,
+        "积分兑换15G流量包（有效期1月）": 27,
         "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 18
+        "积分兑换6G流量包（有效期1月）": 65
       },
-      "rank": 44
+      "rank": 46
     },
     {
       "name": "李海越",
       "bigGroup": "星耀组",
       "smallGroup": "星耀组3组",
       "matched": true,
-      "score": 374,
-      "count": 251,
+      "score": 384,
+      "count": 261,
       "detail": {
         "15元10G包月流量包": 7,
         "19元30GB国内提速流量包-24个月": 80,
@@ -66013,48 +68253,48 @@
         "天翼智铃基础版": 1,
         "套餐高迁": 1,
         "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 18,
-        "积分兑换30G流量包（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 32
+        "积分兑换15G流量包（有效期1月）": 19,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 5,
+        "积分兑换6G流量包（有效期1月）": 39
       },
-      "rank": 45
+      "rank": 47
     },
     {
-      "name": "赵靖蓉",
+      "name": "王艳清",
       "bigGroup": "雄鹰组",
-      "smallGroup": "雄鹰组2组",
+      "smallGroup": "雄鹰组1组",
       "matched": true,
-      "score": 372,
-      "count": 227,
+      "score": 381,
+      "count": 206,
       "detail": {
-        "15元10G包月流量包": 14,
+        "15元10G包月流量包": 8,
         "19元30GB国内提速流量包-24个月": 71,
-        "20元20G-7天提速流量包": 28,
-        "30元30G-7天提速流量包": 7,
-        "30元40G流量包提速月包（3个月）": 7,
+        "20元20G-7天提速流量包": 23,
+        "20元20G流量包提速月包（3个月）": 20,
+        "30元30G-7天提速流量包": 3,
+        "30元40G流量包提速月包（3个月）": 15,
         "35元20G连续包月流量包（首月19.9元）": 4,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 31,
-        "天翼智铃基础版": 3,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 39,
         "套餐高迁": 6,
-        "积分兑换100分钟（有效期1月）": 3,
-        "积分兑换15G流量包（有效期1月）": 17,
+        "积分兑换15G流量包（有效期1月）": 8,
         "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 12,
-        "积分兑换6G流量包（有效期1月）": 22
+        "积分兑换30G流量包（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 5
       },
-      "rank": 46
+      "rank": 48
     },
     {
       "name": "宋荣华",
       "bigGroup": "天籁组",
       "smallGroup": "天籁组2组",
       "matched": true,
-      "score": 367,
-      "count": 240,
+      "score": 378,
+      "count": 250,
       "detail": {
         "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 54,
+        "19元30GB国内提速流量包-24个月": 55,
         "20元20G-7天提速流量包": 40,
         "20元20G流量包提速月包（3个月）": 5,
         "30元30G-7天提速流量包": 7,
@@ -66062,61 +68302,10 @@
         "35元20G连续包月流量包（首月19.9元）": 4,
         "9元10G通用流量权益-202206版": 36,
         "套餐高迁": 5,
-        "积分兑换100分钟（有效期1月）": 6,
-        "积分兑换15G流量包（有效期1月）": 23,
-        "积分兑换30G流量包（有效期1月）": 6,
-        "积分兑换6G流量包（有效期1月）": 41
-      },
-      "rank": 47
-    },
-    {
-      "name": "孟宪彬",
-      "bigGroup": "青春组",
-      "smallGroup": "青春组1组",
-      "matched": true,
-      "score": 366,
-      "count": 245,
-      "detail": {
-        "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 68,
-        "20元20G-7天提速流量包": 27,
-        "30元30G-7天提速流量包": 4,
-        "30元40G流量包提速月包（3个月）": 2,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "5元600M宽带提速月包202504版": 1,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 32,
-        "天翼智铃基础版": 1,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 15,
-        "积分兑换15G流量包（有效期1月）": 27,
-        "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 54
-      },
-      "rank": 48
-    },
-    {
-      "name": "王艳清",
-      "bigGroup": "雄鹰组",
-      "smallGroup": "雄鹰组1组",
-      "matched": true,
-      "score": 365,
-      "count": 198,
-      "detail": {
-        "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 66,
-        "20元20G-7天提速流量包": 23,
-        "20元20G流量包提速月包（3个月）": 20,
-        "30元30G-7天提速流量包": 3,
-        "30元40G流量包提速月包（3个月）": 13,
-        "35元20G连续包月流量包（首月19.9元）": 4,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 38,
-        "套餐高迁": 6,
-        "积分兑换15G流量包（有效期1月）": 8,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 5
+        "积分兑换100分钟（有效期1月）": 7,
+        "积分兑换15G流量包（有效期1月）": 24,
+        "积分兑换30G流量包（有效期1月）": 8,
+        "积分兑换6G流量包（有效期1月）": 46
       },
       "rank": 49
     },
@@ -66125,62 +68314,36 @@
       "bigGroup": "天籁组",
       "smallGroup": "天籁组2组",
       "matched": true,
-      "score": 364,
-      "count": 243,
+      "score": 372,
+      "count": 249,
       "detail": {
         "15元10G包月流量包": 11,
         "19元30GB国内提速流量包-24个月": 43,
         "20元20G-7天提速流量包": 31,
         "20元20G流量包提速月包（3个月）": 3,
         "30元30G-7天提速流量包": 6,
-        "30元40G流量包提速月包（3个月）": 5,
+        "30元40G流量包提速月包（3个月）": 6,
         "35元20G连续包月流量包（首月19.9元）": 3,
         "5元600M宽带提速月包202504版": 2,
         "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 35,
+        "9元10G通用流量权益-202206版": 36,
         "套餐高迁": 7,
         "积分兑换100分钟（有效期1月）": 3,
-        "积分兑换15G流量包（有效期1月）": 23,
+        "积分兑换15G流量包（有效期1月）": 25,
         "积分兑换200分钟（有效期1月）": 4,
         "积分兑换300分钟（有效期1月）": 4,
-        "积分兑换30G流量包（有效期1月）": 16,
-        "积分兑换6G流量包（有效期1月）": 46
+        "积分兑换30G流量包（有效期1月）": 17,
+        "积分兑换6G流量包（有效期1月）": 47
       },
       "rank": 50
-    },
-    {
-      "name": "赵阳",
-      "bigGroup": "领航组",
-      "smallGroup": "领航组3组",
-      "matched": true,
-      "score": 354,
-      "count": 233,
-      "detail": {
-        "15元10G包月流量包": 1,
-        "19元30GB国内提速流量包-24个月": 73,
-        "20元20G-7天提速流量包": 48,
-        "20元20G流量包提速月包（3个月）": 3,
-        "30元30G-7天提速流量包": 7,
-        "30元40G流量包提速月包（3个月）": 8,
-        "35元20G连续包月流量包（首月19.9元）": 2,
-        "5元600M宽带提速月包202504版": 1,
-        "9元10G通用流量权益-202206版": 22,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 1,
-        "积分兑换15G流量包（有效期1月）": 15,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 6,
-        "积分兑换6G流量包（有效期1月）": 41
-      },
-      "rank": 51
     },
     {
       "name": "赵文霞",
       "bigGroup": "专席组",
       "smallGroup": "专席组1组",
       "matched": true,
-      "score": 350,
-      "count": 240,
+      "score": 368,
+      "count": 258,
       "detail": {
         "15元10G包月流量包": 2,
         "19元30GB国内提速流量包-24个月": 32,
@@ -66192,75 +68355,51 @@
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 41,
         "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 6,
+        "积分兑换100分钟（有效期1月）": 7,
         "积分兑换15G流量包（有效期1月）": 6,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换300分钟（有效期1月）": 4,
         "积分兑换30G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 86
+        "积分兑换6G流量包（有效期1月）": 103
       },
-      "rank": 52
+      "rank": 51
     },
     {
       "name": "邢建美",
       "bigGroup": "虎翼组",
       "smallGroup": "虎翼组2组",
       "matched": true,
-      "score": 350,
-      "count": 239,
+      "score": 365,
+      "count": 249,
       "detail": {
         "15元10G包月流量包": 7,
-        "19元30GB国内提速流量包-24个月": 42,
+        "19元30GB国内提速流量包-24个月": 44,
         "20元20G-7天提速流量包": 40,
         "20元20G流量包提速月包（3个月）": 4,
         "30元30G-7天提速流量包": 8,
         "30元40G流量包提速月包（3个月）": 3,
         "35元20G连续包月流量包（首月19.9元）": 2,
-        "9.9元权益包": 5,
+        "9.9元权益包": 6,
         "9元10G通用流量权益-202206版": 44,
         "天翼智铃基础版": 2,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 7,
-        "积分兑换15G流量包（有效期1月）": 10,
-        "积分兑换6G流量包（有效期1月）": 62
-      },
-      "rank": 53
-    },
-    {
-      "name": "闫裕",
-      "bigGroup": "扬帆组",
-      "smallGroup": "扬帆组3组",
-      "matched": true,
-      "score": 350,
-      "count": 234,
-      "detail": {
-        "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 73,
-        "20元20G-7天提速流量包": 40,
-        "20元20G流量包提速月包（3个月）": 2,
-        "30元30G-7天提速流量包": 10,
-        "30元40G流量包提速月包（3个月）": 1,
-        "35元20G连续包月流量包（首月19.9元）": 5,
-        "9元10G通用流量权益-202206版": 19,
         "套餐高迁": 4,
-        "积分兑换15G流量包（有效期1月）": 24,
-        "积分兑换200分钟（有效期1月）": 3,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 6,
-        "积分兑换6G流量包（有效期1月）": 42
+        "积分兑换100分钟（有效期1月）": 8,
+        "积分兑换15G流量包（有效期1月）": 10,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 66
       },
-      "rank": 54
+      "rank": 52
     },
     {
       "name": "尚晓霞",
       "bigGroup": "星耀组",
       "smallGroup": "星耀组1组",
       "matched": true,
-      "score": 349,
-      "count": 201,
+      "score": 364,
+      "count": 215,
       "detail": {
         "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 95,
+        "19元30GB国内提速流量包-24个月": 96,
         "20元20G-7天提速流量包": 12,
         "20元20G流量包提速月包（3个月）": 1,
         "30元30G-7天提速流量包": 3,
@@ -66270,22 +68409,49 @@
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 27,
         "套餐高迁": 5,
-        "积分兑换100分钟（有效期1月）": 4,
-        "积分兑换15G流量包（有效期1月）": 17,
+        "积分兑换100分钟（有效期1月）": 5,
+        "积分兑换15G流量包（有效期1月）": 19,
         "积分兑换200分钟（有效期1月）": 2,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 5,
-        "积分兑换6G流量包（有效期1月）": 17
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 7,
+        "积分兑换6G流量包（有效期1月）": 24
       },
-      "rank": 55
+      "rank": 53
+    },
+    {
+      "name": "赵阳",
+      "bigGroup": "领航组",
+      "smallGroup": "领航组3组",
+      "matched": true,
+      "score": 362,
+      "count": 239,
+      "detail": {
+        "15元10G包月流量包": 1,
+        "19元30GB国内提速流量包-24个月": 74,
+        "20元20G-7天提速流量包": 48,
+        "20元20G流量包提速月包（3个月）": 3,
+        "30元30G-7天提速流量包": 7,
+        "30元40G流量包提速月包（3个月）": 8,
+        "35元20G连续包月流量包（首月19.9元）": 2,
+        "5元600M宽带提速月包202504版": 1,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 23,
+        "套餐高迁": 4,
+        "积分兑换100分钟（有效期1月）": 1,
+        "积分兑换15G流量包（有效期1月）": 15,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 7,
+        "积分兑换6G流量包（有效期1月）": 42
+      },
+      "rank": 54
     },
     {
       "name": "刘宇",
       "bigGroup": "扬帆组",
       "smallGroup": "扬帆组2组",
       "matched": true,
-      "score": 347,
-      "count": 237,
+      "score": 357,
+      "count": 247,
       "detail": {
         "15元10G包月流量包": 2,
         "19元30GB国内提速流量包-24个月": 61,
@@ -66297,75 +68463,77 @@
         "9元10G通用流量权益-202206版": 26,
         "天翼智铃基础版": 1,
         "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 3,
+        "积分兑换100分钟（有效期1月）": 6,
         "积分兑换15G流量包（有效期1月）": 19,
         "积分兑换200分钟（有效期1月）": 3,
         "积分兑换30G流量包（有效期1月）": 9,
-        "积分兑换6G流量包（有效期1月）": 72
+        "积分兑换6G流量包（有效期1月）": 79
       },
-      "rank": 56
+      "rank": 55
     },
     {
       "name": "温姝然",
       "bigGroup": "天籁组",
       "smallGroup": "天籁组1组",
       "matched": true,
-      "score": 347,
-      "count": 224,
+      "score": 357,
+      "count": 232,
       "detail": {
         "15元10G包月流量包": 1,
         "19元30GB国内提速流量包-24个月": 77,
         "20元20G-7天提速流量包": 31,
         "20元20G流量包提速月包（3个月）": 11,
         "30元30G-7天提速流量包": 6,
-        "30元40G流量包提速月包（3个月）": 8,
+        "30元40G流量包提速月包（3个月）": 10,
         "35元20G连续包月流量包（首月19.9元）": 3,
         "5元600M宽带提速月包202504版": 1,
         "9元10G通用流量权益-202206版": 17,
         "天翼智铃基础版": 1,
         "套餐高迁": 2,
         "积分兑换100分钟（有效期1月）": 5,
-        "积分兑换15G流量包（有效期1月）": 29,
+        "积分兑换15G流量包（有效期1月）": 31,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 17,
-        "积分兑换6G流量包（有效期1月）": 12
+        "积分兑换30G流量包（有效期1月）": 20,
+        "积分兑换6G流量包（有效期1月）": 13
       },
-      "rank": 57
+      "rank": 56
     },
     {
-      "name": "刘耀川",
-      "bigGroup": "卓越组",
-      "smallGroup": "卓越组3组",
+      "name": "闫裕",
+      "bigGroup": "扬帆组",
+      "smallGroup": "扬帆组3组",
       "matched": true,
-      "score": 340,
+      "score": 353,
       "count": 236,
       "detail": {
-        "15元10G包月流量包": 3,
-        "19元30GB国内提速流量包-24个月": 65,
-        "20元20G-7天提速流量包": 29,
-        "30元30G-7天提速流量包": 4,
-        "30元40G流量包提速月包（3个月）": 3,
-        "35元20G连续包月流量包（首月19.9元）": 2,
-        "9元10G通用流量权益-202206版": 16,
-        "天翼智铃基础版": 1,
-        "套餐高迁": 5,
-        "积分兑换100分钟（有效期1月）": 12,
-        "积分兑换15G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 94
+        "15元10G包月流量包": 4,
+        "19元30GB国内提速流量包-24个月": 73,
+        "20元20G-7天提速流量包": 40,
+        "20元20G流量包提速月包（3个月）": 2,
+        "30元30G-7天提速流量包": 10,
+        "30元40G流量包提速月包（3个月）": 2,
+        "35元20G连续包月流量包（首月19.9元）": 5,
+        "9元10G通用流量权益-202206版": 19,
+        "套餐高迁": 4,
+        "积分兑换15G流量包（有效期1月）": 24,
+        "积分兑换200分钟（有效期1月）": 3,
+        "积分兑换300分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 7,
+        "积分兑换6G流量包（有效期1月）": 42
       },
-      "rank": 58
+      "rank": 57
     },
     {
       "name": "盛洁",
       "bigGroup": "雄鹰组",
       "smallGroup": "雄鹰组2组",
       "matched": true,
-      "score": 339,
-      "count": 226,
+      "score": 350,
+      "count": 236,
       "detail": {
         "15元10G包月流量包": 13,
-        "19元30GB国内提速流量包-24个月": 55,
+        "19元30GB国内提速流量包-24个月": 56,
         "20元20G-7天提速流量包": 28,
         "20元20G流量包提速月包（3个月）": 2,
         "30元30G-7天提速流量包": 3,
@@ -66375,25 +68543,25 @@
         "9元10G通用流量权益-202206版": 20,
         "天翼智铃基础版": 1,
         "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 12,
+        "积分兑换100分钟（有效期1月）": 13,
         "积分兑换15G流量包（有效期1月）": 13,
-        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换200分钟（有效期1月）": 2,
         "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 9,
-        "积分兑换6G流量包（有效期1月）": 51
+        "积分兑换30G流量包（有效期1月）": 10,
+        "积分兑换6G流量包（有效期1月）": 57
       },
-      "rank": 59
+      "rank": 58
     },
     {
       "name": "李瑞琴",
       "bigGroup": "虎翼组",
       "smallGroup": "虎翼组1组",
       "matched": true,
-      "score": 338,
-      "count": 202,
+      "score": 348,
+      "count": 207,
       "detail": {
         "15元10G包月流量包": 5,
-        "19元30GB国内提速流量包-24个月": 73,
+        "19元30GB国内提速流量包-24个月": 78,
         "20元20G-7天提速流量包": 28,
         "30元30G-7天提速流量包": 3,
         "30元40G流量包提速月包（3个月）": 4,
@@ -66405,6 +68573,30 @@
         "积分兑换15G流量包（有效期1月）": 6,
         "积分兑换6G流量包（有效期1月）": 33
       },
+      "rank": 59
+    },
+    {
+      "name": "刘耀川",
+      "bigGroup": "卓越组",
+      "smallGroup": "卓越组3组",
+      "matched": true,
+      "score": 347,
+      "count": 242,
+      "detail": {
+        "15元10G包月流量包": 3,
+        "19元30GB国内提速流量包-24个月": 65,
+        "20元20G-7天提速流量包": 29,
+        "30元30G-7天提速流量包": 4,
+        "30元40G流量包提速月包（3个月）": 4,
+        "35元20G连续包月流量包（首月19.9元）": 2,
+        "9元10G通用流量权益-202206版": 16,
+        "天翼智铃基础版": 1,
+        "套餐高迁": 5,
+        "积分兑换100分钟（有效期1月）": 14,
+        "积分兑换15G流量包（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 96
+      },
       "rank": 60
     },
     {
@@ -66412,8 +68604,8 @@
       "bigGroup": "专席组",
       "smallGroup": "专席组1组",
       "matched": true,
-      "score": 333,
-      "count": 226,
+      "score": 343,
+      "count": 236,
       "detail": {
         "15元10G包月流量包": 3,
         "19元30GB国内提速流量包-24个月": 63,
@@ -66424,33 +68616,34 @@
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 35,
         "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 6,
-        "积分兑换6G流量包（有效期1月）": 82
+        "积分兑换100分钟（有效期1月）": 7,
+        "积分兑换15G流量包（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 90
       },
       "rank": 61
     },
     {
-      "name": "张文冰",
-      "bigGroup": "星耀组",
-      "smallGroup": "星耀组2组",
+      "name": "赵龙",
+      "bigGroup": "虎翼组",
+      "smallGroup": "虎翼组3组",
       "matched": true,
-      "score": 330,
-      "count": 203,
+      "score": 337,
+      "count": 207,
       "detail": {
-        "19元30GB国内提速流量包-24个月": 74,
-        "20元20G-7天提速流量包": 17,
-        "20元20G流量包提速月包（3个月）": 6,
+        "15元10G包月流量包": 6,
+        "19元30GB国内提速流量包-24个月": 66,
+        "20元20G-7天提速流量包": 28,
+        "20元20G流量包提速月包（3个月）": 2,
         "30元30G-7天提速流量包": 3,
-        "30元40G流量包提速月包（3个月）": 3,
+        "30元40G流量包提速月包（3个月）": 8,
+        "35元20G连续包月流量包（首月19.9元）": 3,
         "9.9元权益包": 3,
-        "9元10G通用流量权益-202206版": 32,
-        "套餐高迁": 4,
-        "积分兑换100分钟（有效期1月）": 3,
-        "积分兑换15G流量包（有效期1月）": 11,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换300分钟（有效期1月）": 4,
-        "积分兑换30G流量包（有效期1月）": 7,
-        "积分兑换6G流量包（有效期1月）": 35
+        "9元10G通用流量权益-202206版": 45,
+        "积分兑换100分钟（有效期1月）": 2,
+        "积分兑换15G流量包（有效期1月）": 15,
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 4,
+        "积分兑换6G流量包（有效期1月）": 20
       },
       "rank": 62
     },
@@ -66459,11 +68652,11 @@
       "bigGroup": "雄鹰组",
       "smallGroup": "雄鹰组3组",
       "matched": true,
-      "score": 329,
-      "count": 226,
+      "score": 337,
+      "count": 231,
       "detail": {
         "15元10G包月流量包": 8,
-        "19元30GB国内提速流量包-24个月": 51,
+        "19元30GB国内提速流量包-24个月": 54,
         "20元20G-7天提速流量包": 36,
         "20元20G流量包提速月包（3个月）": 7,
         "30元30G-7天提速流量包": 3,
@@ -66471,7 +68664,7 @@
         "9.9元权益包": 4,
         "9元10G通用流量权益-202206版": 24,
         "套餐高迁": 2,
-        "积分兑换100分钟（有效期1月）": 10,
+        "积分兑换100分钟（有效期1月）": 12,
         "积分兑换15G流量包（有效期1月）": 5,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换6G流量包（有效期1月）": 68
@@ -66479,29 +68672,130 @@
       "rank": 63
     },
     {
-      "name": "赵龙",
-      "bigGroup": "虎翼组",
-      "smallGroup": "虎翼组3组",
+      "name": "张文冰",
+      "bigGroup": "星耀组",
+      "smallGroup": "星耀组2组",
       "matched": true,
-      "score": 327,
-      "count": 198,
+      "score": 334,
+      "count": 205,
       "detail": {
-        "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 65,
-        "20元20G-7天提速流量包": 28,
-        "20元20G流量包提速月包（3个月）": 2,
+        "19元30GB国内提速流量包-24个月": 75,
+        "20元20G-7天提速流量包": 17,
+        "20元20G流量包提速月包（3个月）": 6,
         "30元30G-7天提速流量包": 3,
-        "30元40G流量包提速月包（3个月）": 8,
-        "35元20G连续包月流量包（首月19.9元）": 3,
+        "30元40G流量包提速月包（3个月）": 3,
         "9.9元权益包": 3,
-        "9元10G通用流量权益-202206版": 45,
-        "积分兑换100分钟（有效期1月）": 1,
+        "9元10G通用流量权益-202206版": 33,
+        "套餐高迁": 4,
+        "积分兑换100分钟（有效期1月）": 3,
         "积分兑换15G流量包（有效期1月）": 11,
-        "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 3,
-        "积分兑换6G流量包（有效期1月）": 18
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换300分钟（有效期1月）": 4,
+        "积分兑换30G流量包（有效期1月）": 7,
+        "积分兑换6G流量包（有效期1月）": 35
       },
       "rank": 64
+    },
+    {
+      "name": "韩俊楠",
+      "bigGroup": "扬帆组",
+      "smallGroup": "扬帆组1组",
+      "matched": true,
+      "score": 332,
+      "count": 205,
+      "detail": {
+        "15元10G包月流量包": 4,
+        "19元30GB国内提速流量包-24个月": 62,
+        "20元20G-7天提速流量包": 20,
+        "20元20G流量包提速月包（3个月）": 11,
+        "30元30G-7天提速流量包": 6,
+        "30元40G流量包提速月包（3个月）": 11,
+        "35元20G连续包月流量包（首月19.9元）": 6,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 24,
+        "天翼智铃基础版": 1,
+        "套餐高迁": 3,
+        "积分兑换100分钟（有效期1月）": 4,
+        "积分兑换15G流量包（有效期1月）": 14,
+        "积分兑换200分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 34
+      },
+      "rank": 65
+    },
+    {
+      "name": "李波",
+      "bigGroup": "天籁组",
+      "smallGroup": "天籁组2组",
+      "matched": true,
+      "score": 329,
+      "count": 208,
+      "detail": {
+        "15元10G包月流量包": 6,
+        "19元30GB国内提速流量包-24个月": 43,
+        "20元20G-7天提速流量包": 26,
+        "20元20G流量包提速月包（3个月）": 3,
+        "30元30G-7天提速流量包": 3,
+        "30元40G流量包提速月包（3个月）": 6,
+        "35元20G连续包月流量包（首月19.9元）": 7,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 38,
+        "套餐高迁": 6,
+        "积分兑换100分钟（有效期1月）": 3,
+        "积分兑换15G流量包（有效期1月）": 22,
+        "积分兑换200分钟（有效期1月）": 5,
+        "积分兑换300分钟（有效期1月）": 3,
+        "积分兑换30G流量包（有效期1月）": 8,
+        "积分兑换6G流量包（有效期1月）": 28
+      },
+      "rank": 66
+    },
+    {
+      "name": "岱钦",
+      "bigGroup": "专席组",
+      "smallGroup": "专席组1组",
+      "matched": true,
+      "score": 328,
+      "count": 245,
+      "detail": {
+        "15元10G包月流量包": 6,
+        "19元30GB国内提速流量包-24个月": 42,
+        "20元20G-7天提速流量包": 21,
+        "20元20G流量包提速月包（3个月）": 9,
+        "30元30G-7天提速流量包": 3,
+        "30元40G流量包提速月包（3个月）": 10,
+        "35元20G连续包月流量包（首月19.9元）": 2,
+        "9元10G通用流量权益-202206版": 8,
+        "套餐高迁": 2,
+        "积分兑换100分钟（有效期1月）": 9,
+        "积分兑换15G流量包（有效期1月）": 6,
+        "积分兑换300分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 2,
+        "积分兑换6G流量包（有效期1月）": 124
+      },
+      "rank": 67
+    },
+    {
+      "name": "苏丽娅",
+      "bigGroup": "领航组",
+      "smallGroup": "领航组1组",
+      "matched": true,
+      "score": 324,
+      "count": 223,
+      "detail": {
+        "15元10G包月流量包": 2,
+        "19元30GB国内提速流量包-24个月": 71,
+        "20元20G-7天提速流量包": 29,
+        "30元30G-7天提速流量包": 8,
+        "30元40G流量包提速月包（3个月）": 5,
+        "35元20G连续包月流量包（首月19.9元）": 2,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 18,
+        "套餐高迁": 1,
+        "积分兑换100分钟（有效期1月）": 21,
+        "积分兑换6G流量包（有效期1月）": 65
+      },
+      "rank": 68
     },
     {
       "name": "王芳",
@@ -66527,61 +68821,7 @@
         "积分兑换30G流量包（有效期1月）": 6,
         "积分兑换6G流量包（有效期1月）": 30
       },
-      "rank": 65
-    },
-    {
-      "name": "韩俊楠",
-      "bigGroup": "扬帆组",
-      "smallGroup": "扬帆组1组",
-      "matched": true,
-      "score": 323,
-      "count": 198,
-      "detail": {
-        "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 60,
-        "20元20G-7天提速流量包": 20,
-        "20元20G流量包提速月包（3个月）": 11,
-        "30元30G-7天提速流量包": 6,
-        "30元40G流量包提速月包（3个月）": 11,
-        "35元20G连续包月流量包（首月19.9元）": 6,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 24,
-        "天翼智铃基础版": 1,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 3,
-        "积分兑换15G流量包（有效期1月）": 13,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 33
-      },
-      "rank": 66
-    },
-    {
-      "name": "李波",
-      "bigGroup": "天籁组",
-      "smallGroup": "天籁组2组",
-      "matched": true,
-      "score": 319,
-      "count": 198,
-      "detail": {
-        "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 43,
-        "20元20G-7天提速流量包": 26,
-        "20元20G流量包提速月包（3个月）": 3,
-        "30元30G-7天提速流量包": 3,
-        "30元40G流量包提速月包（3个月）": 6,
-        "35元20G连续包月流量包（首月19.9元）": 7,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 38,
-        "套餐高迁": 6,
-        "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 21,
-        "积分兑换200分钟（有效期1月）": 3,
-        "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 7,
-        "积分兑换6G流量包（有效期1月）": 24
-      },
-      "rank": 67
+      "rank": 69
     },
     {
       "name": "黄晓叶",
@@ -66603,37 +68843,15 @@
         "积分兑换15G流量包（有效期1月）": 7,
         "积分兑换6G流量包（有效期1月）": 6
       },
-      "rank": 68
-    },
-    {
-      "name": "苏丽娅",
-      "bigGroup": "领航组",
-      "smallGroup": "领航组1组",
-      "matched": true,
-      "score": 313,
-      "count": 212,
-      "detail": {
-        "15元10G包月流量包": 2,
-        "19元30GB国内提速流量包-24个月": 71,
-        "20元20G-7天提速流量包": 29,
-        "30元30G-7天提速流量包": 8,
-        "30元40G流量包提速月包（3个月）": 5,
-        "35元20G连续包月流量包（首月19.9元）": 2,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 18,
-        "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 16,
-        "积分兑换6G流量包（有效期1月）": 59
-      },
-      "rank": 69
+      "rank": 70
     },
     {
       "name": "杨廷",
       "bigGroup": "扬帆组",
       "smallGroup": "扬帆组2组",
       "matched": true,
-      "score": 312,
-      "count": 188,
+      "score": 313,
+      "count": 189,
       "detail": {
         "15元10G包月流量包": 4,
         "19元30GB国内提速流量包-24个月": 72,
@@ -66645,25 +68863,25 @@
         "9.9元权益包": 2,
         "9元10G通用流量权益-202206版": 38,
         "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 5,
+        "积分兑换100分钟（有效期1月）": 6,
         "积分兑换15G流量包（有效期1月）": 9,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换300分钟（有效期1月）": 2,
         "积分兑换30G流量包（有效期1月）": 6,
         "积分兑换6G流量包（有效期1月）": 11
       },
-      "rank": 70
+      "rank": 71
     },
     {
       "name": "张馨方",
       "bigGroup": "扬帆组",
       "smallGroup": "扬帆组3组",
       "matched": true,
-      "score": 301,
-      "count": 184,
+      "score": 309,
+      "count": 190,
       "detail": {
         "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 59,
+        "19元30GB国内提速流量包-24个月": 61,
         "20元20G-7天提速流量包": 32,
         "30元30G-7天提速流量包": 8,
         "30元40G流量包提速月包（3个月）": 11,
@@ -66672,36 +68890,11 @@
         "9元10G通用流量权益-202206版": 24,
         "套餐高迁": 5,
         "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 8,
+        "积分兑换15G流量包（有效期1月）": 9,
         "积分兑换200分钟（有效期1月）": 2,
         "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 10,
-        "积分兑换6G流量包（有效期1月）": 12
-      },
-      "rank": 71
-    },
-    {
-      "name": "岱钦",
-      "bigGroup": "专席组",
-      "smallGroup": "专席组1组",
-      "matched": true,
-      "score": 300,
-      "count": 218,
-      "detail": {
-        "15元10G包月流量包": 6,
-        "19元30GB国内提速流量包-24个月": 42,
-        "20元20G-7天提速流量包": 21,
-        "20元20G流量包提速月包（3个月）": 9,
-        "30元30G-7天提速流量包": 3,
-        "30元40G流量包提速月包（3个月）": 10,
-        "35元20G连续包月流量包（首月19.9元）": 2,
-        "9元10G通用流量权益-202206版": 7,
-        "套餐高迁": 2,
-        "积分兑换100分钟（有效期1月）": 6,
-        "积分兑换15G流量包（有效期1月）": 6,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 101
+        "积分兑换30G流量包（有效期1月）": 11,
+        "积分兑换6G流量包（有效期1月）": 14
       },
       "rank": 72
     },
@@ -66710,22 +68903,23 @@
       "bigGroup": "天籁组",
       "smallGroup": "天籁组1组",
       "matched": true,
-      "score": 297,
-      "count": 196,
+      "score": 309,
+      "count": 207,
       "detail": {
         "15元10G包月流量包": 1,
-        "19元30GB国内提速流量包-24个月": 83,
+        "19元30GB国内提速流量包-24个月": 84,
         "20元20G-7天提速流量包": 37,
         "20元20G流量包提速月包（3个月）": 4,
         "30元30G-7天提速流量包": 9,
         "30元40G流量包提速月包（3个月）": 1,
         "5元600M宽带提速月包202504版": 1,
+        "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 9,
         "套餐高迁": 1,
-        "积分兑换15G流量包（有效期1月）": 24,
-        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换15G流量包（有效期1月）": 29,
+        "积分兑换200分钟（有效期1月）": 2,
         "积分兑换30G流量包（有效期1月）": 7,
-        "积分兑换6G流量包（有效期1月）": 18
+        "积分兑换6G流量包（有效期1月）": 21
       },
       "rank": 73
     },
@@ -66734,8 +68928,8 @@
       "bigGroup": "先锋组",
       "smallGroup": "先锋组2组",
       "matched": true,
-      "score": 289,
-      "count": 182,
+      "score": 297,
+      "count": 190,
       "detail": {
         "15元10G包月流量包": 4,
         "19元30GB国内提速流量包-24个月": 54,
@@ -66746,15 +68940,91 @@
         "35元20G连续包月流量包（首月19.9元）": 2,
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 25,
+        "天翼智铃基础版": 1,
         "套餐高迁": 5,
-        "积分兑换100分钟（有效期1月）": 5,
+        "积分兑换100分钟（有效期1月）": 8,
         "积分兑换15G流量包（有效期1月）": 16,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换300分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 5,
-        "积分兑换6G流量包（有效期1月）": 24
+        "积分兑换6G流量包（有效期1月）": 28
       },
       "rank": 74
+    },
+    {
+      "name": "白书羽",
+      "bigGroup": "雄鹰组",
+      "smallGroup": "雄鹰组3组",
+      "matched": true,
+      "score": 288,
+      "count": 182,
+      "detail": {
+        "15元10G包月流量包": 4,
+        "19元30GB国内提速流量包-24个月": 25,
+        "20元20G-7天提速流量包": 41,
+        "20元20G流量包提速月包（3个月）": 13,
+        "30元30G-7天提速流量包": 6,
+        "30元40G流量包提速月包（3个月）": 13,
+        "35元20G连续包月流量包（首月19.9元）": 3,
+        "9.9元权益包": 3,
+        "9元10G通用流量权益-202206版": 21,
+        "套餐高迁": 9,
+        "积分兑换100分钟（有效期1月）": 3,
+        "积分兑换15G流量包（有效期1月）": 6,
+        "积分兑换6G流量包（有效期1月）": 35
+      },
+      "rank": 75
+    },
+    {
+      "name": "索梦娜",
+      "bigGroup": "专席组",
+      "smallGroup": "专席组2组",
+      "matched": true,
+      "score": 285,
+      "count": 173,
+      "detail": {
+        "15元10G包月流量包": 1,
+        "19元30GB国内提速流量包-24个月": 57,
+        "20元20G-7天提速流量包": 22,
+        "20元20G流量包提速月包（3个月）": 2,
+        "30元30G-7天提速流量包": 5,
+        "30元40G流量包提速月包（3个月）": 2,
+        "9.9元权益包": 2,
+        "9元10G通用流量权益-202206版": 41,
+        "套餐高迁": 3,
+        "积分兑换100分钟（有效期1月）": 3,
+        "积分兑换300分钟（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 34
+      },
+      "rank": 76
+    },
+    {
+      "name": "冀芳均",
+      "bigGroup": "雄鹰组",
+      "smallGroup": "雄鹰组1组",
+      "matched": true,
+      "score": 281,
+      "count": 204,
+      "detail": {
+        "15元10G包月流量包": 2,
+        "19元30GB国内提速流量包-24个月": 39,
+        "20元20G-7天提速流量包": 38,
+        "20元20G流量包提速月包（3个月）": 1,
+        "30元30G-7天提速流量包": 1,
+        "30元40G流量包提速月包（3个月）": 3,
+        "35元20G连续包月流量包（首月19.9元）": 4,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 19,
+        "天翼智铃基础版": 2,
+        "套餐高迁": 3,
+        "积分兑换100分钟（有效期1月）": 14,
+        "积分兑换15G流量包（有效期1月）": 6,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换300分钟（有效期1月）": 2,
+        "积分兑换30G流量包（有效期1月）": 3,
+        "积分兑换6G流量包（有效期1月）": 65
+      },
+      "rank": 77
     },
     {
       "name": "马超",
@@ -66779,81 +69049,6 @@
         "积分兑换30G流量包（有效期1月）": 2,
         "积分兑换6G流量包（有效期1月）": 11
       },
-      "rank": 75
-    },
-    {
-      "name": "白书羽",
-      "bigGroup": "雄鹰组",
-      "smallGroup": "雄鹰组3组",
-      "matched": true,
-      "score": 277,
-      "count": 173,
-      "detail": {
-        "15元10G包月流量包": 4,
-        "19元30GB国内提速流量包-24个月": 23,
-        "20元20G-7天提速流量包": 41,
-        "20元20G流量包提速月包（3个月）": 13,
-        "30元30G-7天提速流量包": 6,
-        "30元40G流量包提速月包（3个月）": 13,
-        "35元20G连续包月流量包（首月19.9元）": 3,
-        "9.9元权益包": 3,
-        "9元10G通用流量权益-202206版": 21,
-        "套餐高迁": 9,
-        "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 6,
-        "积分兑换6G流量包（有效期1月）": 29
-      },
-      "rank": 76
-    },
-    {
-      "name": "索梦娜",
-      "bigGroup": "专席组",
-      "smallGroup": "专席组2组",
-      "matched": true,
-      "score": 277,
-      "count": 165,
-      "detail": {
-        "15元10G包月流量包": 1,
-        "19元30GB国内提速流量包-24个月": 57,
-        "20元20G-7天提速流量包": 22,
-        "20元20G流量包提速月包（3个月）": 2,
-        "30元30G-7天提速流量包": 5,
-        "30元40G流量包提速月包（3个月）": 2,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 41,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 3,
-        "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 26
-      },
-      "rank": 77
-    },
-    {
-      "name": "冀芳均",
-      "bigGroup": "雄鹰组",
-      "smallGroup": "雄鹰组1组",
-      "matched": true,
-      "score": 263,
-      "count": 187,
-      "detail": {
-        "15元10G包月流量包": 2,
-        "19元30GB国内提速流量包-24个月": 39,
-        "20元20G-7天提速流量包": 38,
-        "20元20G流量包提速月包（3个月）": 1,
-        "30元30G-7天提速流量包": 1,
-        "30元40G流量包提速月包（3个月）": 2,
-        "35元20G连续包月流量包（首月19.9元）": 4,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 19,
-        "天翼智铃基础版": 2,
-        "套餐高迁": 3,
-        "积分兑换100分钟（有效期1月）": 7,
-        "积分兑换15G流量包（有效期1月）": 6,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换300分钟（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 3,
-        "积分兑换6G流量包（有效期1月）": 56
-      },
       "rank": 78
     },
     {
@@ -66861,10 +69056,10 @@
       "bigGroup": "先锋组",
       "smallGroup": "先锋组2组",
       "matched": true,
-      "score": 258,
-      "count": 155,
+      "score": 261,
+      "count": 157,
       "detail": {
-        "19元30GB国内提速流量包-24个月": 58,
+        "19元30GB国内提速流量包-24个月": 59,
         "20元20G-7天提速流量包": 8,
         "20元20G流量包提速月包（3个月）": 4,
         "30元40G流量包提速月包（3个月）": 5,
@@ -66876,7 +69071,7 @@
         "积分兑换15G流量包（有效期1月）": 10,
         "积分兑换200分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 27
+        "积分兑换6G流量包（有效期1月）": 28
       },
       "rank": 79
     },
@@ -66885,8 +69080,8 @@
       "bigGroup": "虎翼组",
       "smallGroup": "虎翼组2组",
       "matched": true,
-      "score": 247,
-      "count": 160,
+      "score": 261,
+      "count": 174,
       "detail": {
         "19元30GB国内提速流量包-24个月": 55,
         "20元20G-7天提速流量包": 12,
@@ -66894,21 +69089,46 @@
         "30元40G流量包提速月包（3个月）": 4,
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 28,
-        "积分兑换100分钟（有效期1月）": 6,
+        "积分兑换100分钟（有效期1月）": 10,
         "积分兑换15G流量包（有效期1月）": 3,
         "积分兑换200分钟（有效期1月）": 4,
         "积分兑换30G流量包（有效期1月）": 3,
-        "积分兑换6G流量包（有效期1月）": 43
+        "积分兑换6G流量包（有效期1月）": 53
       },
       "rank": 80
+    },
+    {
+      "name": "郭治宏",
+      "bigGroup": "扬帆组",
+      "smallGroup": "扬帆组1组",
+      "matched": true,
+      "score": 260,
+      "count": 163,
+      "detail": {
+        "15元10G包月流量包": 2,
+        "19元30GB国内提速流量包-24个月": 57,
+        "20元20G-7天提速流量包": 25,
+        "20元20G流量包提速月包（3个月）": 2,
+        "30元30G-7天提速流量包": 6,
+        "30元40G流量包提速月包（3个月）": 5,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "9元10G通用流量权益-202206版": 12,
+        "套餐高迁": 6,
+        "积分兑换100分钟（有效期1月）": 2,
+        "积分兑换15G流量包（有效期1月）": 10,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 5,
+        "积分兑换6G流量包（有效期1月）": 29
+      },
+      "rank": 81
     },
     {
       "name": "张羽靖",
       "bigGroup": "先锋组",
       "smallGroup": "先锋组1组",
       "matched": true,
-      "score": 246,
-      "count": 165,
+      "score": 247,
+      "count": 166,
       "detail": {
         "15元10G包月流量包": 5,
         "19元30GB国内提速流量包-24个月": 51,
@@ -66922,35 +69142,10 @@
         "套餐高迁": 3,
         "积分兑换100分钟（有效期1月）": 4,
         "积分兑换15G流量包（有效期1月）": 9,
-        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换200分钟（有效期1月）": 2,
         "积分兑换300分钟（有效期1月）": 2,
         "积分兑换30G流量包（有效期1月）": 6,
         "积分兑换6G流量包（有效期1月）": 30
-      },
-      "rank": 81
-    },
-    {
-      "name": "郭治宏",
-      "bigGroup": "扬帆组",
-      "smallGroup": "扬帆组1组",
-      "matched": true,
-      "score": 246,
-      "count": 155,
-      "detail": {
-        "15元10G包月流量包": 2,
-        "19元30GB国内提速流量包-24个月": 55,
-        "20元20G-7天提速流量包": 25,
-        "20元20G流量包提速月包（3个月）": 2,
-        "30元30G-7天提速流量包": 6,
-        "30元40G流量包提速月包（3个月）": 5,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "9元10G通用流量权益-202206版": 11,
-        "套餐高迁": 5,
-        "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 10,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 5,
-        "积分兑换6G流量包（有效期1月）": 25
       },
       "rank": 82
     },
@@ -67004,8 +69199,8 @@
       "bigGroup": "星耀组",
       "smallGroup": "星耀组2组",
       "matched": true,
-      "score": 157,
-      "count": 116,
+      "score": 158,
+      "count": 117,
       "detail": {
         "15元10G包月流量包": 3,
         "19元30GB国内提速流量包-24个月": 17,
@@ -67021,7 +69216,7 @@
         "积分兑换15G流量包（有效期1月）": 11,
         "积分兑换300分钟（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 17
+        "积分兑换6G流量包（有效期1月）": 18
       },
       "rank": 85
     },
@@ -67030,8 +69225,8 @@
       "bigGroup": "专席组",
       "smallGroup": "专席组3组",
       "matched": true,
-      "score": 144,
-      "count": 82,
+      "score": 153,
+      "count": 91,
       "detail": {
         "15元10G包月流量包": 4,
         "19元30GB国内提速流量包-24个月": 32,
@@ -67043,7 +69238,7 @@
         "9元10G通用流量权益-202206版": 12,
         "套餐高迁": 3,
         "积分兑换100分钟（有效期1月）": 4,
-        "积分兑换6G流量包（有效期1月）": 7
+        "积分兑换6G流量包（有效期1月）": 16
       },
       "rank": 86
     },
@@ -67052,8 +69247,8 @@
       "bigGroup": "晶晶组",
       "smallGroup": "聚力组",
       "matched": true,
-      "score": 128,
-      "count": 72,
+      "score": 129,
+      "count": 73,
       "detail": {
         "15元10G包月流量包": 2,
         "19元30GB国内提速流量包-24个月": 18,
@@ -67066,7 +69261,7 @@
         "套餐高迁": 7,
         "积分兑换100分钟（有效期1月）": 4,
         "积分兑换15G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 10
+        "积分兑换6G流量包（有效期1月）": 11
       },
       "rank": 87
     },
@@ -67075,19 +69270,20 @@
       "bigGroup": "专席组",
       "smallGroup": "专席组2组",
       "matched": true,
-      "score": 125,
-      "count": 80,
+      "score": 129,
+      "count": 84,
       "detail": {
         "19元30GB国内提速流量包-24个月": 29,
         "20元20G-7天提速流量包": 3,
         "30元30G-7天提速流量包": 2,
         "30元40G流量包提速月包（3个月）": 1,
+        "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 9,
         "套餐高迁": 2,
         "积分兑换100分钟（有效期1月）": 8,
         "积分兑换15G流量包（有效期1月）": 1,
         "积分兑换300分钟（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 24
+        "积分兑换6G流量包（有效期1月）": 27
       },
       "rank": 88
     },
@@ -67118,20 +69314,40 @@
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
-      "score": 101,
-      "count": 57,
+      "score": 105,
+      "count": 60,
       "detail": {
-        "19元30GB国内提速流量包-24个月": 34,
+        "19元30GB国内提速流量包-24个月": 35,
         "20元20G-7天提速流量包": 7,
         "30元30G-7天提速流量包": 1,
         "9元10G通用流量权益-202206版": 7,
         "套餐高迁": 1,
         "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 1,
+        "积分兑换15G流量包（有效期1月）": 2,
         "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 2
+        "积分兑换6G流量包（有效期1月）": 3
       },
       "rank": 90
+    },
+    {
+      "name": "马骄",
+      "bigGroup": "专席组",
+      "smallGroup": "专席组3组",
+      "matched": true,
+      "score": 105,
+      "count": 89,
+      "detail": {
+        "15元10G包月流量包": 2,
+        "19元30GB国内提速流量包-24个月": 13,
+        "20元20G-7天提速流量包": 2,
+        "9元10G通用流量权益-202206版": 1,
+        "积分兑换100分钟（有效期1月）": 14,
+        "积分兑换15G流量包（有效期1月）": 1,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换30G流量包（有效期1月）": 2,
+        "积分兑换6G流量包（有效期1月）": 53
+      },
+      "rank": 91
     },
     {
       "name": "杨楠",
@@ -67149,25 +69365,6 @@
         "35元20G连续包月流量包（首月19.9元）": 2,
         "9元10G通用流量权益-202206版": 9,
         "套餐高迁": 2
-      },
-      "rank": 91
-    },
-    {
-      "name": "马骄",
-      "bigGroup": "专席组",
-      "smallGroup": "专席组3组",
-      "matched": true,
-      "score": 94,
-      "count": 78,
-      "detail": {
-        "15元10G包月流量包": 2,
-        "19元30GB国内提速流量包-24个月": 13,
-        "20元20G-7天提速流量包": 2,
-        "9元10G通用流量权益-202206版": 1,
-        "积分兑换100分钟（有效期1月）": 13,
-        "积分兑换15G流量包（有效期1月）": 1,
-        "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 44
       },
       "rank": 92
     },
@@ -67194,6 +69391,26 @@
       "rank": 93
     },
     {
+      "name": "刘磊",
+      "bigGroup": "专席组",
+      "smallGroup": "专席组2组",
+      "matched": true,
+      "score": 90,
+      "count": 72,
+      "detail": {
+        "15元10G包月流量包": 1,
+        "19元30GB国内提速流量包-24个月": 9,
+        "20元20G-7天提速流量包": 6,
+        "30元40G流量包提速月包（3个月）": 5,
+        "9元10G通用流量权益-202206版": 3,
+        "积分兑换100分钟（有效期1月）": 20,
+        "积分兑换15G流量包（有效期1月）": 3,
+        "积分兑换200分钟（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 24
+      },
+      "rank": 94
+    },
+    {
       "name": "韩璐",
       "bigGroup": "晶晶组",
       "smallGroup": "聚力组",
@@ -67211,26 +69428,6 @@
         "积分兑换15G流量包（有效期1月）": 1,
         "积分兑换30G流量包（有效期1月）": 2,
         "积分兑换6G流量包（有效期1月）": 3
-      },
-      "rank": 94
-    },
-    {
-      "name": "刘磊",
-      "bigGroup": "专席组",
-      "smallGroup": "专席组2组",
-      "matched": true,
-      "score": 82,
-      "count": 64,
-      "detail": {
-        "15元10G包月流量包": 1,
-        "19元30GB国内提速流量包-24个月": 9,
-        "20元20G-7天提速流量包": 6,
-        "30元40G流量包提速月包（3个月）": 5,
-        "9元10G通用流量权益-202206版": 3,
-        "积分兑换100分钟（有效期1月）": 19,
-        "积分兑换15G流量包（有效期1月）": 3,
-        "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 17
       },
       "rank": 95
     },
@@ -67281,15 +69478,15 @@
       "bigGroup": "专席组",
       "smallGroup": "专席组2组",
       "matched": true,
-      "score": 68,
-      "count": 43,
+      "score": 69,
+      "count": 44,
       "detail": {
         "15元10G包月流量包": 7,
         "19元30GB国内提速流量包-24个月": 15,
         "20元20G-7天提速流量包": 3,
         "30元30G-7天提速流量包": 1,
         "9元10G通用流量权益-202206版": 3,
-        "积分兑换6G流量包（有效期1月）": 14
+        "积分兑换6G流量包（有效期1月）": 15
       },
       "rank": 98
     },
@@ -67298,8 +69495,8 @@
       "bigGroup": "左娜组",
       "smallGroup": "乘风组",
       "matched": true,
-      "score": 65,
-      "count": 32,
+      "score": 66,
+      "count": 33,
       "detail": {
         "15元10G包月流量包": 2,
         "19元30GB国内提速流量包-24个月": 10,
@@ -67307,9 +69504,25 @@
         "天翼智铃基础版": 1,
         "套餐高迁": 7,
         "积分兑换15G流量包（有效期1月）": 3,
-        "积分兑换6G流量包（有效期1月）": 7
+        "积分兑换6G流量包（有效期1月）": 8
       },
       "rank": 99
+    },
+    {
+      "name": "孔霞",
+      "bigGroup": "待确认班组",
+      "smallGroup": "待确认小组",
+      "matched": false,
+      "score": 64,
+      "count": 33,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 7,
+        "20元20G流量包提速月包（3个月）": 3,
+        "9.9元权益包": 4,
+        "9元10G通用流量权益-202206版": 18,
+        "套餐高迁": 1
+      },
+      "rank": 100
     },
     {
       "name": "董贝贝",
@@ -67327,23 +69540,26 @@
         "9元10G通用流量权益-202206版": 4,
         "积分兑换6G流量包（有效期1月）": 2
       },
-      "rank": 100
+      "rank": 101
     },
     {
-      "name": "孔霞",
+      "name": "郑明丽",
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
-      "score": 60,
-      "count": 31,
+      "score": 48,
+      "count": 26,
       "detail": {
-        "19元30GB国内提速流量包-24个月": 7,
-        "20元20G流量包提速月包（3个月）": 3,
-        "9.9元权益包": 4,
-        "9元10G通用流量权益-202206版": 16,
-        "套餐高迁": 1
+        "19元30GB国内提速流量包-24个月": 8,
+        "20元20G流量包提速月包（3个月）": 1,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "9.9元权益包": 3,
+        "9元10G通用流量权益-202206版": 9,
+        "套餐高迁": 1,
+        "积分兑换100分钟（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 2
       },
-      "rank": 101
+      "rank": 102
     },
     {
       "name": "胡亚茹",
@@ -67363,7 +69579,7 @@
         "积分兑换30G流量包（有效期1月）": 1,
         "积分兑换6G流量包（有效期1月）": 12
       },
-      "rank": 102
+      "rank": 103
     },
     {
       "name": "张一菲",
@@ -67378,40 +69594,21 @@
         "积分兑换15G流量包（有效期1月）": 1,
         "积分兑换6G流量包（有效期1月）": 3
       },
-      "rank": 103
+      "rank": 104
     },
     {
       "name": "逯蓉蓉",
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
-      "score": 44,
-      "count": 23,
+      "score": 46,
+      "count": 24,
       "detail": {
         "19元30GB国内提速流量包-24个月": 10,
         "20元20G-7天提速流量包": 1,
         "30元30G-7天提速流量包": 1,
-        "30元40G流量包提速月包（3个月）": 1,
+        "30元40G流量包提速月包（3个月）": 2,
         "9元10G通用流量权益-202206版": 10
-      },
-      "rank": 104
-    },
-    {
-      "name": "郑明丽",
-      "bigGroup": "待确认班组",
-      "smallGroup": "待确认小组",
-      "matched": false,
-      "score": 43,
-      "count": 23,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 8,
-        "20元20G流量包提速月包（3个月）": 1,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "9.9元权益包": 2,
-        "9元10G通用流量权益-202206版": 7,
-        "套餐高迁": 1,
-        "积分兑换100分钟（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 2
       },
       "rank": 105
     },
@@ -67435,15 +69632,49 @@
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
-      "score": 38,
-      "count": 21,
+      "score": 40,
+      "count": 22,
       "detail": {
         "19元30GB国内提速流量包-24个月": 3,
         "20元20G-7天提速流量包": 3,
         "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 14
+        "9元10G通用流量权益-202206版": 15
       },
       "rank": 107
+    },
+    {
+      "name": "张兰",
+      "bigGroup": "专席组",
+      "smallGroup": "专席组1组",
+      "matched": true,
+      "score": 40,
+      "count": 31,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 8,
+        "20元20G-7天提速流量包": 7,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 1,
+        "积分兑换6G流量包（有效期1月）": 14
+      },
+      "rank": 108
+    },
+    {
+      "name": "刘海艳",
+      "bigGroup": "晶晶组",
+      "smallGroup": "暖心组",
+      "matched": true,
+      "score": 39,
+      "count": 21,
+      "detail": {
+        "15元10G包月流量包": 2,
+        "19元30GB国内提速流量包-24个月": 6,
+        "20元20G-7天提速流量包": 1,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "套餐高迁": 3,
+        "积分兑换15G流量包（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 7
+      },
+      "rank": 109
     },
     {
       "name": "董一滨",
@@ -67458,43 +69689,44 @@
         "30元40G流量包提速月包（3个月）": 2,
         "9元10G通用流量权益-202206版": 2
       },
-      "rank": 108
-    },
-    {
-      "name": "刘海艳",
-      "bigGroup": "晶晶组",
-      "smallGroup": "暖心组",
-      "matched": true,
-      "score": 35,
-      "count": 18,
-      "detail": {
-        "15元10G包月流量包": 2,
-        "19元30GB国内提速流量包-24个月": 5,
-        "20元20G-7天提速流量包": 1,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "套餐高迁": 3,
-        "积分兑换15G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 5
-      },
-      "rank": 109
+      "rank": 110
     },
     {
       "name": "高建萍",
       "bigGroup": "晶晶组",
       "smallGroup": "暖心组",
       "matched": true,
-      "score": 35,
-      "count": 18,
+      "score": 37,
+      "count": 20,
       "detail": {
         "19元30GB国内提速流量包-24个月": 8,
         "20元20G流量包提速月包（3个月）": 1,
         "9元10G通用流量权益-202206版": 2,
         "套餐高迁": 2,
         "积分兑换100分钟（有效期1月）": 2,
+        "积分兑换15G流量包（有效期1月）": 1,
         "积分兑换200分钟（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 2
+        "积分兑换6G流量包（有效期1月）": 3
       },
-      "rank": 110
+      "rank": 111
+    },
+    {
+      "name": "冯鹰",
+      "bigGroup": "左娜组",
+      "smallGroup": "乘风组",
+      "matched": true,
+      "score": 34,
+      "count": 17,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 6,
+        "35元20G连续包月流量包（首月19.9元）": 1,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 1,
+        "套餐高迁": 3,
+        "积分兑换15G流量包（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 4
+      },
+      "rank": 112
     },
     {
       "name": "杨莉",
@@ -67511,7 +69743,7 @@
         "套餐高迁": 4,
         "积分兑换6G流量包（有效期1月）": 1
       },
-      "rank": 111
+      "rank": 113
     },
     {
       "name": "徐鸿玉",
@@ -67524,39 +69756,6 @@
         "19元30GB国内提速流量包-24个月": 10,
         "9元10G通用流量权益-202206版": 5,
         "积分兑换6G流量包（有效期1月）": 1
-      },
-      "rank": 112
-    },
-    {
-      "name": "冯鹰",
-      "bigGroup": "左娜组",
-      "smallGroup": "乘风组",
-      "matched": true,
-      "score": 30,
-      "count": 14,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 5,
-        "35元20G连续包月流量包（首月19.9元）": 1,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 1,
-        "套餐高迁": 3,
-        "积分兑换6G流量包（有效期1月）": 3
-      },
-      "rank": 113
-    },
-    {
-      "name": "张兰",
-      "bigGroup": "专席组",
-      "smallGroup": "专席组1组",
-      "matched": true,
-      "score": 30,
-      "count": 21,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 8,
-        "20元20G-7天提速流量包": 7,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 1,
-        "积分兑换6G流量包（有效期1月）": 4
       },
       "rank": 114
     },
@@ -67592,6 +69791,22 @@
       "rank": 116
     },
     {
+      "name": "郭夏苗",
+      "bigGroup": "待确认班组",
+      "smallGroup": "待确认小组",
+      "matched": false,
+      "score": 27,
+      "count": 15,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 4,
+        "20元20G流量包提速月包（3个月）": 1,
+        "9元10G通用流量权益-202206版": 7,
+        "天翼智铃基础版": 1,
+        "积分兑换6G流量包（有效期1月）": 2
+      },
+      "rank": 117
+    },
+    {
       "name": "高慧洁",
       "bigGroup": "左娜组",
       "smallGroup": "乘风组",
@@ -67605,7 +69820,21 @@
         "积分兑换100分钟（有效期1月）": 1,
         "积分兑换6G流量包（有效期1月）": 1
       },
-      "rank": 117
+      "rank": 118
+    },
+    {
+      "name": "李丹",
+      "bigGroup": "待确认班组",
+      "smallGroup": "待确认小组",
+      "matched": false,
+      "score": 25,
+      "count": 19,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 6,
+        "积分兑换100分钟（有效期1月）": 3,
+        "积分兑换6G流量包（有效期1月）": 10
+      },
+      "rank": 119
     },
     {
       "name": "宝乌仁塔娜",
@@ -67622,7 +69851,7 @@
         "积分兑换15G流量包（有效期1月）": 4,
         "积分兑换6G流量包（有效期1月）": 4
       },
-      "rank": 118
+      "rank": 120
     },
     {
       "name": "武晔",
@@ -67636,23 +69865,7 @@
         "9.9元权益包": 1,
         "9元10G通用流量权益-202206版": 3
       },
-      "rank": 119
-    },
-    {
-      "name": "郭夏苗",
-      "bigGroup": "待确认班组",
-      "smallGroup": "待确认小组",
-      "matched": false,
-      "score": 23,
-      "count": 13,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 3,
-        "20元20G流量包提速月包（3个月）": 1,
-        "9元10G通用流量权益-202206版": 6,
-        "天翼智铃基础版": 1,
-        "积分兑换6G流量包（有效期1月）": 2
-      },
-      "rank": 120
+      "rank": 121
     },
     {
       "name": "冯艳丽",
@@ -67667,7 +69880,7 @@
         "9元10G通用流量权益-202206版": 2,
         "套餐高迁": 3
       },
-      "rank": 121
+      "rank": 122
     },
     {
       "name": "系统工号IVR",
@@ -67680,7 +69893,7 @@
         "20元20G-7天提速流量包": 15,
         "30元30G-7天提速流量包": 7
       },
-      "rank": 122
+      "rank": 123
     },
     {
       "name": "李娜",
@@ -67694,7 +69907,7 @@
         "积分兑换100分钟（有效期1月）": 4,
         "积分兑换6G流量包（有效期1月）": 11
       },
-      "rank": 123
+      "rank": 124
     },
     {
       "name": "马慧",
@@ -67709,7 +69922,7 @@
         "9元10G通用流量权益-202206版": 4,
         "积分兑换6G流量包（有效期1月）": 1
       },
-      "rank": 124
+      "rank": 125
     },
     {
       "name": "张怡",
@@ -67721,7 +69934,7 @@
       "detail": {
         "9元10G通用流量权益-202206版": 10
       },
-      "rank": 125
+      "rank": 126
     },
     {
       "name": "范娟",
@@ -67734,7 +69947,7 @@
         "19元30GB国内提速流量包-24个月": 4,
         "套餐高迁": 3
       },
-      "rank": 126
+      "rank": 127
     },
     {
       "name": "高艳",
@@ -67749,21 +69962,54 @@
         "9元10G通用流量权益-202206版": 4,
         "积分兑换6G流量包（有效期1月）": 4
       },
-      "rank": 127
+      "rank": 128
     },
     {
-      "name": "李丹",
+      "name": "许可",
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
       "score": 19,
       "count": 13,
       "detail": {
-        "19元30GB国内提速流量包-24个月": 6,
-        "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 5
+        "19元30GB国内提速流量包-24个月": 2,
+        "9元10G通用流量权益-202206版": 4,
+        "积分兑换15G流量包（有效期1月）": 3,
+        "积分兑换30G流量包（有效期1月）": 2,
+        "积分兑换6G流量包（有效期1月）": 2
       },
-      "rank": 128
+      "rank": 129
+    },
+    {
+      "name": "贾鹏",
+      "bigGroup": "待确认班组",
+      "smallGroup": "待确认小组",
+      "matched": false,
+      "score": 18,
+      "count": 11,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 4,
+        "9元10G通用流量权益-202206版": 3,
+        "积分兑换15G流量包（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 3
+      },
+      "rank": 130
+    },
+    {
+      "name": "云燕茹",
+      "bigGroup": "待确认班组",
+      "smallGroup": "待确认小组",
+      "matched": false,
+      "score": 17,
+      "count": 11,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 4,
+        "20元20G-7天提速流量包": 1,
+        "9.9元权益包": 1,
+        "9元10G通用流量权益-202206版": 2,
+        "积分兑换6G流量包（有效期1月）": 3
+      },
+      "rank": 131
     },
     {
       "name": "包晓荣",
@@ -67778,7 +70024,7 @@
         "9元10G通用流量权益-202206版": 3,
         "积分兑换6G流量包（有效期1月）": 1
       },
-      "rank": 129
+      "rank": 132
     },
     {
       "name": "高松宇",
@@ -67792,7 +70038,7 @@
         "9元10G通用流量权益-202206版": 4,
         "积分兑换6G流量包（有效期1月）": 3
       },
-      "rank": 130
+      "rank": 133
     },
     {
       "name": "姚晓颖",
@@ -67806,39 +70052,23 @@
         "9.9元权益包": 2,
         "9元10G通用流量权益-202206版": 2
       },
-      "rank": 131
+      "rank": 134
     },
     {
-      "name": "许可",
-      "bigGroup": "待确认班组",
-      "smallGroup": "待确认小组",
-      "matched": false,
-      "score": 16,
-      "count": 11,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 1,
-        "9元10G通用流量权益-202206版": 4,
-        "积分兑换15G流量包（有效期1月）": 2,
-        "积分兑换30G流量包（有效期1月）": 2,
-        "积分兑换6G流量包（有效期1月）": 2
-      },
-      "rank": 132
-    },
-    {
-      "name": "云燕茹",
+      "name": "张妍",
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
       "score": 15,
-      "count": 10,
+      "count": 14,
       "detail": {
-        "19元30GB国内提速流量包-24个月": 4,
-        "20元20G-7天提速流量包": 1,
-        "9.9元权益包": 1,
-        "9元10G通用流量权益-202206版": 1,
-        "积分兑换6G流量包（有效期1月）": 3
+        "19元30GB国内提速流量包-24个月": 1,
+        "积分兑换100分钟（有效期1月）": 5,
+        "积分兑换15G流量包（有效期1月）": 1,
+        "积分兑换200分钟（有效期1月）": 2,
+        "积分兑换6G流量包（有效期1月）": 5
       },
-      "rank": 133
+      "rank": 135
     },
     {
       "name": "彭钰",
@@ -67854,7 +70084,7 @@
         "套餐高迁": 1,
         "积分兑换6G流量包（有效期1月）": 2
       },
-      "rank": 134
+      "rank": 136
     },
     {
       "name": "柴金梅",
@@ -67867,22 +70097,7 @@
         "19元30GB国内提速流量包-24个月": 7,
         "9.9元权益包": 1
       },
-      "rank": 135
-    },
-    {
-      "name": "贾鹏",
-      "bigGroup": "待确认班组",
-      "smallGroup": "待确认小组",
-      "matched": false,
-      "score": 14,
-      "count": 8,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 4,
-        "9元10G通用流量权益-202206版": 2,
-        "积分兑换15G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 1
-      },
-      "rank": 136
+      "rank": 137
     },
     {
       "name": "王吉业",
@@ -67897,7 +70112,7 @@
         "30元40G流量包提速月包（3个月）": 1,
         "9元10G通用流量权益-202206版": 2
       },
-      "rank": 137
+      "rank": 138
     },
     {
       "name": "孙明璇",
@@ -67910,7 +70125,21 @@
         "19元30GB国内提速流量包-24个月": 1,
         "积分兑换6G流量包（有效期1月）": 7
       },
-      "rank": 138
+      "rank": 139
+    },
+    {
+      "name": "张莹",
+      "bigGroup": "待确认班组",
+      "smallGroup": "待确认小组",
+      "matched": false,
+      "score": 8,
+      "count": 7,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 1,
+        "积分兑换100分钟（有效期1月）": 1,
+        "积分兑换6G流量包（有效期1月）": 5
+      },
+      "rank": 140
     },
     {
       "name": "李绮雯",
@@ -67924,7 +70153,7 @@
         "9元10G通用流量权益-202206版": 1,
         "积分兑换6G流量包（有效期1月）": 4
       },
-      "rank": 139
+      "rank": 141
     },
     {
       "name": "王文亮",
@@ -67937,22 +70166,52 @@
         "19元30GB国内提速流量包-24个月": 3,
         "20元20G-7天提速流量包": 2
       },
-      "rank": 140
+      "rank": 142
     },
     {
-      "name": "张妍",
+      "name": "石彩",
+      "bigGroup": "待确认班组",
+      "smallGroup": "待确认小组",
+      "matched": false,
+      "score": 8,
+      "count": 6,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 2,
+        "9.9元权益包": 1,
+        "天翼智铃基础版": 2,
+        "积分兑换6G流量包（有效期1月）": 1
+      },
+      "rank": 143
+    },
+    {
+      "name": "张晓丽",
+      "bigGroup": "左娜组",
+      "smallGroup": "凌云组",
+      "matched": true,
+      "score": 7,
+      "count": 5,
+      "detail": {
+        "19元30GB国内提速流量包-24个月": 1,
+        "20元20G-7天提速流量包": 1,
+        "30元30G-7天提速流量包": 2,
+        "9元10G通用流量权益-202206版": 1
+      },
+      "rank": 144
+    },
+    {
+      "name": "苏莉",
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
       "score": 7,
-      "count": 6,
+      "count": 5,
       "detail": {
-        "19元30GB国内提速流量包-24个月": 1,
-        "积分兑换100分钟（有效期1月）": 2,
-        "积分兑换15G流量包（有效期1月）": 1,
-        "积分兑换6G流量包（有效期1月）": 2
+        "19元30GB国内提速流量包-24个月": 2,
+        "9.9元权益包": 1,
+        "天翼智铃基础版": 1,
+        "积分兑换100分钟（有效期1月）": 1
       },
-      "rank": 141
+      "rank": 145
     },
     {
       "name": "袁蓉",
@@ -67966,7 +70225,7 @@
         "20元20G-7天提速流量包": 2,
         "积分兑换6G流量包（有效期1月）": 1
       },
-      "rank": 142
+      "rank": 146
     },
     {
       "name": "刘维华",
@@ -67978,10 +70237,10 @@
       "detail": {
         "19元30GB国内提速流量包-24个月": 3
       },
-      "rank": 143
+      "rank": 147
     },
     {
-      "name": "张莹",
+      "name": "赵琰",
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
@@ -67989,9 +70248,10 @@
       "count": 5,
       "detail": {
         "19元30GB国内提速流量包-24个月": 1,
-        "积分兑换6G流量包（有效期1月）": 4
+        "9.9元权益包": 1,
+        "积分兑换6G流量包（有效期1月）": 3
       },
-      "rank": 144
+      "rank": 148
     },
     {
       "name": "何佳琪",
@@ -68005,34 +70265,19 @@
         "9元10G通用流量权益-202206版": 1,
         "积分兑换6G流量包（有效期1月）": 1
       },
-      "rank": 145
+      "rank": 149
     },
     {
-      "name": "张晓丽",
-      "bigGroup": "左娜组",
-      "smallGroup": "凌云组",
-      "matched": true,
-      "score": 5,
-      "count": 4,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 1,
-        "20元20G-7天提速流量包": 1,
-        "30元30G-7天提速流量包": 2
-      },
-      "rank": 146
-    },
-    {
-      "name": "石彩",
+      "name": "郑爱花",
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
       "score": 5,
-      "count": 3,
+      "count": 5,
       "detail": {
-        "19元30GB国内提速流量包-24个月": 2,
-        "积分兑换6G流量包（有效期1月）": 1
+        "积分兑换6G流量包（有效期1月）": 5
       },
-      "rank": 147
+      "rank": 150
     },
     {
       "name": "崔宝蕊",
@@ -68044,7 +70289,7 @@
       "detail": {
         "套餐高迁": 1
       },
-      "rank": 148
+      "rank": 151
     },
     {
       "name": "李威娜",
@@ -68057,47 +70302,10 @@
         "19元30GB国内提速流量包-24个月": 1,
         "积分兑换6G流量包（有效期1月）": 2
       },
-      "rank": 149
-    },
-    {
-      "name": "苏莉",
-      "bigGroup": "待确认班组",
-      "smallGroup": "待确认小组",
-      "matched": false,
-      "score": 4,
-      "count": 2,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 2
-      },
-      "rank": 150
-    },
-    {
-      "name": "托娅",
-      "bigGroup": "待确认班组",
-      "smallGroup": "待确认小组",
-      "matched": false,
-      "score": 3,
-      "count": 3,
-      "detail": {
-        "积分兑换6G流量包（有效期1月）": 3
-      },
-      "rank": 151
-    },
-    {
-      "name": "赵琰",
-      "bigGroup": "待确认班组",
-      "smallGroup": "待确认小组",
-      "matched": false,
-      "score": 3,
-      "count": 2,
-      "detail": {
-        "19元30GB国内提速流量包-24个月": 1,
-        "积分兑换6G流量包（有效期1月）": 1
-      },
       "rank": 152
     },
     {
-      "name": "郑爱花",
+      "name": "托娅",
       "bigGroup": "待确认班组",
       "smallGroup": "待确认小组",
       "matched": false,
@@ -68228,6 +70436,18 @@
         "积分兑换6G流量包（有效期1月）": 1
       },
       "rank": 163
+    },
+    {
+      "name": "邱之轩",
+      "bigGroup": "待确认班组",
+      "smallGroup": "待确认小组",
+      "matched": false,
+      "score": 1,
+      "count": 1,
+      "detail": {
+        "积分兑换6G流量包（有效期1月）": 1
+      },
+      "rank": 164
     }
   ]
 }
