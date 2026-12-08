@@ -83,11 +83,15 @@ def report_from_personal(personal_source: list[dict]) -> dict:
     projects: set[str] = set()
     for row in personal:
         projects.update((row.get("detail") or {}).keys())
+    total = round(sum(float(row.get("score", 0)) for row in personal), 2)
+    deduct = round(sum(float(row.get("deduct", 0)) for row in personal), 2)
     return {
         "personal": personal,
         "small": group_rows(matched, "smallGroup"),
         "big": group_rows(matched, "bigGroup"),
-        "total": sum(int(row.get("score", 0)) for row in personal),
+        "total": total,
+        "deduct": deduct,
+        "gross": round(total + deduct, 2),
         "count": sum(int(row.get("count", 0)) for row in personal),
         "people": len(personal),
         "projects": len(projects),
@@ -125,6 +129,13 @@ def build_month_report(payload: dict, month: str) -> dict:
                 person["detail"][project] = person["detail"].get(project, 0) + int(count)
     if not people:
         raise ValueError(f"营销PK数据中找不到 {month} 月报。")
+    # 扣分按月份汇总，应用到当月个人净积分。
+    month_data = (payload.get("deductions") or {}).get("months", {}).get(month, {})
+    deductions = {person["name"]: float(person["points"]) for person in month_data.get("personal", [])}
+    for person in people.values():
+        deduct = deductions.get(person["name"], 0.0)
+        person["deduct"] = deduct
+        person["score"] = round(person["score"] - deduct, 2)
     return report_from_personal(list(people.values()))
 
 
@@ -142,12 +153,24 @@ def generate(report: dict, report_date: str, *, kind: str = "日报") -> Image.I
     draw.text((1186, 96), date_text, font=font(26, True), fill="#ffffff", anchor="ra")
     draw.text((1186, 140), "个人、小组及大组积分排名", font=font(19), fill="#b9c8d8", anchor="ra")
 
-    kpis = [
-        ("本月总加分" if kind == "月报" else "当日总加分", report["total"], COLORS["teal"], "分"),
-        ("本月营销件数" if kind == "月报" else "当日营销件数", report["count"], COLORS["amber"], "件"),
-        ("参赛人数", report["people"], COLORS["navy2"], "人"),
-        ("最高个人积分", report["top"], COLORS["navy2"], "分"),
-    ]
+    def fmt(value: float) -> str:
+        number = float(value)
+        return str(int(number)) if number == int(number) else f"{number:g}"
+
+    if kind == "月报":
+        kpis = [
+            ("本月加分", fmt(report.get("gross", report["total"])), COLORS["teal"], "分"),
+            ("本月扣分", ("-" + fmt(report["deduct"])) if report.get("deduct") else "0", COLORS["red"], "分"),
+            ("本月净积分", fmt(report["total"]), COLORS["amber"], "分"),
+            ("参赛人数", report["people"], COLORS["navy2"], "人"),
+        ]
+    else:
+        kpis = [
+            ("当日总加分", fmt(report["total"]), COLORS["teal"], "分"),
+            ("当日营销件数", report["count"], COLORS["amber"], "件"),
+            ("参赛人数", report["people"], COLORS["navy2"], "人"),
+            ("最高个人积分", fmt(report["top"]), COLORS["navy2"], "分"),
+        ]
     card_width, gap, y = 270, 16, 208
     for index, (label, value, accent, unit) in enumerate(kpis):
         x = 56 + index * (card_width + gap)
@@ -157,7 +180,7 @@ def generate(report: dict, report_date: str, *, kind: str = "日报") -> Image.I
         draw.text((x + 24, y + 55), str(value), font=font(45, True), fill=COLORS["ink"])
         draw.text((x + 24, y + 119), unit, font=font(15), fill=COLORS["muted"])
 
-    draw.text((56, 396), "计分口径：只加分不扣分，不同项目分值固定；件数按营销办理记录统计。", font=font(18), fill=COLORS["muted"])
+    draw.text((56, 396), "计分口径：加分按项目固定分值；四类销售品每条扣 0.5 分；件数按营销办理记录统计。", font=font(18), fill=COLORS["muted"])
     draw_rank_section(draw, 452, "个人积分排名", report["personal"], "personal")
     draw_rank_section(draw, 856, "小组人均积分排名", report["small"], "small")
     draw_rank_section(draw, 1260, "大组人均积分排名", report["big"], "big")

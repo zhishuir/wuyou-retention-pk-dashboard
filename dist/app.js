@@ -16,6 +16,10 @@ const VS_GROUP_LABELS = { "左娜组": "左娜组", "晶晶组": "韩晶晶组" 
 
 const byId = (id) => document.getElementById(id);
 const formatNumber = (value, digits = 0) => Number(value || 0).toFixed(digits);
+const formatScore = (value) => {
+  const number = Number(value || 0);
+  return Number.isInteger(number) ? String(number) : number.toFixed(1);
+};
 const scoreClass = (value) => value > 0 ? "positive" : value < 0 ? "negative" : "";
 const escapeHtml = (value) => String(value ?? "").replace(/[&<>'"]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" }[char]));
 
@@ -26,13 +30,14 @@ const RETENTION_KPI_HTML = `
   <article class="kpi-card total"><span>合计积分</span><strong id="kpi-total">—</strong><small id="kpi-days">统计天数 —</small></article>`;
 
 const PK_KPI_HTML = `
-  <article class="kpi-card positive"><span>累计总加分</span><strong id="pk-kpi-plus">—</strong><small>累计积分</small></article>
+  <article class="kpi-card positive"><span>累计加分</span><strong id="pk-kpi-plus">—</strong><small>销售品积分</small></article>
+  <article class="kpi-card negative"><span>累计扣分</span><strong id="pk-kpi-deduct">—</strong><small id="pk-kpi-deduct-note">销售品扣减</small></article>
+  <article class="kpi-card total"><span>净积分</span><strong id="pk-kpi-net">—</strong><small id="pk-kpi-days">累计净分</small></article>
   <article class="kpi-card warning"><span>参赛人数</span><strong id="pk-kpi-people">—</strong><small>人</small></article>
-  <article class="kpi-card negative"><span>营销件数</span><strong id="pk-kpi-count">—</strong><small>件</small></article>
-  <article class="kpi-card total"><span>最高个人积分</span><strong id="pk-kpi-top">—</strong><small id="pk-kpi-days">赛季累计</small></article>`;
+  <article class="kpi-card warning"><span>营销件数</span><strong id="pk-kpi-count">—</strong><small>件</small></article>`;
 
 const RETENTION_METHOD_HTML = `<span>计分口径</span><strong>挽留成功 +1</strong><strong>挽留失败 −1</strong><strong>质检考核 −1</strong>`;
-const PK_METHOD_HTML = `<span>计分口径</span><strong>只加分不扣分</strong><strong>不同项目分值不同</strong>`;
+const PK_METHOD_HTML = `<span>计分口径</span><strong>加分按项目</strong><strong>4类销售品每件扣 0.5 分</strong>`;
 
 const RETENTION_THEADS = {
   personal: `<tr><th>位次</th><th>姓名</th><th>大组</th><th>小组</th><th>成功</th><th>失败</th><th>质检</th><th>积分</th></tr>`,
@@ -41,9 +46,9 @@ const RETENTION_THEADS = {
 };
 
 const PK_THEADS = {
-  personal: `<tr><th>位次</th><th>姓名</th><th>大组</th><th>小组</th><th>件数</th><th>总积分</th></tr>`,
-  small: `<tr><th>位次</th><th>大组</th><th>小组</th><th>人数</th><th>件数</th><th>总积分</th><th>人均积分</th></tr>`,
-  big: `<tr><th>位次</th><th>大组</th><th>人数</th><th>件数</th><th>总积分</th><th>人均积分</th></tr>`,
+  personal: `<tr><th>位次</th><th>姓名</th><th>大组</th><th>小组</th><th>件数</th><th>扣分</th><th>净积分</th></tr>`,
+  small: `<tr><th>位次</th><th>大组</th><th>小组</th><th>人数</th><th>件数</th><th>扣分</th><th>净积分</th><th>人均积分</th></tr>`,
+  big: `<tr><th>位次</th><th>大组</th><th>人数</th><th>件数</th><th>扣分</th><th>净积分</th><th>人均积分</th></tr>`,
 };
 
 function dateParts(dateString) {
@@ -166,12 +171,13 @@ function aggregatePkGroups(rows, field) {
   for (const row of matched) {
     const name = row[field];
     if (!groups.has(name)) {
-      groups.set(name, { name, bigGroup: row.bigGroup, members: new Set(), score: 0, count: 0 });
+      groups.set(name, { name, bigGroup: row.bigGroup, members: new Set(), score: 0, count: 0, deduct: 0 });
     }
     const target = groups.get(name);
     target.members.add(row.name);
     target.score += Number(row.score || 0);
     target.count += Number(row.count || 0);
+    target.deduct += Number(row.deduct || 0);
   }
   return [...groups.values()]
     .map((row) => ({ ...row, headcount: row.members.size, average: row.members.size ? row.score / row.members.size : 0 }))
@@ -190,7 +196,7 @@ function renderRankList(elementId, rows, kind, bottom = false) {
       <span class="rank-number">${row.rank}</span>
       <span class="rank-name">${escapeHtml(name)}</span>
       <span class="rank-context">${escapeHtml(context)}</span>
-      <span class="rank-score ${scoreClass(metric)}">${formatNumber(metric, kind === "personal" ? 0 : 2)}</span>
+      <span class="rank-score ${scoreClass(metric)}">${kind === "personal" ? formatScore(metric) : formatNumber(metric, 2)}</span>
     </li>`;
   }).join("");
 }
@@ -226,7 +232,8 @@ function renderPkPersonalTable(rows, query = "") {
       <td>${row.matched ? escapeHtml(row.bigGroup) : '<span class="pending-label">待确认</span>'}</td>
       <td>${row.matched ? escapeHtml(row.smallGroup) : '<span class="pending-label">待确认</span>'}</td>
       <td class="numeric">${formatNumber(row.count, 0)}</td>
-      <td class="numeric"><span class="score-pill ${scoreClass(row.score)}">${row.score}</span></td>
+      <td class="numeric">${row.deduct ? `<span class="score-pill negative">−${formatScore(row.deduct)}</span>` : "—"}</td>
+      <td class="numeric"><span class="score-pill ${scoreClass(row.score)}">${formatScore(row.score)}</span></td>
     </tr>`;
   }).join("");
 }
@@ -268,7 +275,8 @@ function renderPkGroupTable(elementId, rows, kind) {
     ${kind === "small" ? `<td>${escapeHtml(row.bigGroup)}</td><td><strong>${escapeHtml(row.name)}</strong></td>` : `<td><strong>${escapeHtml(row.name)}</strong></td>`}
     <td class="numeric">${row.headcount}</td>
     <td class="numeric">${formatNumber(row.count, 0)}</td>
-    <td class="numeric">${row.score}</td>
+    <td class="numeric">${row.deduct ? `<span class="score-pill negative">−${formatScore(row.deduct)}</span>` : "—"}</td>
+    <td class="numeric">${formatScore(row.score)}</td>
     <td class="numeric"><span class="score-pill ${scoreClass(row.average)}">${formatNumber(row.average, 2)}</span></td>
   </tr>`).join("");
 }
@@ -291,6 +299,7 @@ function renderRetention() {
   byId("scope-tab-all").hidden = true;
   if (state.scope === "all") state.scope = "day";
   byId("kpi-grid").innerHTML = RETENTION_KPI_HTML;
+  byId("kpi-grid").classList.remove("is-pk");
   byId("method-note").innerHTML = RETENTION_METHOD_HTML;
   byId("personal-thead").innerHTML = RETENTION_THEADS.personal;
   byId("small-thead").innerHTML = RETENTION_THEADS.small;
@@ -378,11 +387,48 @@ function pkAggregatePersonal(days) {
   return [...people.values()].sort(compareRows).map((row, index) => ({ ...row, rank: index + 1 }));
 }
 
+function pkDeductionTotals(month) {
+  const months = (state.pk && state.pk.deductions && state.pk.deductions.months) || {};
+  const totals = new Map();
+  for (const [key, entry] of Object.entries(months)) {
+    if (month && key !== month) continue;
+    for (const person of entry.personal || []) {
+      if (!totals.has(person.name)) totals.set(person.name, { points: 0, count: 0, detail: {} });
+      const target = totals.get(person.name);
+      target.points += Number(person.points || 0);
+      target.count += Number(person.count || 0);
+      for (const [project, count] of Object.entries(person.detail || {})) {
+        target.detail[project] = (target.detail[project] || 0) + Number(count || 0);
+      }
+    }
+  }
+  return totals;
+}
+
+function applyPkDeductions(rows, month) {
+  const totals = pkDeductionTotals(month);
+  return rows
+    .map((row) => {
+      const hit = totals.get(row.name);
+      const deduct = hit ? Number(hit.points.toFixed(2)) : Number(row.deduct || 0);
+      return {
+        ...row,
+        deduct,
+        deductCount: hit ? hit.count : Number(row.deductCount || 0),
+        deductDetail: hit ? hit.detail : (row.deductDetail || {}),
+        score: Number((Number(row.score || 0) - (hit ? deduct : 0)).toFixed(2)),
+      };
+    })
+    .sort((a, b) => (b.score - a.score) || String(a.name).localeCompare(String(b.name), "zh-CN"))
+    .map((row, index) => ({ ...row, rank: index + 1 }));
+}
+
 function renderPk() {
   byId("scope-tabs").hidden = false;
   byId("period-select").hidden = false;
   byId("vs-headtohead").hidden = true;
   byId("kpi-grid").innerHTML = PK_KPI_HTML;
+  byId("kpi-grid").classList.add("is-pk");
   byId("method-note").innerHTML = PK_METHOD_HTML;
   byId("personal-thead").innerHTML = PK_THEADS.personal;
   byId("small-thead").innerHTML = PK_THEADS.small;
@@ -416,6 +462,10 @@ function renderPk() {
     });
     personal = pkAggregatePersonal(matching);
   }
+
+  // 扣分只作用于赛季累计和月榜（扣分表按月汇总，没有到天）。
+  const deductMonth = state.scope === "all" ? null : state.scope === "month" ? state.period : "none";
+  personal = applyPkDeductions(personal, deductMonth);
 
   const picker = byId("period-picker");
   if (state.scope === "all") {
@@ -453,12 +503,22 @@ function renderPk() {
   byId("image-button").disabled = !canDownload;
   byId("image-button").title = canDownload ? `下载${state.period}的营销PK赛PNG图片` : "周报和累计暂无PNG图片";
 
-  const total = personal.reduce((sum, row) => sum + Number(row.score || 0), 0);
+  const netTotal = personal.reduce((sum, row) => sum + Number(row.score || 0), 0);
+  const deductTotal = personal.reduce((sum, row) => sum + Number(row.deduct || 0), 0);
+  const grossTotal = personal.reduce((sum, row) => sum + Number(row.score || 0) + Number(row.deduct || 0), 0);
   const totalCount = personal.reduce((sum, row) => sum + Number(row.count || 0), 0);
-  byId("pk-kpi-plus").textContent = total;
+  byId("pk-kpi-plus").textContent = formatScore(grossTotal);
+  byId("pk-kpi-deduct").textContent = deductTotal ? `−${formatScore(deductTotal)}` : "0";
+  byId("pk-kpi-net").textContent = formatScore(netTotal);
   byId("pk-kpi-people").textContent = personal.length;
   byId("pk-kpi-count").textContent = totalCount;
-  byId("pk-kpi-top").textContent = personal[0] ? personal[0].score : 0;
+  byId("pk-kpi-days").textContent = state.scope === "all" ? "赛季累计" : periodLabel(state.scope, state.period);
+  const deductNote = byId("pk-kpi-deduct-note");
+  if (deductNote) {
+    deductNote.textContent = state.scope === "day" || state.scope === "week"
+      ? "扣分按月计入"
+      : "4类销售品每件0.5分";
+  }
 
   const smallGroups = aggregatePkGroups(personal, "smallGroup");
   const bigGroups = aggregatePkGroups(personal, "bigGroup");
@@ -536,6 +596,7 @@ function renderVs() {
   byId("period-select").hidden = false;
   byId("pk-legend").hidden = true;
   byId("kpi-grid").hidden = true;
+  byId("kpi-grid").classList.remove("is-pk");
   byId("small-section").hidden = true;
   byId("big-section").hidden = true;
   byId("method-note").innerHTML = RETENTION_METHOD_HTML;
@@ -633,8 +694,8 @@ function exportCsv() {
   const mode = state.mode;
   let header, body, filename;
   if (mode === "pk") {
-    header = ["位次", "姓名", "大组", "小组", "件数", "总积分"];
-    body = state.personalRows.map((row) => [row.rank, row.name, row.bigGroup, row.smallGroup, row.count ?? 0, row.score]);
+    header = ["位次", "姓名", "大组", "小组", "件数", "扣分", "净积分"];
+    body = state.personalRows.map((row) => [row.rank, row.name, row.bigGroup, row.smallGroup, row.count ?? 0, row.deduct ?? 0, row.score]);
     filename = "营销PK赛-赛季排名.csv";
   } else if (mode === "vs") {
     header = ["位次", "姓名", "大组", "小组", "成功", "失败", "质检", "积分"];

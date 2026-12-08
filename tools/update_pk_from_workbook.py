@@ -50,6 +50,17 @@ PROJECT_ALIASES: dict[str, str] = {
     "高改套餐": "套餐高迁",
 }
 
+# 扣分（减分记录）配置：每条记录扣多少分，按出现次数累计。
+# 业务口径：这 4 类销售品退单/不合规，每条扣 0.5 分。
+DEDUCTION_SHEET = "减分记录"
+DEDUCTION_HEADERS = ("扣分", "分值", "扣减")
+DEDUCTION_RATES: dict[str, float] = {
+    "19元30GB国内提速流量包-24个月": 0.5,
+    "9元10G通用流量权益-202206版": 0.5,
+    "30元40G流量包提速月包（3个月）": 0.5,
+    "20元20G流量包提速月包（3个月）": 0.5,
+}
+
 MEMBERSHIP_OVERRIDES: dict[str, dict[str, str]] = {
     "赵丽鸿": {"bigGroup": "虎翼组", "smallGroup": "虎翼组2组"},
     "刘永乐": {"bigGroup": "先锋组", "smallGroup": "先锋组2组"},
@@ -83,8 +94,19 @@ def inbox_workbooks() -> list[Path]:
         raise FileNotFoundError(f"请先把营销PK赛模板放入：{INBOX}")
     return sorted(
         candidates,
-        key=lambda path: (parse_date_from_filename(path), path.stat().st_mtime, path.name),
+        key=lambda path: (sort_key(path), path.stat().st_mtime, path.name),
     )
+
+
+def sort_key(path: Path) -> str:
+    """营销日报按日期、扣分表按月份排序，无法识别的排在最后。"""
+    try:
+        return parse_date_from_filename(path)
+    except ValueError:
+        try:
+            return parse_month_from_filename(path)
+        except ValueError:
+            return "9999-99-99"
 
 
 def parse_date_from_filename(path: Path) -> str:
@@ -275,6 +297,108 @@ def update_data(workbook_path: Path, data_file: Path = PK_DATA_FILE) -> dict:
     }
 
 
+def parse_month_from_filename(path: Path) -> str:
+    patterns = (
+        r"(?<!\d)(20\d{2})[年._-]?(\d{1,2})月",
+        r"(?<!\d)(20\d{2})[年._-](\d{1,2})[月._-]",
+        r"(?<!\d)(20\d{2})(\d{2})(?!\d)",
+    )
+    for pattern in patterns:
+        match = re.search(pattern, path.stem)
+        if match:
+            year, month = (int(part) for part in match.groups())
+            if 1 <= month <= 12:
+                return f"{year:04d}-{month:02d}"
+    raise ValueError(
+        "扣分表文件名中缺少月份。请命名为“2026-11月营销扣减.xlsx”。"
+    )
+
+
+def is_deduction_workbook(path: Path) -> bool:
+    workbook = load_workbook(path, data_only=True, read_only=True)
+    try:
+        return DEDUCTION_SHEET in workbook.sheetnames
+    finally:
+        workbook.close()
+
+
+def read_deductions(workbook) -> tuple[dict[str, dict], float, int, set[str]]:
+    if DEDUCTION_SHEET not in workbook.sheetnames:
+        raise ValueError("扣分表中缺少「减分记录」工作表。")
+    sheet = workbook[DEDUCTION_SHEET]
+    header_row = next(sheet.iter_rows(min_row=1, max_row=1, max_col=3, values_only=True), None)
+    headers = [text(cell) for cell in (header_row or [])]
+    index = {"name": -1, "project": -1}
+    for position, header in enumerate(headers):
+        if header in NAME_HEADERS and index["name"] == -1:
+            index["name"] = position
+        elif header in PROJECT_HEADERS and index["project"] == -1:
+            index["project"] = position
+    if -1 in index.values():
+        raise ValueError("扣分表表头需包含「姓名」和「项目」两列。")
+
+    counts: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    unknown_projects: set[str] = set()
+    records = 0
+    for row in sheet.iter_rows(min_row=2, max_col=max(index.values()) + 1, values_only=True):
+        name = canonical_name(row[index["name"]])
+        project = text(row[index["project"]])
+        if not name or not project:
+            continue
+        project = PROJECT_ALIASES.get(project, project)
+        if project not in DEDUCTION_RATES:
+            unknown_projects.add(project)
+            continue
+        counts[name][project] += 1
+        records += 1
+
+    people: dict[str, dict] = {}
+    total_points = 0.0
+    for name, detail in counts.items():
+        points = round(sum(DEDUCTION_RATES[project] * count for project, count in detail.items()), 2)
+        people[name] = {
+            "name": name,
+            "count": sum(detail.values()),
+            "points": points,
+            "detail": dict(sorted(detail.items())),
+        }
+        total_points += points
+    return people, round(total_points, 2), records, unknown_projects
+
+
+def update_deductions(workbook_path: Path, data_file: Path = PK_DATA_FILE) -> dict:
+    workbook = load_workbook(workbook_path, data_only=True, read_only=True)
+    people, total_points, records, unknown_projects = read_deductions(workbook)
+    if not people:
+        raise ValueError("「减分记录」表中没有有效数据。")
+    month = parse_month_from_filename(workbook_path)
+    existing = json.loads(data_file.read_text(encoding="utf-8")) if data_file.exists() else {}
+    roster_names = {text(person.get("name")) for person in existing.get("roster", [])}
+    payload = dict(existing)
+    deductions = dict(payload.get("deductions") or {})
+    months = dict(deductions.get("months") or {})
+    months[month] = {
+        "updatedAt": datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "source": workbook_path.name,
+        "records": records,
+        "points": total_points,
+        "personal": sorted(people.values(), key=lambda item: (-item["points"], item["name"])),
+    }
+    deductions["months"] = dict(sorted(months.items()))
+    payload["deductions"] = deductions
+    payload["updatedAt"] = datetime.now().strftime("%Y-%m-%d %H:%M")
+    data_file.parent.mkdir(parents=True, exist_ok=True)
+    data_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return {
+        "month": month,
+        "people": len(people),
+        "records": records,
+        "points": total_points,
+        "unmatched": sorted(name for name in people if name not in roster_names),
+        "unknown_projects": sorted(unknown_projects),
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="把营销PK赛模板(姓名+项目)更新到网页数据文件。")
     parser.add_argument(
@@ -291,13 +415,29 @@ def main() -> int:
             if args.workbooks
             else inbox_workbooks()
         )
-        workbook_paths.sort(key=lambda path: (parse_date_from_filename(path), path.name))
+        workbook_paths.sort(key=lambda path: (sort_key(path), path.name))
         summaries = []
         processed_paths = []
         failures = []
         data_file = args.data_file.resolve()
         for workbook_path in workbook_paths:
             try:
+                if is_deduction_workbook(workbook_path):
+                    summary = update_deductions(workbook_path, data_file)
+                    summaries.append(summary)
+                    processed_paths.append(workbook_path)
+                    print(
+                        f"已更新营销扣分（{summary['month']}）：{summary['people']} 人、"
+                        f"{summary['records']} 条记录，共扣 {summary['points']} 分。"
+                    )
+                    if summary["unknown_projects"]:
+                        print(
+                            "警告：以下项目未配置扣分标准，已忽略："
+                            + "、".join(summary["unknown_projects"])
+                        )
+                    if summary["unmatched"]:
+                        print("不在营销名单：" + "、".join(summary["unmatched"]))
+                    continue
                 summary = update_data(workbook_path, data_file)
             except Exception as exc:
                 if args.workbooks:
@@ -322,8 +462,11 @@ def main() -> int:
         if not summaries:
             raise ValueError("没有成功导入任何营销日报文件，请检查上方错误提示。")
         if data_file == PK_DATA_FILE.resolve():
-            report_dates = list(dict.fromkeys(summary["date"] for summary in summaries))
-            LAST_DATE_FILE.write_text("\n".join(report_dates), encoding="utf-8")
+            report_dates = list(
+                dict.fromkeys(summary["date"] for summary in summaries if "date" in summary)
+            )
+            if report_dates:
+                LAST_DATE_FILE.write_text("\n".join(report_dates), encoding="utf-8")
             LAST_FILES_FILE.write_text(
                 json.dumps(
                     [str(path.resolve()) for path in processed_paths],

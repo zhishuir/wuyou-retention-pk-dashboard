@@ -115,7 +115,10 @@ def draw_centered(draw: ImageDraw.ImageDraw, box: tuple[int, int, int, int], val
 
 
 def metric_text(value: float, kind: str) -> str:
-    return str(int(value)) if kind == "personal" else f"{value:.2f}"
+    if kind == "personal":
+        number = float(value)
+        return str(int(number)) if number == int(number) else f"{number:g}"
+    return f"{value:.2f}"
 
 
 def draw_rank_section(draw: ImageDraw.ImageDraw, y: int, title: str, rows: list[dict], kind: str) -> None:
