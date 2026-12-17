@@ -8,6 +8,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 from openpyxl import load_workbook
+from roster_config import apply_roster, roster_context
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,16 +27,16 @@ NAME_ALIASES: dict[str, str] = {
 # 挽留赛两中心的小组归属修正。仅覆盖已确认人员，避免影响其他名单。
 MEMBERSHIP_OVERRIDES: dict[str, dict[str, str]] = {
     "赵丽鸿": {"bigGroup": "虎翼组", "smallGroup": "虎翼组2组"},
-    "高冬雪": {"bigGroup": "左娜组", "smallGroup": "扬帆组"},
-    "张洁": {"bigGroup": "左娜组", "smallGroup": "扬帆组"},
-    "刘洋": {"bigGroup": "左娜组", "smallGroup": "扬帆组"},
-    "张晓丽": {"bigGroup": "左娜组", "smallGroup": "扬帆组"},
+    "高冬雪": {"bigGroup": "冯艳丽组", "smallGroup": "扬帆组"},
+    "张洁": {"bigGroup": "冯艳丽组", "smallGroup": "扬帆组"},
+    "刘洋": {"bigGroup": "冯艳丽组", "smallGroup": "扬帆组"},
+    "张晓丽": {"bigGroup": "冯艳丽组", "smallGroup": "扬帆组"},
 }
 
 # 班组重名消歧：新媒体（左娜组）下的“扬帆组”与话务大组“扬帆组”同名，
 # 网页统一显示为“凌云组”；话务的“扬帆组”保持不变。
 GROUP_RENAMES: dict[tuple[str, str], str] = {
-    ("左娜组", "扬帆组"): "凌云组",
+    ("冯艳丽组", "扬帆组"): "凌云组",
 }
 
 # 按期生效的分组调整：在线/远柜挽留PK赛 2026年11月起启用新小组名单。
@@ -43,7 +44,7 @@ GROUP_RENAMES: dict[tuple[str, str], str] = {
 PERIOD_MEMBERSHIP_CHANGES: tuple[str, dict[str, dict[str, str] | None]] = (
     "2026-11-01",
     {
-        "张晓丽": {"bigGroup": "左娜组", "smallGroup": "启航组"},
+        "张晓丽": {"bigGroup": "冯艳丽组", "smallGroup": "启航组"},
         "左娜": None,
         "韩晶晶": None,
     },
@@ -153,6 +154,9 @@ def excluded_names(payload: dict) -> set[str]:
 
 
 def roster_from_payload(payload: dict) -> list[dict]:
+    if payload.get("rosterVersions"):
+        excluded = excluded_names(payload)
+        return [dict(p) for p in payload.get("roster", []) if p["name"] not in excluded]
     excluded = excluded_names(payload)
     registry: dict[str, dict] = {}
     for person in payload.get("roster", []):
@@ -357,20 +361,31 @@ def read_day(
         raise ValueError("日报文件必须是 .xlsx 或 .xlsm 格式。")
 
     workbook = load_workbook(workbook_path, data_only=True, read_only=True)
+    versioned = bool(payload.get("rosterVersions"))
+    legacy_period = False
+    if payload.get("rosterVersions"):
+        report_date = (next((text(row[0])[:10] for row in workbook["计分明细"].iter_rows(min_row=4, max_col=1, values_only=True) if row[0]), "")
+                       if "计分明细" in workbook.sheetnames
+                       else parse_report_date(workbook_path, report_date_override))
+        payload = roster_context(payload, report_date)
+        legacy_period = payload.get("effectiveFrom") == ""
     roster = roster_from_payload(payload)
     excluded = excluded_names(payload)
     if "计分明细" in workbook.sheetnames:
-        return read_detailed_day(workbook, roster, excluded)
-    return read_compact_day(
-        workbook,
-        workbook_path,
-        roster,
-        excluded,
-        report_date_override,
-    )
+        result = read_detailed_day(workbook, roster, excluded)
+    else:
+        result = read_compact_day(
+            workbook, workbook_path, roster, excluded, report_date_override,
+        )
+    workbook.close()
+    if versioned and legacy_period:
+        apply_period_membership([result])
+    return result
 
 
 def update_roster(payload: dict, day_data: dict) -> list[dict]:
+    if payload.get("rosterVersions"):
+        return [dict(p) for p in payload["roster"]]
     roster = roster_from_payload(payload)
     known_names = {person["name"] for person in roster}
     for person in day_data["personal"]:
@@ -402,14 +417,18 @@ def update_data(
         (item for item in payload.get("days", []) if item.get("date") == day_data["date"]),
         None,
     )
-    days = apply_membership_overrides(
-        [item for item in payload.get("days", []) if item.get("date") != day_data["date"]]
-    )
+    days = [item for item in payload.get("days", []) if item.get("date") != day_data["date"]]
+    if not payload.get("rosterVersions"):
+        days = apply_membership_overrides(days)
+    if payload.get("rosterVersions"):
+        day_data = apply_roster(day_data, payload)
     days.append(day_data)
     days.sort(key=lambda item: item["date"])
-    apply_period_membership(days)
+    if not payload.get("rosterVersions"):
+        apply_period_membership(days)
     roster = update_roster(payload, day_data)
     result = {
+        **payload,
         "updatedAt": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "excluded": sorted(excluded_names(payload)),
         "roster": roster,

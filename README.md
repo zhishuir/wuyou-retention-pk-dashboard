@@ -95,7 +95,15 @@ py -3 tools/update_from_workbook.py "D:\日报\三列日报.xlsx" --date 2026-09
 
 ### 分组名单变更
 
-两赛事的正式名单分别保存在 `dist/data/pk-data.json` 和 `dist/data/report-data.json` 的 `roster` 字段中。人员分组变更时，先核对两份分组表，再运行：
+2026-12-01 起启用十二月分组：话务两赛各 84 人、7 个大组、23 个小组，分别使用各自表内的小组名单；新媒体 23 人，分韩晶晶组（11 人）与冯艳丽组（12 人），共 6 个小组。新媒体表内“扬帆组”沿用网页显示名“凌云组”。十二月名单更新命令：
+
+```powershell
+py -3 tools/sync_rosters.py "C:\Users\Administrator\Desktop\营销PK赛12月分组测算.xlsx" "C:\Users\Administrator\Desktop\挽留PK12月分组测算.xlsx" --media "C:\Users\Administrator\Desktop\新媒体PK赛人员名单.xlsx" --effective-from 2026-12-01
+```
+
+该模式保存 `rosterVersions`，按生效日期选择正式名单与排除名单，只从归档原表恢复生效日及之后已发布日报；不把分组测算表中的十一月成绩导入报表。十一月及以前的日报保持原数据，后续导入也按日期匹配，避免旧归属修正规则覆盖新分组。营销赛按正式名单补齐零件数人员，使人均按完整组员人数计算。恢复新增人员时如缺归档或存在同日重复原表，会停止并提示。
+
+两赛事的当前正式名单分别保存在 `dist/data/pk-data.json` 和 `dist/data/report-data.json` 的 `roster` 字段中。以下是旧版两表同步方式，会重算全部历史，仅适用于未启用按期分组的旧数据：
 
 ```powershell
 py -3 tools/sync_rosters.py "营销先锋PK赛分组表.xlsx" "挽留王者PK赛分组表.xlsx" --check

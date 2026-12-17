@@ -4,6 +4,7 @@ const PK_DATA_URL = "./data/pk-data.json";
 const state = {
   days: [],
   retentionUpdatedAt: "",
+  retentionRosterVersions: [],
   pk: null,
   mode: "retention",
   scope: "day",
@@ -11,8 +12,8 @@ const state = {
   personalRows: [],
 };
 
-const VS_GROUPS = ["左娜组", "晶晶组"];
-const VS_GROUP_LABELS = { "左娜组": "左娜组", "晶晶组": "韩晶晶组" };
+const VS_GROUPS = ["左娜组", "晶晶组", "冯艳丽组", "韩晶晶组"];
+const VS_GROUP_LABELS = { "左娜组": "冯艳丽组", "晶晶组": "韩晶晶组", "冯艳丽组": "冯艳丽组", "韩晶晶组": "韩晶晶组" };
 
 const byId = (id) => document.getElementById(id);
 const formatNumber = (value, digits = 0) => Number(value || 0).toFixed(digits);
@@ -102,7 +103,23 @@ function matchingDays() {
   });
 }
 
+function periodDays(days, versions) {
+  if (!days.length || !versions?.length) return days;
+  const lastDate = days.map((day) => day.date).sort().at(-1);
+  const version = versions.filter((v) => v.effectiveFrom <= lastDate)
+    .sort((a, b) => a.effectiveFrom.localeCompare(b.effectiveFrom)).at(-1);
+  if (!version?.effectiveFrom || days.every((day) => day.date >= version.effectiveFrom)) return days;
+  const roster = new Map(version.roster.map((person) => [person.name, person]));
+  const excluded = new Set(version.excluded || []);
+  return days.map((day) => ({ ...day, personal: (day.personal || [])
+    .filter((person) => !excluded.has(person.name))
+    .map((person) => roster.has(person.name)
+      ? { ...person, ...roster.get(person.name), matched: true }
+      : { ...person, bigGroup: "待确认班组", smallGroup: "待确认小组", matched: false }) }));
+}
+
 function aggregateReport(days) {
+  days = periodDays(days, state.retentionRosterVersions);
   const people = new Map();
   for (const day of days) {
     for (const row of day.personal || []) {
@@ -359,6 +376,7 @@ function pkAvailablePeriods(scope) {
 }
 
 function pkAggregatePersonal(days) {
+  days = periodDays(days, state.pk?.rosterVersions);
   const people = new Map();
   for (const day of days) {
     for (const row of day.personal || []) {
@@ -572,6 +590,7 @@ function vsAvailablePeriods(scope) {
 }
 
 function aggregateVsPersonal(days) {
+  days = periodDays(days, state.retentionRosterVersions);
   const people = new Map();
   for (const day of days) {
     for (const row of day.personal || []) {
@@ -648,7 +667,9 @@ function renderVs() {
 
   state.personalRows = people;
 
-  byId("scope-label").textContent = "左娜组 vs 韩晶晶组";
+  const comparisonGroups = people.some((row) => row.bigGroup === "冯艳丽组")
+    ? ["冯艳丽组", "韩晶晶组"] : ["左娜组", "晶晶组"];
+  byId("scope-label").textContent = comparisonGroups.map((name) => VS_GROUP_LABELS[name]).join(" vs ");
   const scopeLabel = state.scope === "day" ? "日报" : state.scope === "week" ? "周报" : "月报";
   byId("report-title").textContent = `${periodLabel(state.scope, state.period)}挽留PK${scopeLabel}`;
 
@@ -657,12 +678,12 @@ function renderVs() {
     const total = members.reduce((sum, row) => sum + Number(row.score || 0), 0);
     return { count: members.length, avg: members.length ? total / members.length : 0 };
   };
-  const g1 = groupStat(VS_GROUPS[0]);
-  const g2 = groupStat(VS_GROUPS[1]);
-  byId("vs-group1-name").textContent = VS_GROUP_LABELS[VS_GROUPS[0]];
+  const g1 = groupStat(comparisonGroups[0]);
+  const g2 = groupStat(comparisonGroups[1]);
+  byId("vs-group1-name").textContent = VS_GROUP_LABELS[comparisonGroups[0]];
   byId("vs-group1-avg").textContent = formatNumber(g1.avg, 2);
   byId("vs-group1-count").textContent = g1.count;
-  byId("vs-group2-name").textContent = VS_GROUP_LABELS[VS_GROUPS[1]];
+  byId("vs-group2-name").textContent = VS_GROUP_LABELS[comparisonGroups[1]];
   byId("vs-group2-avg").textContent = formatNumber(g2.avg, 2);
   byId("vs-group2-count").textContent = g2.count;
   byId("vs-card-1").classList.toggle("is-winner", g1.avg >= g2.avg);
@@ -700,7 +721,7 @@ function exportCsv() {
   } else if (mode === "vs") {
     header = ["位次", "姓名", "大组", "小组", "成功", "失败", "质检", "积分"];
     body = state.personalRows.map((row) => [row.rank, row.name, row.bigGroup, row.smallGroup, row.plus, row.failure, row.qc, row.score]);
-    filename = `${state.period}-左娜PK韩晶晶.csv`;
+    filename = `${state.period}-新媒体PK赛.csv`;
   } else {
     header = ["位次", "姓名", "大组", "小组", "成功", "失败", "质检", "积分"];
     body = state.personalRows.map((row) => [row.rank, row.name, row.bigGroup, row.smallGroup, row.plus, row.failure, row.qc, row.score]);
@@ -725,12 +746,12 @@ async function downloadImage() {
       const response = await fetch(url, { method: "HEAD", cache: "no-store" });
       if (!response.ok) throw new Error("missing");
     } catch {
-      alert("该左娜PK韩晶晶图片尚未生成，暂时无法下载。");
+      alert("该新媒体PK赛图片尚未生成，暂时无法下载。");
       return;
     }
     const anchor = document.createElement("a");
     anchor.href = url;
-    anchor.download = `${state.period}_左娜PK韩晶晶${{ day: "日报", week: "周报", month: "月报" }[state.scope]}.png`;
+    anchor.download = `${state.period}_新媒体PK赛${{ day: "日报", week: "周报", month: "月报" }[state.scope]}.png`;
     anchor.click();
     return;
   }
@@ -778,6 +799,7 @@ async function loadData() {
     const payload = await response.json();
     state.days = Array.isArray(payload.days) ? payload.days.sort((a, b) => a.date.localeCompare(b.date)) : [];
     state.retentionUpdatedAt = payload.updatedAt || "";
+    state.retentionRosterVersions = payload.rosterVersions || [];
   } catch {
     state.days = [];
     state.retentionUpdatedAt = "";

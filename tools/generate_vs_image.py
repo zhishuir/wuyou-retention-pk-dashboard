@@ -6,6 +6,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+from roster_config import period_days
 
 from generate_daily_image import (
     COLORS,
@@ -19,11 +20,12 @@ from generate_daily_image import (
 DATA_FILE = ROOT / "dist" / "data" / "report-data.json"
 LAST_DATE_FILE = ROOT / ".last-report-date"
 WEB_OUTPUT = ROOT / "dist" / "images" / "reports"
-VS_GROUPS = ["左娜组", "晶晶组"]
-VS_GROUP_LABELS = {"左娜组": "左娜组", "晶晶组": "韩晶晶组"}
+VS_GROUPS = ["左娜组", "晶晶组", "冯艳丽组", "韩晶晶组"]
+VS_GROUP_LABELS = {"左娜组": "冯艳丽组", "晶晶组": "韩晶晶组", "冯艳丽组": "冯艳丽组", "韩晶晶组": "韩晶晶组"}
 
 
 def build_report(payload: dict, days: list[dict]) -> list[dict]:
+    days = period_days(payload, days)
     people_map: dict[str, dict] = {}
     for day in days:
         for row in day.get("personal", []):
@@ -41,13 +43,16 @@ def build_report(payload: dict, days: list[dict]) -> list[dict]:
                     "score": 0,
                 }
             person = people_map[name]
+            person["bigGroup"] = row.get("bigGroup")
+            person["smallGroup"] = row.get("smallGroup")
             person["plus"] += int(row.get("plus", 0))
             person["failure"] += int(row.get("failure", 0))
             person["qc"] += int(row.get("qc", 0))
             person["score"] += int(row.get("score", 0))
     people = rank_rows(list(people_map.values()), "score")
     groups = []
-    for name in VS_GROUPS:
+    comparison = ["冯艳丽组", "韩晶晶组"] if any(p["bigGroup"] == "冯艳丽组" for p in people) else VS_GROUPS[:2]
+    for name in comparison:
         members = [row for row in people if row.get("bigGroup") == name]
         total = sum(int(row.get("score", 0)) for row in members)
         groups.append(
@@ -80,12 +85,13 @@ def draw_member_list(draw: ImageDraw.ImageDraw, x: int, y: int, w: int, group: d
 
 
 def generate(groups: list[dict], kind: str, date_text: str) -> Image.Image:
-    image = Image.new("RGB", (1242, 1020), COLORS["canvas"])
+    height = max(1020, 310 + 98 + max(g["count"] for g in groups) * 48 + 100)
+    image = Image.new("RGB", (1242, height), COLORS["canvas"])
     draw = ImageDraw.Draw(image)
     draw.rectangle((0, 0, 1242, 278), fill=COLORS["navy"])
     draw.rectangle((0, 270, 1242, 278), fill=COLORS["teal"])
     draw.text((56, 42), "中国电信", font=font(20), fill="#b9c8d8")
-    draw.text((56, 80), f"左娜组 vs 韩晶晶组 PK{kind}", font=font(44, True), fill="#ffffff")
+    draw.text((56, 80), f"新媒体团队 PK{kind}", font=font(44, True), fill="#ffffff")
     draw.text((1186, 96), date_text, font=font(26, True), fill="#ffffff", anchor="ra")
     draw.text((1186, 140), "两组成员积分排名", font=font(19), fill="#b9c8d8", anchor="ra")
 
@@ -94,9 +100,9 @@ def generate(groups: list[dict], kind: str, date_text: str) -> Image.Image:
     draw_member_list(draw, 56, y, col_w, groups[0])
     draw_member_list(draw, 56 + col_w + 30, y, col_w, groups[1])
 
-    rounded(draw, (56, 910, 1186, 976), COLORS["navy"], 14)
-    draw.text((82, 928), "左娜组 vs 韩晶晶组 PK通报", font=font(20, True), fill="#ffffff")
-    draw.text((1160, 928), SITE_URL, font=font(16), fill="#c9d6e2", anchor="ra")
+    rounded(draw, (56, height - 110, 1186, height - 44), COLORS["navy"], 14)
+    draw.text((82, height - 92), "新媒体团队 PK通报", font=font(20, True), fill="#ffffff")
+    draw.text((1160, height - 92), SITE_URL, font=font(16), fill="#c9d6e2", anchor="ra")
     return image
 
 

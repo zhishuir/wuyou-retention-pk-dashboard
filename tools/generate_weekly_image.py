@@ -6,6 +6,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from generate_daily_image import DATA_FILE, WEB_OUTPUT, generate, rank_rows
+from roster_config import period_days
 
 
 def week_bounds(anchor: date) -> tuple[date, date]:
@@ -35,11 +36,12 @@ def aggregate_week(payload: dict, start: date, end: date) -> dict:
     ]
     if not days:
         raise ValueError(f"{week_key(start, end)} 这一周还没有日报数据。")
+    days = period_days(payload, days)
 
     registry: dict[str, dict] = {}
     for day in days:
         for row in day.get("personal", []):
-            if row.get("bigGroup") in {"左娜组", "晶晶组"}:
+            if row.get("bigGroup") in {"左娜组", "晶晶组", "冯艳丽组", "韩晶晶组"}:
                 continue
             name = (row.get("name") or "").strip()
             if not name:

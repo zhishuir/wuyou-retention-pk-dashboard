@@ -60,7 +60,7 @@ def build_report(payload: dict, report_date: str) -> dict:
     if day is None:
         raise ValueError(f"网页数据中找不到 {report_date} 日报。")
 
-    excluded = {"左娜组", "晶晶组"}
+    excluded = {"左娜组", "晶晶组", "冯艳丽组", "韩晶晶组"}
     personal = rank_rows(
         [row for row in day.get("personal", []) if row.get("bigGroup") not in excluded],
         "score",

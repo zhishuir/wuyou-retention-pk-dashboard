@@ -10,6 +10,7 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 from update_from_workbook import normalize_group_names
+from roster_config import apply_roster, roster_context
 
 ROOT = Path(__file__).resolve().parents[1]
 PK_DATA_FILE = ROOT / "dist" / "data" / "pk-data.json"
@@ -64,10 +65,10 @@ DEDUCTION_RATES: dict[str, float] = {
 MEMBERSHIP_OVERRIDES: dict[str, dict[str, str]] = {
     "赵丽鸿": {"bigGroup": "虎翼组", "smallGroup": "虎翼组2组"},
     "刘永乐": {"bigGroup": "先锋组", "smallGroup": "先锋组2组"},
-    "高冬雪": {"bigGroup": "左娜组", "smallGroup": "扬帆组"},
-    "张洁": {"bigGroup": "左娜组", "smallGroup": "扬帆组"},
-    "刘洋": {"bigGroup": "左娜组", "smallGroup": "扬帆组"},
-    "张晓丽": {"bigGroup": "左娜组", "smallGroup": "扬帆组"},
+    "高冬雪": {"bigGroup": "冯艳丽组", "smallGroup": "扬帆组"},
+    "张洁": {"bigGroup": "冯艳丽组", "smallGroup": "扬帆组"},
+    "刘洋": {"bigGroup": "冯艳丽组", "smallGroup": "扬帆组"},
+    "张晓丽": {"bigGroup": "冯艳丽组", "smallGroup": "扬帆组"},
 }
 
 NAME_ALIASES: dict[str, str] = {
@@ -166,7 +167,7 @@ def roster_from_marketing(payload: dict) -> dict[str, dict]:
     for person in payload.get("roster", []):
         name = text(person.get("name"))
         if name and name not in excluded:
-            override = MEMBERSHIP_OVERRIDES.get(name)
+            override = None if payload.get("rosterVersions") else MEMBERSHIP_OVERRIDES.get(name)
             big_group = override["bigGroup"] if override else text(person.get("bigGroup")) or "待确认班组"
             small_group = override["smallGroup"] if override else text(person.get("smallGroup")) or "待确认小组"
             big_group, small_group = normalize_group_names(big_group, small_group)
@@ -254,15 +255,16 @@ def update_data(workbook_path: Path, data_file: Path = PK_DATA_FILE) -> dict:
         existing = json.loads(data_file.read_text(encoding="utf-8"))
     else:
         existing = {}
-    roster = roster_from_marketing(existing)
+    report_date = parse_date_from_filename(workbook_path)
+    context = roster_context(existing, report_date)
+    roster = roster_from_marketing(context)
     if not roster:
         raise ValueError("营销赛名单尚未配置，请先同步营销赛分组表。")
-    excluded = excluded_names(existing)
+    excluded = excluded_names(context)
     counts = {name: detail for name, detail in counts.items() if name not in excluded}
     pieces = {name: value for name, value in pieces.items() if name not in excluded}
     if not counts and not pieces:
         raise ValueError("「加分记录」表中没有有效数据。")
-    report_date = parse_date_from_filename(workbook_path)
     day_personal = build_personal(counts, roster, pieces)
     days = [item for item in existing.get("days", []) if item.get("date") != report_date]
     days.append(
@@ -273,12 +275,26 @@ def update_data(workbook_path: Path, data_file: Path = PK_DATA_FILE) -> dict:
         }
     )
     days.sort(key=lambda item: item["date"])
-    days = apply_membership_overrides(days, roster)
-    personal = aggregate_personal(days, roster)
+    if existing.get("rosterVersions"):
+        days = [apply_roster(day, existing) if day["date"] == report_date else day for day in days]
+        roster = roster_from_marketing(existing)
+        personal = aggregate_personal(
+            [{**day, "personal": [p for p in day["personal"] if p["name"] in roster]} for day in days], roster
+        )
+        present = {p["name"] for p in personal}
+        personal.extend({**p, "matched": True, "score": 0, "count": 0, "detail": {}}
+                        for name, p in roster.items() if name not in present)
+        personal.sort(key=lambda p: (-p["score"], p["name"]))
+        for rank, person in enumerate(personal, 1):
+            person["rank"] = rank
+    else:
+        days = apply_membership_overrides(days, roster)
+        personal = aggregate_personal(days, roster)
     payload = {
+        **existing,
         "updatedAt": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "date": days[-1]["date"],
-        "excluded": sorted(excluded),
+        "excluded": sorted(excluded_names(existing) if existing.get("rosterVersions") else excluded),
         "roster": list(roster.values()),
         "projectScores": build_project_scores(),
         "days": days,
